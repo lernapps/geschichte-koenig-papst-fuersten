@@ -42,6 +42,13 @@ a source has its card (table), a figure per page. Max 350 words of reading text 
 Leitfrage of the explainer: "Wer bestimmt im Reich: der König, der Papst oder die Fürsten?" Chapter 1 asks: "Wer hatte
 in Canossa recht?"
 
+Built pages: `src/koenig-und-papst/` (`ueberblick` recap with G-01, `koenigserhebung`, `investiturstreit`, `canossa`),
+`src/fuersten-werden-maechtig/` (`ueberblick` recap, `fuerstenmacht` with G-02, `kurfuersten`). Each content page has a
+G-03 Machtdreieck with its own stand: Anfang, Streit um die Bischöfe, Canossa 1077, Fürsten wachsen, nach der Goldenen
+Bulle. Data: `src/data/europa-grundkarte.yaml`, `reich-gebiete.yaml` (schematic polygons from lon/lat, x = (lon + 11) * 19.6,
+y = (60 - lat) * 29), `reich-orte.yaml`. G-03 verbs beyond the fixed list are given only as `verben` texts in each block
+(belehnt, kroent, bannt, will-einsetzen, droht, bittet, begrenzt, bestaetigt). Every table of a source is a Quellenkärtchen.
+
 ## Terminology
 
 "du". Terms: Machtdreieck, Herrschaftszeichen, Reichskleinodien, Investitur, Investiturstreit, Kirchenbann, Landesfürst,
