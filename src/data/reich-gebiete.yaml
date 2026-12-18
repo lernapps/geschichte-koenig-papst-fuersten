@@ -1,0 +1,100 @@
+# Gebiete der Karte des Reiches: schematisch, eigene grobe Zeichnung nach Längen- und Breitengraden (Plattkarte der Grundkarte Europa,
+# x = (Länge + 11) * 19,6, y = (60 - Breite) * 29), nach Fachliteratur. Keine Atlasseiten abgezeichnet. Grenzen sind ungefähr.
+- id: "reich"
+  name: { "de": "Das Reich um 1100", "en": "The empire about 1100" }
+  kuerzel: "R"
+  muster: 1
+  pfad: "M323.4 188.5L382.2 145.0L401.8 156.6L431.2 168.2L490.0 174.0L503.7 203.0L503.7 246.5L539.0 281.3L568.4 295.8L548.8 327.7L544.9 348.0L529.2 362.5L519.4 388.6L486.1 394.4L456.7 382.8L421.4 388.6L401.8 394.4L372.4 408.9L352.8 406.0L335.2 397.3L323.4 362.5L317.5 313.2L311.6 278.4L288.1 255.2L299.9 226.2Z"
+  x: 426.1
+  y: 299.7
+- id: "boehmen"
+  name: { "de": "Böhmen", "en": "Bohemia" }
+  kuerzel: "B"
+  muster: 2
+  pfad: "M452.8 281.3L495.9 259.6L509.6 266.8L546.8 278.4L541.0 313.2L509.6 324.8L470.4 324.8L460.6 304.5Z"
+  x: 498.3
+  y: 294.2
+- id: "brandenburg"
+  name: { "de": "Brandenburg", "en": "Brandenburg" }
+  kuerzel: "Br"
+  muster: 3
+  pfad: "M435.1 203.0L470.4 185.6L497.8 194.3L501.8 232.0L499.8 243.6L470.4 237.8L446.9 232.0Z"
+  x: 474.6
+  y: 218.3
+- id: "sachsen"
+  name: { "de": "Sachsen", "en": "Saxony" }
+  kuerzel: "S"
+  muster: 4
+  pfad: "M446.9 232.0L470.4 237.8L499.8 243.6L495.9 259.6L456.7 261.0L450.8 243.6Z"
+  x: 470.1
+  y: 246.3
+- id: "pfalz"
+  name: { "de": "Pfalz", "en": "Palatinate" }
+  kuerzel: "P"
+  muster: 5
+  pfad: "M360.6 297.2L380.2 297.2L392.0 307.4L386.1 320.4L372.4 319.0L360.6 313.2Z"
+  x: 375.3
+  y: 309.1
+- id: "mainz"
+  name: { "de": "Mainz", "en": "Mainz" }
+  kuerzel: "M"
+  muster: 6
+  pfad: "M370.4 287.1L390.0 284.2L401.8 295.8L394.0 298.7L382.2 291.4L372.4 291.4Z"
+  x: 385.1
+  y: 291.4
+- id: "koeln"
+  name: { "de": "Köln", "en": "Cologne" }
+  kuerzel: "K"
+  muster: 1
+  pfad: "M337.1 249.4L364.6 246.5L368.5 269.7L356.7 284.2L343.0 275.5Z"
+  x: 354.0
+  y: 265.1
+- id: "trier"
+  name: { "de": "Trier", "en": "Trier" }
+  kuerzel: "T"
+  muster: 2
+  pfad: "M337.1 278.4L362.6 278.4L368.5 292.9L352.8 304.5L339.1 295.8Z"
+  x: 352.0
+  y: 290.0
+- id: "bayern"
+  name: { "de": "Bayern", "en": "Bavaria" }
+  kuerzel: "By"
+  muster: 3
+  pfad: "M421.4 342.2L415.5 319.0L456.7 301.6L486.1 324.8L470.4 359.6L454.7 359.6L429.2 359.6Z"
+  x: 447.7
+  y: 338.1
+- id: "oesterreich"
+  name: { "de": "Österreich", "en": "Austria" }
+  kuerzel: "Ö"
+  muster: 4
+  pfad: "M486.1 324.8L546.8 327.7L546.8 356.7L529.2 379.9L480.2 388.6L454.7 371.2L470.4 359.6Z"
+  x: 502.0
+  y: 358.4
+- id: "schwaben"
+  name: { "de": "Schwäbische Herrschaften", "en": "Swabian lordships" }
+  kuerzel: "Sw"
+  muster: 5
+  pfad: "M364.6 327.7L405.7 321.9L421.4 342.2L399.8 359.6L380.2 356.7L364.6 342.2Z"
+  x: 389.4
+  y: 341.7
+- id: "hessen"
+  name: { "de": "Hessen und Thüringen", "en": "Hesse and Thuringia" }
+  kuerzel: "H"
+  muster: 6
+  pfad: "M386.1 249.4L425.3 246.5L439.0 278.4L403.8 278.4L384.2 272.6Z"
+  x: 407.7
+  y: 265.1
+- id: "norden"
+  name: { "de": "Norddeutsche Herzogtümer", "en": "North German duchies" }
+  kuerzel: "N"
+  muster: 1
+  pfad: "M382.2 174.0L411.6 159.5L460.6 165.3L488.0 174.0L470.4 191.4L435.1 203.0L401.8 194.3L390.0 185.6Z"
+  x: 430.0
+  y: 180.9
+- id: "braunschweig"
+  name: { "de": "Braunschweig-Lüneburg", "en": "Brunswick-Lüneburg" }
+  kuerzel: "BL"
+  muster: 2
+  pfad: "M346.9 194.3L390.0 185.6L401.8 194.3L435.1 203.0L431.2 232.0L401.8 240.7L374.4 232.0L352.8 226.2Z"
+  x: 391.8
+  y: 213.5

@@ -1,0 +1,282 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Warum wurden die Fürsten so stark?
+  en: Why did the princes become so strong?
+description:
+  de: "Von einem Reich zu vielen Herrschaften: Du erklärst, warum die Fürsten mächtiger wurden und der König schwächer."
+  en: "From one empire to many lordships: you explain why the princes grew more powerful and the king weaker."
+competencies: [fuerstenmacht]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Zwei Karten, en: Two maps }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Das kannst du nach dieser Seite:** Du erklärst, warum im Reich die Fürsten immer mächtiger wurden und die Macht des Königs abnahm.
+
+            Beim Streit um Canossa hast du gesehen: Die Fürsten konnten dem König drohen. Hier siehst du, was daraus wurde. Schalte zwischen den beiden Ständen um. Die Karte ist ein **Schema**, keine genaue Karte. Sie zeigt eine Auswahl.
+          en: |
+            **What you can do after this page:** You explain why the princes in the empire grew more and more powerful and the power of the king shrank.
+
+            At Canossa you saw: the princes could threaten the king. Here you see what came of it. Switch between the two stages. The map is a **sketch**, not an exact map. It shows a selection.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: reich-gebiete }
+          orte: { data: reich-orte }
+          staende:
+            - id: um-1100
+              name: { de: "um 1100", en: "about 1100" }
+              gebiete: [reich]
+              orte: [aachen]
+              satz:
+                de: "Um 1100: Das Reich ist ein Königreich. Der König herrscht über das ganze Gebiet."
+                en: "About 1100: The empire is a kingdom. The king rules the whole area."
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55.5 }
+            - id: um-1250
+              name: { de: "um 1250", en: "about 1250" }
+              gebiete:
+                [
+                  boehmen,
+                  brandenburg,
+                  sachsen,
+                  pfalz,
+                  mainz,
+                  koeln,
+                  trier,
+                  bayern,
+                  oesterreich,
+                  schwaben,
+                  hessen,
+                  norden,
+                  braunschweig,
+                ]
+              orte: [aachen]
+              satz:
+                de: "Um 1250: Das Reich besteht aus vielen Herrschaften der Fürsten. Zwischen ihnen liegen noch viele kleinere."
+                en: "About 1250: The empire consists of many lordships of the princes. Many smaller ones lie between them."
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55.5 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Schematische Karte des Reiches.", en: "Sketch map of the empire." }
+        nojs:
+          de: "Schematische Karte des Reiches. Um 1100 ist es ein Königreich unter einem König. Um 1250 besteht es aus vielen Herrschaften der Fürsten: Böhmen, Brandenburg, Sachsen, Pfalz, Mainz, Köln, Trier, Bayern, Österreich, Schwaben, Hessen, Norddeutsche Herzogtümer und Braunschweig-Lüneburg."
+          en: "Sketch map of the empire. About 1100 it is a kingdom under one king. About 1250 it consists of many lordships of the princes: Bohemia, Brandenburg, Saxony, Palatinate, Mainz, Cologne, Trier, Bavaria, Austria, Swabia, Hesse and Thuringia, North German duchies and Brunswick-Lüneburg."
+  - type: section
+    id: gruende
+    title: { de: Wie die Fürsten stark wurden, en: How the princes became strong }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Es gab drei Gründe. Erstens vererbten Fürsten ihr Land an ihre Söhne. Aus dem Lehen wurde Familienbesitz. Zweitens nutzten sie den Streit des Königs mit dem Papst. 1077 wählten sie Rudolf von Rheinfelden zum Gegenkönig. Er musste versprechen, dass der König auch künftig gewählt wird. Drittens brauchte der König ihre Hilfe. Kaiser Friedrich II. lebte meist in Italien. Dafür gab er den Fürsten Rechte ab.
+          en: |
+            There were three reasons. First, princes passed their land on to their sons. The fief became family property. Second, they used the quarrel between the king and the pope. In 1077 they elected Rudolf of Rheinfelden as rival king. He had to promise that kings would also be elected in future. Third, the king needed their help. Emperor Frederick II lived mostly in Italy. In return he gave rights to the princes.
+      - type: quote
+        text:
+          de: "Der König verzichtet im Land der Fürsten darauf, Münzen oder Zölle einzuführen und Burgen oder Städte zu bauen."
+          en: "In the land of the princes the king gives up introducing coins or tolls and building castles or towns."
+        origin:
+          author: { de: "Kaiser Friedrich II.", en: "Emperor Frederick II" }
+          work:
+            {
+              de: "Zugeständnisse an die Fürsten, eigene Nacherzählung",
+              en: "Concessions to the princes, own retelling",
+            }
+          year: 1220
+        source:
+          {
+            de: "eigene Nacherzählung nach der Urkunde von 1220, ausgeweitet 1232 (gemeinfrei)",
+            en: "own retelling of the charter of 1220, extended in 1232 (public domain)",
+          }
+        licence: CC-BY-4.0
+      - type: table
+        caption: { de: "Quellenkärtchen: Zugeständnisse an die Fürsten", en: "Source card: concessions to the princes" }
+        rowHeaders: true
+        rows:
+          - [
+              { de: "Was?", en: "What?" },
+              { de: "Eine Urkunde mit Rechten für die Fürsten.", en: "A charter with rights for the princes." },
+            ]
+          - [{ de: "Wer?", en: "Who?" }, { de: "Kaiser Friedrich II.", en: "Emperor Frederick II." }]
+          - [
+              { de: "Wann?", en: "When?" },
+              {
+                de: "1220 für geistliche Fürsten, 1231 und 1232 für alle.",
+                en: "1220 for church princes, 1231 and 1232 for all.",
+              },
+            ]
+          - [
+              { de: "Für wen?", en: "For whom?" },
+              { de: "Für die Fürsten im Reich.", en: "For the princes in the empire." },
+            ]
+          - [
+              { de: "Warum?", en: "Why?" },
+              {
+                de: "Er brauchte ihre Zustimmung, zum Beispiel für die Wahl seines Sohnes zum König.",
+                en: "He needed their consent, for example to elect his son as king.",
+              },
+            ]
+          - [
+              { de: "Überrest oder Tradition?", en: "Remains or tradition?" },
+              { de: "Überrest: Die Urkunden sind erhalten.", en: "Remains: the charters have survived." },
+            ]
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: koenig
+              art: herrscher
+              platz: oben
+              name: { de: König, en: King }
+              zeile: { de: "verliert Rechte", en: "loses rights" }
+              satzVon: { de: Der König, en: The king }
+              satzNach: { de: den König, en: the king }
+            - id: papst
+              art: amt
+              platz: unten-links
+              name: { de: Papst, en: Pope }
+              zeile: { de: "Oberhaupt der Kirche", en: "head of the church" }
+              satzVon: { de: Der Papst, en: The pope }
+              satzNach: { de: den Papst, en: the pope }
+            - id: fuersten
+              art: versammlung
+              platz: unten-rechts
+              name: { de: Fürsten, en: Princes }
+              zeile: { de: "mit eigenen Rechten", en: "with rights of their own" }
+              satzVon: { de: Die Fürsten, en: The princes }
+              satzNach: { de: die Fürsten, en: the princes }
+              mehrzahl: true
+          pfeile:
+            - { von: fuersten, nach: koenig, verb: waehlt }
+            - { von: fuersten, nach: koenig, verb: begrenzt }
+            - { von: papst, nach: koenig, verb: kroent }
+          verben:
+            - { id: waehlt, text: { de: wählen, en: elect }, mehr: { de: wählen, en: elect } }
+            - {
+                id: begrenzt,
+                text: { de: "begrenzen die Macht von", en: "limit the power of" },
+                mehr: { de: "begrenzen die Macht von", en: "limit the power of" },
+              }
+            - { id: kroent, text: { de: krönt, en: crowns }, mehr: { de: krönen, en: crown } }
+          texte:
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+            weg: { de: bis, en: until }
+            titel: { de: "Machtdreieck: die Fürsten wachsen", en: "Triangle of power: the princes grow" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            volk: { de: Volk, en: People }
+            amt: { de: Kirche, en: Church }
+            versammlung: { de: Fürsten, en: Princes }
+            herrscher: { de: König, en: King }
+        nojs:
+          de: "Machtdreieck mit König, Papst und Fürsten. Die Fürsten wählen den König und begrenzen seine Macht. Der Papst krönt den König."
+          en: "Triangle of power with king, pope and princes. The princes elect the king and limit his power. The pope crowns the king."
+      - type: definition
+        term: { de: Landesfürst, en: Territorial prince }
+        explanation:
+          de: Ein mächtiger Adliger, der in seinem Land fast wie ein König herrscht.
+          en: A powerful noble who rules in his land almost like a king.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: karte-lesen
+        text:
+          de: "Das Reich wurde zwischen etwa 1100 und 1250 anders. Wie veränderte es sich?"
+          en: "The empire changed between about 1100 and 1250. How did it change?"
+        options:
+          - text:
+              {
+                de: "Aus einem Königreich wurden viele Herrschaften der Fürsten.",
+                en: "A kingdom became many lordships of the princes.",
+              }
+            correct: true
+            info:
+              de: "Richtig. Die Fürsten regierten ihr Land fast selbst."
+              en: "Right. The princes governed their land almost by themselves."
+          - text: { de: "Das Reich wurde viel größer.", en: "The empire became much larger." }
+            correct: false
+            info:
+              de: "Die Größe blieb ähnlich. Verändert hat sich, wer die Macht hatte."
+              en: "The size stayed similar. What changed was who held the power."
+          - text: { de: "Das Reich wurde ein Teil der Kirche.", en: "The empire became part of the church." }
+            correct: false
+            info:
+              de: "Die Kirche gewann nicht das Reich. Es waren vor allem die Fürsten, die gewannen."
+              en: "The church did not win the empire. It was mainly the princes who gained."
+        explanation:
+          de: "Ein einziges Königreich wurde zu einem Reich mit vielen starken Herrschaften."
+          en: "A single kingdom became an empire with many strong lordships."
+      - type: matching
+        id: rechte
+        text:
+          de: "Dem König blieb nicht mehr alles. Was durften die Fürsten in ihrem Land nun selbst tun? Ordne zu."
+          en: "The king no longer kept everything. What could the princes now do in their own land? Match them."
+        pairs:
+          - left: { de: Münzen, en: Coins }
+            right: { de: "selbst einführen", en: "introduce themselves" }
+          - left: { de: Zölle, en: Tolls }
+            right: { de: "selbst erheben", en: "collect themselves" }
+          - left: { de: Burgen, en: Castles }
+            right: { de: "selbst bauen", en: "build themselves" }
+        distractors:
+          - { de: "den König fragen", en: "ask the king" }
+        explanation:
+          de: "Diese Rechte hatten vorher dem König gehört. Nun gehörten sie den Fürsten."
+          en: "These rights had belonged to the king before. Now they belonged to the princes."
+      - type: multiple-choice
+        id: gruende-auswahl
+        text:
+          de: "Welche Gründe machten die Fürsten stärker? Wähle alle passenden."
+          en: "Which reasons made the princes stronger? Choose all that fit."
+        options:
+          - text: { de: "Sie vererbten ihr Land an ihre Söhne.", en: "They passed their land on to their sons." }
+            correct: true
+            info:
+              de: "Richtig. So blieb das Land in der Familie."
+              en: "Right. So the land stayed in the family."
+          - text:
+              {
+                de: "Der König stritt mit dem Papst und brauchte Hilfe.",
+                en: "The king quarrelled with the pope and needed help.",
+              }
+            correct: true
+            info:
+              de: "Richtig. Das nutzten die Fürsten aus."
+              en: "Right. The princes took advantage of it."
+          - text: { de: "Der König gab ihnen Rechte ab.", en: "The king gave rights to them." }
+            correct: true
+            info:
+              de: "Richtig. Das stand in den Urkunden von 1220 und 1232."
+              en: "Right. This was in the charters of 1220 and 1232."
+          - text: { de: "Der Papst machte sie zu Königen.", en: "The pope made them kings." }
+            correct: false
+            info:
+              de: "Davon wissen wir nichts. Die Fürsten blieben Fürsten."
+              en: "We know nothing of this. The princes stayed princes."
+        explanation:
+          de: "Mehrere Dinge kamen zusammen. Kein einzelner Grund erklärt allein, warum die Fürsten so stark wurden."
+          en: "Several things came together. No single reason explains alone why the princes became so strong."
+      - type: true-false
+        id: quelle-friedrich
+        text:
+          de: "Die Urkunde Friedrichs II. zeigt, dass der König freiwillig Macht abgab, weil er etwas von den Fürsten brauchte."
+          en: "The charter of Frederick II shows that the king gave up power willingly because he needed something from the princes."
+        answer: true
+        explanation:
+          de: "Richtig. Friedrich brauchte unter anderem die Zustimmung der Fürsten zur Wahl seines Sohnes. Darum gab er Rechte ab."
+          en: "Right. Frederick needed, among other things, the princes' consent to elect his son. That is why he gave up rights."

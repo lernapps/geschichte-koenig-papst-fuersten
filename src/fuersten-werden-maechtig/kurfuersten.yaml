@@ -1,0 +1,323 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Wer wählt den König?
+  en: Who elects the king?
+description:
+  de: "Die Kurfürsten und die Goldene Bulle von 1356: Du erklärst, wer den König wählte und nach welchen Regeln."
+  en: "The prince-electors and the Golden Bull of 1356: you explain who elected the king and by which rules."
+competencies: [kurfuersten]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Sieben Wähler, en: Seven electors }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Das kannst du nach dieser Seite:** Du erklärst, wer die Kurfürsten waren und wie die Goldene Bulle von 1356 die Wahl des Königs regelte.
+
+            Lange wählten viele Fürsten, und oft gab es Streit, wer der richtige König war. 1356 legte Kaiser Karl IV. in einem Gesetz fest: Sieben Fürsten wählen den König. Sie heißen **Kurfürsten**. „Küren“ ist ein altes Wort für „wählen“. Das Gesetz heißt **Goldene Bulle**, nach dem goldenen Siegel an der Urkunde.
+          en: |
+            **What you can do after this page:** You explain who the prince-electors were and how the Golden Bull of 1356 regulated the election of the king.
+
+            For a long time many princes voted, and there was often a dispute over who the right king was. In 1356 Emperor Charles IV laid down in a law: seven princes elect the king. They are called **prince-electors**. "To elect" is "küren" in old German. The law is called the **Golden Bull**, after the golden seal on the charter.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: reich-gebiete }
+          orte: { data: reich-orte }
+          staende:
+            - id: kurfuersten
+              name: { de: "1356", en: "1356" }
+              gebiete: [koeln, trier, mainz, pfalz, sachsen, brandenburg, boehmen]
+              orte: [frankfurt, aachen]
+              satz:
+                de: "1356: Die sieben Kurfürstentümer: Mainz, Köln, Trier, die Pfalz, Sachsen, Brandenburg und Böhmen. Gewählt wird in Frankfurt."
+                en: "1356: The seven electorates: Mainz, Cologne, Trier, the Palatinate, Saxony, Brandenburg and Bohemia. The election is held in Frankfurt."
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55.5 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Schematische Karte der Kurfürstentümer.", en: "Sketch map of the electorates." }
+        nojs:
+          de: "Schematische Karte der sieben Kurfürstentümer von 1356: Mainz, Köln, Trier, Pfalz, Sachsen, Brandenburg und Böhmen. Orte: Frankfurt (Wahl) und Aachen."
+          en: "Sketch map of the seven electorates of 1356: Mainz, Cologne, Trier, Palatinate, Saxony, Brandenburg and Bohemia. Places: Frankfurt (election) and Aachen."
+  - type: section
+    id: regeln
+    title: { de: Die Regeln der Goldenen Bulle, en: The rules of the Golden Bull }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Drei der Kurfürsten waren Erzbischöfe: Mainz, Köln und Trier. Vier waren weltliche Fürsten: der König von Böhmen, der Pfalzgraf bei Rhein, der Herzog von Sachsen und der Markgraf von Brandenburg.
+
+            Der Erzbischof von Mainz musste die anderen nach dem Tod des Königs zusammenrufen. Sie wählten in Frankfurt. Entscheiden durfte die **Mehrheit**. Der Papst redete bei der Wahl nicht mehr mit.
+          en: |
+            Three of the electors were archbishops: Mainz, Cologne and Trier. Four were worldly princes: the king of Bohemia, the count palatine of the Rhine, the duke of Saxony and the margrave of Brandenburg.
+
+            The archbishop of Mainz had to call the others together after the king's death. They voted in Frankfurt. The **majority** could decide. The pope no longer had a say in the election.
+      - type: quote
+        text:
+          de: "Das Recht, den König zu wählen, liegt allein bei den Kurfürsten. Sie schwören, ohne geheime Absprache, Belohnung oder Bezahlung zu wählen."
+          en: "The right to elect the king lies with the electors alone. They swear to vote without secret deals, reward or payment."
+        origin:
+          author: { de: "Kaiser Karl IV.", en: "Emperor Charles IV" }
+          work: { de: "Goldene Bulle, eigene Nacherzählung", en: "Golden Bull, own retelling" }
+          year: 1356
+        source:
+          {
+            de: "eigene Nacherzählung nach der Goldenen Bulle (gemeinfrei)",
+            en: "own retelling of the Golden Bull (public domain)",
+          }
+        licence: CC-BY-4.0
+      - type: table
+        caption: { de: "Quellenkärtchen: Goldene Bulle", en: "Source card: Golden Bull" }
+        rowHeaders: true
+        rows:
+          - [
+              { de: "Was?", en: "What?" },
+              {
+                de: "Ein Gesetzbuch in Form einer Urkunde, lateinisch.",
+                en: "A book of law in the form of a charter, in Latin.",
+              },
+            ]
+          - [
+              { de: "Wer?", en: "Who?" },
+              { de: "Kaiser Karl IV. mit den Fürsten.", en: "Emperor Charles IV with the princes." },
+            ]
+          - [
+              { de: "Wann?", en: "When?" },
+              { de: "1356, in Nürnberg und Metz verkündet.", en: "1356, proclaimed in Nuremberg and Metz." },
+            ]
+          - [{ de: "Für wen?", en: "For whom?" }, { de: "Für das ganze Reich.", en: "For the whole empire." }]
+          - [
+              { de: "Warum?", en: "Why?" },
+              {
+                de: "Streit um die Königswürde sollte künftig ausgeschlossen sein.",
+                en: "Disputes over the kingship were to be ruled out in future.",
+              },
+            ]
+          - [
+              { de: "Überrest oder Tradition?", en: "Remains or tradition?" },
+              { de: "Überrest: Mehrere Ausfertigungen sind erhalten.", en: "Remains: several copies have survived." },
+            ]
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: koenig
+              art: herrscher
+              platz: oben
+              name: { de: König, en: King }
+              zeile: { de: "wird gewählt", en: "is elected" }
+              satzVon: { de: Der König, en: The king }
+              satzNach: { de: den König, en: the king }
+            - id: papst
+              art: amt
+              platz: unten-links
+              name: { de: Papst, en: Pope }
+              zeile: { de: "ohne Stimme bei der Wahl", en: "no vote in the election" }
+              satzVon: { de: Der Papst, en: The pope }
+              satzNach: { de: den Papst, en: the pope }
+            - id: kurfuersten
+              art: versammlung
+              platz: unten-rechts
+              name: { de: Kurfürsten, en: Prince-electors }
+              zeile: { de: "sieben Wähler", en: "seven electors" }
+              satzVon: { de: Die Kurfürsten, en: The prince-electors }
+              satzNach: { de: die Kurfürsten, en: the prince-electors }
+              mehrzahl: true
+          pfeile:
+            - { von: kurfuersten, nach: koenig, verb: waehlt }
+            - { von: papst, nach: koenig, verb: bestaetigt, weg: { de: "1356", en: "1356" } }
+          verben:
+            - { id: waehlt, text: { de: wählt, en: elect }, mehr: { de: wählen, en: elect } }
+            - { id: bestaetigt, text: { de: bestätigt, en: confirms }, mehr: { de: bestätigen, en: confirm } }
+          texte:
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+            weg: { de: bis, en: until }
+            titel: { de: "Machtdreieck: nach der Goldenen Bulle", en: "Triangle of power: after the Golden Bull" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            volk: { de: Volk, en: People }
+            amt: { de: Kirche, en: Church }
+            versammlung: { de: Kurfürsten, en: Prince-electors }
+            herrscher: { de: König, en: King }
+        nojs:
+          de: "Machtdreieck nach der Goldenen Bulle: Die Kurfürsten wählen den König. Dass der Papst den König bestätigt, gilt nicht mehr seit 1356."
+          en: "Triangle of power after the Golden Bull: The prince-electors elect the king. That the pope confirms the king no longer holds since 1356."
+      - type: definition
+        term: { de: Kurfürst, en: Prince-elector }
+        explanation:
+          de: Einer der sieben Fürsten, die den König wählen durften.
+          en: One of the seven princes who were allowed to elect the king.
+      - type: definition
+        term: { de: Goldene Bulle, en: Golden Bull }
+        explanation:
+          de: Das Gesetz von 1356, das die Wahl des Königs im Reich regelte.
+          en: The law of 1356 that regulated the election of the king in the empire.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: number
+        id: anzahl-kurfuersten
+        text:
+          de: "Wie viele Kurfürsten durften nach der Goldenen Bulle den König wählen?"
+          en: "How many prince-electors were allowed to elect the king according to the Golden Bull?"
+        answer: 7
+        tolerance: 0
+        mistakes:
+          - {
+              answer: 3,
+              message:
+                {
+                  de: "Drei waren die Erzbischöfe. Dazu kamen die weltlichen Fürsten.",
+                  en: "Three were the archbishops. The worldly princes came on top.",
+                },
+            }
+          - {
+              answer: 4,
+              message:
+                {
+                  de: "Vier waren die weltlichen Fürsten. Dazu kamen die Erzbischöfe.",
+                  en: "Four were the worldly princes. The archbishops came on top.",
+                },
+            }
+        explanation:
+          de: "Drei geistliche und vier weltliche Fürsten wählten den König."
+          en: "Three church princes and four worldly princes elected the king."
+      - type: multiple-choice
+        id: geistliche
+        text:
+          de: "Welche Kurfürsten waren Erzbischöfe? Wähle alle passenden."
+          en: "Which prince-electors were archbishops? Choose all that fit."
+        options:
+          - text: { de: Mainz, en: Mainz }
+            correct: true
+            info:
+              {
+                de: "Richtig. Der Erzbischof von Mainz rief die Wahl zusammen.",
+                en: "Right. The archbishop of Mainz called the election together.",
+              }
+          - text: { de: Köln, en: Cologne }
+            correct: true
+            info: { de: "Richtig. Köln war ein Erzbistum.", en: "Right. Cologne was an archbishopric." }
+          - text: { de: Trier, en: Trier }
+            correct: true
+            info: { de: "Richtig. Auch Trier hatte einen Erzbischof.", en: "Right. Trier too had an archbishop." }
+          - text: { de: Sachsen, en: Saxony }
+            correct: false
+            info:
+              {
+                de: "Sachsen wurde von einem Herzog regiert, also von einem weltlichen Fürsten.",
+                en: "Saxony was ruled by a duke, a worldly prince.",
+              }
+          - text: { de: Böhmen, en: Bohemia }
+            correct: false
+            info:
+              {
+                de: "Böhmen hatte einen König, also einen weltlichen Herrscher.",
+                en: "Bohemia had a king, a worldly ruler.",
+              }
+        explanation:
+          de: "Drei der sieben Kurfürsten waren Erzbischöfe. Die vier anderen waren weltliche Fürsten."
+          en: "Three of the seven prince-electors were archbishops. The other four were worldly princes."
+      - type: ordering
+        id: wahl-ablauf
+        text:
+          de: "Bring den Ablauf einer Königswahl nach der Goldenen Bulle in die richtige Reihenfolge."
+          en: "Put the course of a royal election according to the Golden Bull in the right order."
+        items:
+          - { de: "Der König stirbt.", en: "The king dies." }
+          - {
+              de: "Der Erzbischof von Mainz ruft die Kurfürsten nach Frankfurt.",
+              en: "The archbishop of Mainz calls the prince-electors to Frankfurt.",
+            }
+          - { de: "Die Kurfürsten schwören, ehrlich zu wählen.", en: "The prince-electors swear to vote honestly." }
+          - { de: "Die Mehrheit der Stimmen entscheidet.", en: "The majority of the votes decides." }
+        explanation:
+          de: "Nach dem Tod des Königs rief Mainz die Wähler zusammen. Dann folgten Eid und Wahl."
+          en: "After the king's death Mainz called the electors together. Then came the oath and the vote."
+      - type: true-false
+        id: papst-bestaetigt
+        text:
+          de: "Nach der Goldenen Bulle musste der Papst die Wahl des Königs bestätigen."
+          en: "According to the Golden Bull the pope had to confirm the election of the king."
+        answer: false
+        explanation:
+          de: "Falsch. Die Wahl war von der Zustimmung des Papstes gelöst. Der Gewählte hatte alle Rechte eines Königs."
+          en: "False. The election was freed from the pope's consent. The man elected held all the rights of a king."
+  - type: section
+    id: urteil
+    title: { de: Dein Urteil, en: Your verdict }
+    blocks:
+      - type: text
+        text:
+          de: "**Leitfrage: Warum wurden am Ende die Fürsten so stark, dass sie den König wählten?** Und: **Wer bestimmte im Reich: der König, der Papst oder die Fürsten?**"
+          en: "**Key question: Why did the princes become so strong in the end that they elected the king?** And: **Who decided in the empire: the king, the pope or the princes?**"
+      - type: single-choice
+        id: urteil-reich
+        text:
+          de: "Wer bestimmte im Reich am Ende des Mittelalters am meisten?"
+          en: "Who decided most in the empire at the end of the Middle Ages?"
+        options:
+          - text:
+              {
+                de: "Die Fürsten. Sie hatten eigene Rechte und wählten den König.",
+                en: "The princes. They had rights of their own and elected the king.",
+              }
+            correct: true
+            info:
+              de: "Richtig. Das zeigen die Urkunden von 1220 und 1232 und die Goldene Bulle."
+              en: "Right. The charters of 1220 and 1232 and the Golden Bull show this."
+          - text: { de: "Der Papst. Er bestätigte jeden König.", en: "The pope. He confirmed every king." }
+            correct: false
+            info:
+              de: "Die Goldene Bulle löste die Wahl von der Zustimmung des Papstes."
+              en: "The Golden Bull freed the election from the pope's consent."
+          - text:
+              {
+                de: "Der König allein. Er herrschte über das ganze Reich.",
+                en: "The king alone. He ruled the whole empire.",
+              }
+            correct: false
+            info:
+              de: "Der König hatte viele Rechte an die Fürsten abgegeben und wurde von ihnen gewählt."
+              en: "The king had given many rights to the princes and was elected by them."
+        explanation:
+          de: "Im Machtdreieck wuchs die Ecke der Fürsten. Der König war auf sie angewiesen, und der Papst hatte bei der Wahl nichts mehr zu sagen."
+          en: "In the triangle of power the corner of the princes grew. The king depended on them, and the pope no longer had a say in the election."
+  - type: section
+    id: heute
+    title: { de: Und heute?, en: And today? }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Rechte der Fürsten waren der Anfang einer langen Entwicklung. Noch heute ist Deutschland **föderal**: Die Bundesländer haben eigene Rechte, zum Beispiel bei der Schule. Der Bund und die Länder teilen sich die Macht.
+          en: |
+            The rights of the princes were the start of a long development. Even today Germany is **federal**: the states have rights of their own, for example for schools. The federation and the states share power.
+      - type: definition
+        term: { de: Föderalismus, en: Federalism }
+        explanation:
+          de: Ein Staat, in dem Bund und Länder die Macht teilen.
+          en: A state in which the federation and the states share power.
+      - type: true-false
+        id: foederal-heute
+        text:
+          de: "In Deutschland haben heute die Bundesländer eigene Rechte, zum Beispiel bei der Schule."
+          en: "In Germany today the states have rights of their own, for example for schools."
+        answer: true
+        explanation:
+          de: "Richtig. Das Bundesland entscheidet viel über seine Schulen. Das ist eine Folge der langen Geschichte der Landesherrschaft."
+          en: "Right. The state decides a lot about its schools. This is a consequence of the long history of territorial rule."

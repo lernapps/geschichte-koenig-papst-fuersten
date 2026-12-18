@@ -153,7 +153,7 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Auftrag: Checkpoints melden, nicht warten; Musterseite per Nachricht gemeldet
-- [ ] Seiten Kapitel 1: ueberblick (recap), investiturstreit, canossa mit Urteil; Machtdreieck Stand 2
+- [x] Seiten Kapitel 1: ueberblick (recap), investiturstreit, canossa mit Urteil; Machtdreieck Stand 2
 - [ ] Kapitel 2: ueberblick (recap Lehnswesen), fuerstenmacht mit Karte Europa G-02 (Flickenteppich)
 - [ ] Kapitel 2: kurfuersten (Goldene Bulle, Urteil, Gegenwartsbezug Föderalismus), Glossar, Medienübersicht, Englisch vollständig
 <!-- tasks: pages (3 added): the other pages or screens, after the pattern -->
