@@ -80,3 +80,9 @@ Primary texts (Brief Gregors VII., Dictatus papae, Goldene Bulle) only as own pa
 3. Write each page in de, then the English page tree; copy section ids.
 4. Add components only by copying G-01..G-04; data into `src/data/`.
 5. Add glossary terms once; run `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`; commit.
+
+## Rules learned from mistakes
+
+- `ordering`: no digit in any option, not even in brackets; numbers go to feedback and solution.
+- A glossary term is defined once per app; a `text` with ": " or ", " in a flow map gets double quotes.
+- No class level in any text, title, description or README.
