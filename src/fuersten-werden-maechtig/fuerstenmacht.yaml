@@ -16,11 +16,11 @@ blocks:
           de: |
             **Das kannst du nach dieser Seite:** Du erklärst, warum im Reich die Fürsten immer mächtiger wurden und die Macht des Königs abnahm.
 
-            Beim Streit um Canossa hast du gesehen: Die Fürsten konnten dem König drohen. Hier siehst du, was daraus wurde. Schalte zwischen den beiden Ständen um. Die Karte ist ein **Schema**, keine genaue Karte. Sie zeigt eine Auswahl.
+            Beim Streit um Canossa hast du gesehen: Die Fürsten konnten dem König drohen. Hier siehst du, was daraus wurde. Schalte zwischen den beiden Ständen um. Die Karte ist ein **Schema**, keine genaue Karte. Sie zeigt eine Auswahl. Die Küsten stammen von Natural Earth (gemeinfrei), die Gebiete sind eigene grobe Zeichnungen.
           en: |
             **What you can do after this page:** You explain why the princes in the empire grew more and more powerful and the power of the king shrank.
 
-            At Canossa you saw: the princes could threaten the king. Here you see what came of it. Switch between the two stages. The map is a **sketch**, not an exact map. It shows a selection.
+            At Canossa you saw: the princes could threaten the king. Here you see what came of it. Switch between the two stages. The map is a **sketch**, not an exact map. It shows a selection. The coasts come from Natural Earth (public domain), the areas are my own rough drawings.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -33,8 +33,8 @@ blocks:
               gebiete: [reich]
               orte: [aachen]
               satz:
-                de: "Um 1100: Das Reich ist ein Königreich. Der König herrscht über das ganze Gebiet."
-                en: "About 1100: The empire is a kingdom. The king rules the whole area."
+                de: "Um 1100: Das Reich ist ein Königreich. Die Macht liegt vor allem beim König und den Herzögen."
+                en: "About 1100: The empire is a kingdom. Power lies mainly with the king and the dukes."
               ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55.5 }
             - id: um-1250
               name: { de: "um 1250", en: "about 1250" }
@@ -81,25 +81,29 @@ blocks:
       - type: text
         text:
           de: |
-            Es gab drei Gründe. Erstens vererbten Fürsten ihr Land an ihre Söhne. Aus dem Lehen wurde Familienbesitz. Zweitens nutzten sie den Streit des Königs mit dem Papst. 1077 wählten sie Rudolf von Rheinfelden zum Gegenkönig. Er musste versprechen, dass der König auch künftig gewählt wird. Drittens brauchte der König ihre Hilfe. Kaiser Friedrich II. lebte meist in Italien. Dafür gab er den Fürsten Rechte ab.
+            Es gab drei Gründe. Erstens vererbten Fürsten ihr Land an ihre Söhne. Aus dem Lehen wurde Familienbesitz. Zweitens nutzten sie den Streit des Königs mit dem Papst. 1077 wählten sie Rudolf von Rheinfelden zum Gegenkönig. Nach späteren Berichten musste er versprechen, dass der König auch künftig gewählt wird. Drittens brauchte der König ihre Hilfe. Kaiser Friedrich II. lebte meist in Italien, und sein Sohn König Heinrich (VII.) brauchte die Fürsten. Dafür gaben sie den Fürsten Rechte ab.
           en: |
-            There were three reasons. First, princes passed their land on to their sons. The fief became family property. Second, they used the quarrel between the king and the pope. In 1077 they elected Rudolf of Rheinfelden as rival king. He had to promise that kings would also be elected in future. Third, the king needed their help. Emperor Frederick II lived mostly in Italy. In return he gave rights to the princes.
+            There were three reasons. First, princes passed their land on to their sons. The fief became family property. Second, they used the quarrel between the king and the pope. In 1077 they elected Rudolf of Rheinfelden as rival king. According to later reports he had to promise that kings would also be elected in future. Third, the king needed their help. Emperor Frederick II lived mostly in Italy, and his son King Henry (VII) needed the princes. In return they gave rights to the princes.
       - type: quote
         text:
-          de: "Der König verzichtet im Land der Fürsten darauf, Münzen oder Zölle einzuführen und Burgen oder Städte zu bauen."
-          en: "In the land of the princes the king gives up introducing coins or tolls and building castles or towns."
+          de: "Der König verzichtet im Land der Fürsten darauf, Münzen zu prägen, Zölle zu verlangen und Burgen oder Städte zu bauen."
+          en: "In the land of the princes the king gives up minting coins, charging tolls and building castles or towns."
         origin:
-          author: { de: "Kaiser Friedrich II.", en: "Emperor Frederick II" }
+          author:
+            {
+              de: "König Heinrich (VII.), bestätigt von Kaiser Friedrich II.",
+              en: "King Henry (VII), confirmed by Emperor Frederick II",
+            }
           work:
             {
-              de: "Zugeständnisse an die Fürsten, eigene Nacherzählung",
-              en: "Concessions to the princes, own retelling",
+              de: "Statut zugunsten der Fürsten, eigene Nacherzählung",
+              en: "Statute in favour of the princes, own retelling",
             }
-          year: 1220
+          year: 1231
         source:
           {
-            de: "eigene Nacherzählung nach der Urkunde von 1220, ausgeweitet 1232 (gemeinfrei)",
-            en: "own retelling of the charter of 1220, extended in 1232 (public domain)",
+            de: "eigene Nacherzählung nach der Urkunde von 1231, bestätigt 1232 (gemeinfrei)",
+            en: "own retelling of the charter of 1231, confirmed in 1232 (public domain)",
           }
         licence: CC-BY-4.0
       - type: table
@@ -110,12 +114,15 @@ blocks:
               { de: "Was?", en: "What?" },
               { de: "Eine Urkunde mit Rechten für die Fürsten.", en: "A charter with rights for the princes." },
             ]
-          - [{ de: "Wer?", en: "Who?" }, { de: "Kaiser Friedrich II.", en: "Emperor Frederick II." }]
+          - [
+              { de: "Wer?", en: "Who?" },
+              { de: "Heinrich (VII.) und Friedrich II.", en: "Henry (VII) and Frederick II." },
+            ]
           - [
               { de: "Wann?", en: "When?" },
               {
-                de: "1220 für geistliche Fürsten, 1231 und 1232 für alle.",
-                en: "1220 for church princes, 1231 and 1232 for all.",
+                de: "1220 für geistliche Fürsten, 1231 und 1232 für alle Fürsten. Das Zitat stammt aus dem Statut von 1231.",
+                en: "1220 for church princes, 1231 and 1232 for all princes. The quote comes from the statute of 1231.",
               },
             ]
           - [
@@ -228,9 +235,9 @@ blocks:
           en: "The king no longer kept everything. What could the princes now do in their own land? Match them."
         pairs:
           - left: { de: Münzen, en: Coins }
-            right: { de: "selbst einführen", en: "introduce themselves" }
+            right: { de: "selbst prägen", en: "mint themselves" }
           - left: { de: Zölle, en: Tolls }
-            right: { de: "selbst erheben", en: "collect themselves" }
+            right: { de: "selbst verlangen", en: "charge themselves" }
           - left: { de: Burgen, en: Castles }
             right: { de: "selbst bauen", en: "build themselves" }
         distractors:
@@ -274,9 +281,9 @@ blocks:
       - type: true-false
         id: quelle-friedrich
         text:
-          de: "Die Urkunde Friedrichs II. zeigt, dass der König freiwillig Macht abgab, weil er etwas von den Fürsten brauchte."
-          en: "The charter of Frederick II shows that the king gave up power willingly because he needed something from the princes."
+          de: "Die Urkunde zeigt, dass der König Rechte abgab, weil er etwas von den Fürsten brauchte."
+          en: "The charter shows that the king gave up rights because he needed something from the princes."
         answer: true
         explanation:
-          de: "Richtig. Friedrich brauchte unter anderem die Zustimmung der Fürsten zur Wahl seines Sohnes. Darum gab er Rechte ab."
-          en: "Right. Frederick needed, among other things, the princes' consent to elect his son. That is why he gave up rights."
+          de: "Richtig. Die Könige brauchten die Zustimmung der Fürsten, zum Beispiel für die Wahl des Sohnes. Darum gaben sie Rechte ab."
+          en: "Right. The kings needed the princes' consent, for example to elect the son. That is why they gave up rights."

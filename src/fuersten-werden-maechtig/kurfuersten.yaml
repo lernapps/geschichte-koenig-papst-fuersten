@@ -16,11 +16,11 @@ blocks:
           de: |
             **Das kannst du nach dieser Seite:** Du erklärst, wer die Kurfürsten waren und wie die Goldene Bulle von 1356 die Wahl des Königs regelte.
 
-            Lange wählten viele Fürsten, und oft gab es Streit, wer der richtige König war. 1356 legte Kaiser Karl IV. in einem Gesetz fest: Sieben Fürsten wählen den König. Sie heißen **Kurfürsten**. „Küren“ ist ein altes Wort für „wählen“. Das Gesetz heißt **Goldene Bulle**, nach dem goldenen Siegel an der Urkunde.
+            Lange wählten viele Fürsten, und oft gab es Streit, wer der richtige König war. 1356 schrieb Kaiser Karl IV. in einem Gesetz fest, was sich seit dem 13. Jahrhundert herausgebildet hatte: Sieben Fürsten wählen den König. Sie heißen **Kurfürsten**. „Küren“ ist ein altes Wort für „wählen“. Das Gesetz heißt **Goldene Bulle**, nach dem goldenen Siegel an der Urkunde.
           en: |
             **What you can do after this page:** You explain who the prince-electors were and how the Golden Bull of 1356 regulated the election of the king.
 
-            For a long time many princes voted, and there was often a dispute over who the right king was. In 1356 Emperor Charles IV laid down in a law: seven princes elect the king. They are called **prince-electors**. "To elect" is "küren" in old German. The law is called the **Golden Bull**, after the golden seal on the charter.
+            For a long time many princes voted, and there was often a dispute over who the right king was. In 1356 Emperor Charles IV wrote down in a law what had developed since the 13th century: seven princes elect the king. They are called **prince-electors**. "To elect" is "küren" in old German. The law is called the **Golden Bull**, after the golden seal on the charter.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -60,11 +60,11 @@ blocks:
           de: |
             Drei der Kurfürsten waren Erzbischöfe: Mainz, Köln und Trier. Vier waren weltliche Fürsten: der König von Böhmen, der Pfalzgraf bei Rhein, der Herzog von Sachsen und der Markgraf von Brandenburg.
 
-            Der Erzbischof von Mainz musste die anderen nach dem Tod des Königs zusammenrufen. Sie wählten in Frankfurt. Entscheiden durfte die **Mehrheit**. Der Papst redete bei der Wahl nicht mehr mit.
+            Der Erzbischof von Mainz musste die anderen nach dem Tod des Königs zusammenrufen. Sie wählten in Frankfurt. Entscheiden durfte die **Mehrheit**. Schon seit 1338 galt: Der Gewählte ist König, auch ohne Zustimmung des Papstes. Die Goldene Bulle schrieb das Verfahren 1356 fest.
           en: |
-            Three of the electors were archbishops: Mainz, Cologne and Trier. Four were worldly princes: the king of Bohemia, the count palatine of the Rhine, the duke of Saxony and the margrave of Brandenburg.
+            Three of the electors were archbishops: Mainz, Cologne and Trier. Four were secular (non-church) princes: the king of Bohemia, the count palatine of the Rhine, the duke of Saxony and the margrave of Brandenburg.
 
-            The archbishop of Mainz had to call the others together after the king's death. They voted in Frankfurt. The **majority** could decide. The pope no longer had a say in the election.
+            The archbishop of Mainz had to call the others together after the king's death. They voted in Frankfurt. The **majority** could decide. Since 1338 it had held that the man elected is king, even without the pope's consent. The Golden Bull wrote the procedure down in 1356.
       - type: quote
         text:
           de: "Das Recht, den König zu wählen, liegt allein bei den Kurfürsten. Sie schwören, ohne geheime Absprache, Belohnung oder Bezahlung zu wählen."
@@ -138,7 +138,7 @@ blocks:
               mehrzahl: true
           pfeile:
             - { von: kurfuersten, nach: koenig, verb: waehlt }
-            - { von: papst, nach: koenig, verb: bestaetigt, weg: { de: "1356", en: "1356" } }
+            - { von: papst, nach: koenig, verb: bestaetigt, weg: { de: "1338", en: "1338" } }
           verben:
             - { id: waehlt, text: { de: wählt, en: elect }, mehr: { de: wählen, en: elect } }
             - { id: bestaetigt, text: { de: bestätigt, en: confirms }, mehr: { de: bestätigen, en: confirm } }
@@ -153,8 +153,8 @@ blocks:
             versammlung: { de: Kurfürsten, en: Prince-electors }
             herrscher: { de: König, en: King }
         nojs:
-          de: "Machtdreieck nach der Goldenen Bulle: Die Kurfürsten wählen den König. Dass der Papst den König bestätigt, gilt nicht mehr seit 1356."
-          en: "Triangle of power after the Golden Bull: The prince-electors elect the king. That the pope confirms the king no longer holds since 1356."
+          de: "Machtdreieck nach der Goldenen Bulle: Die Kurfürsten wählen den König. Dass der Papst den König bestätigt, gilt nicht mehr seit 1338."
+          en: "Triangle of power after the Golden Bull: The prince-electors elect the king. That the pope confirms the king no longer holds since 1338."
       - type: definition
         term: { de: Kurfürst, en: Prince-elector }
         explanation:
@@ -180,22 +180,16 @@ blocks:
           - {
               answer: 3,
               message:
-                {
-                  de: "Drei waren die Erzbischöfe. Dazu kamen die weltlichen Fürsten.",
-                  en: "Three were the archbishops. The worldly princes came on top.",
-                },
+                { de: "Zähle alle Wähler, nicht nur eine Gruppe.", en: "Count all the electors, not only one group." },
             }
           - {
               answer: 4,
               message:
-                {
-                  de: "Vier waren die weltlichen Fürsten. Dazu kamen die Erzbischöfe.",
-                  en: "Four were the worldly princes. The archbishops came on top.",
-                },
+                { de: "Zähle alle Wähler, nicht nur eine Gruppe.", en: "Count all the electors, not only one group." },
             }
         explanation:
           de: "Drei geistliche und vier weltliche Fürsten wählten den König."
-          en: "Three church princes and four worldly princes elected the king."
+          en: "Three church princes and four secular (non-church) princes elected the king."
       - type: multiple-choice
         id: geistliche
         text:
@@ -220,18 +214,18 @@ blocks:
             info:
               {
                 de: "Sachsen wurde von einem Herzog regiert, also von einem weltlichen Fürsten.",
-                en: "Saxony was ruled by a duke, a worldly prince.",
+                en: "Saxony was ruled by a duke, a secular (non-church) prince.",
               }
           - text: { de: Böhmen, en: Bohemia }
             correct: false
             info:
               {
                 de: "Böhmen hatte einen König, also einen weltlichen Herrscher.",
-                en: "Bohemia had a king, a worldly ruler.",
+                en: "Bohemia had a king, a secular (non-church) ruler.",
               }
         explanation:
           de: "Drei der sieben Kurfürsten waren Erzbischöfe. Die vier anderen waren weltliche Fürsten."
-          en: "Three of the seven prince-electors were archbishops. The other four were worldly princes."
+          en: "Three of the seven prince-electors were archbishops. The other four were secular (non-church) princes."
       - type: ordering
         id: wahl-ablauf
         text:
@@ -268,8 +262,8 @@ blocks:
       - type: single-choice
         id: urteil-reich
         text:
-          de: "Wer bestimmte im Reich am Ende des Mittelalters am meisten?"
-          en: "Who decided most in the empire at the end of the Middle Ages?"
+          de: "Wer bestimmte im Reich im 14. Jahrhundert am meisten?"
+          en: "Who decided most in the empire in the 14th century?"
         options:
           - text:
               {
@@ -304,7 +298,7 @@ blocks:
       - type: text
         text:
           de: |
-            Die Rechte der Fürsten waren der Anfang einer langen Entwicklung. Noch heute ist Deutschland **föderal**: Die Bundesländer haben eigene Rechte, zum Beispiel bei der Schule. Der Bund und die Länder teilen sich die Macht.
+            Die starke Stellung der Fürsten prägte die deutsche Geschichte lange. Noch heute ist Deutschland **föderal**: Die Bundesländer haben eigene Rechte, zum Beispiel bei der Schule. Der Bund und die Länder teilen sich die Macht.
           en: |
             The rights of the princes were the start of a long development. Even today Germany is **federal**: the states have rights of their own, for example for schools. The federation and the states share power.
       - type: definition
@@ -319,5 +313,5 @@ blocks:
           en: "In Germany today the states have rights of their own, for example for schools."
         answer: true
         explanation:
-          de: "Richtig. Das Bundesland entscheidet viel über seine Schulen. Das ist eine Folge der langen Geschichte der Landesherrschaft."
-          en: "Right. The state decides a lot about its schools. This is a consequence of the long history of territorial rule."
+          de: "Richtig. Das Bundesland entscheidet viel über seine Schulen. Das erinnert an die lange Geschichte der Landesherrschaft."
+          en: "Right. The state decides a lot about its schools. This is reminiscent of the long history of territorial rule."

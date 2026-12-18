@@ -32,9 +32,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Heinrich** (echt, nach seinem Brief von 1076, eigene Übersetzung, sinngemäß): Er sei König durch Gottes Ordnung. Der Papst habe kein Recht, ihn abzusetzen. Gregor sei für ihn kein richtiger Papst mehr.
+            **Heinrich** (echter Mensch, nach seinem Brief von 1076, eigene Übersetzung, sinngemäß): Er sei König durch Gottes Ordnung. Der Papst habe kein Recht, ihn abzusetzen. Gregor sei für ihn kein richtiger Papst mehr.
           en: |
-            **Henry** (real, after his letter of 1076, own translation, in sense): He was king by God's order. The pope had no right to depose him. For him Gregory was no true pope any more.
+            **Henry** (real person, after his letter of 1076, own translation in my own words): He was king by God's order. The pope had no right to depose him. For him Gregory was no true pope any more.
       - type: table
         caption: { de: "Quellenkärtchen: Brief Heinrichs IV.", en: "Source card: letter of Henry IV" }
         rowHeaders: true
@@ -72,9 +72,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Gregor** (echt, nach seinem Brief an die deutschen Fürsten, 1077, eigene Nacherzählung): Der König habe drei Tage vor dem Tor gestanden, barfuß und in einem Büßergewand, ohne königlichen Prunk. Er habe unter Tränen um Erbarmen gebeten, bis alle Anwesenden Mitleid hatten.
+            **Gregor** (echter Mensch, nach seinem Brief an die deutschen Fürsten, 1077, eigene Nacherzählung): Der König habe drei Tage vor dem Tor gestanden, barfuß und in einem Büßergewand, ohne königlichen Prunk. Er habe unter Tränen um Erbarmen gebeten, bis alle Anwesenden Mitleid hatten.
           en: |
-            **Gregory** (real, after his letter to the German princes, 1077, own retelling): The king had stood three days in front of the gate, barefoot and in a penitent's robe, without royal splendour. He had begged for mercy in tears until all who were there felt pity.
+            **Gregory** (real person, after his letter to the German princes, 1077, own retelling): The king had stood three days in front of the gate, barefoot and in a penitent's robe, without royal splendour. He had begged for mercy in tears until all who were there felt pity.
       - type: table
         caption: { de: "Quellenkärtchen: Brief Gregors VII.", en: "Source card: letter of Gregory VII" }
         rowHeaders: true
@@ -95,8 +95,8 @@ blocks:
           - [
               { de: "Warum?", en: "Why?" },
               {
-                de: "Der Papst wollte zeigen, dass der König ihm gehorchte.",
-                en: "The pope wanted to show that the king obeyed him.",
+                de: "Der Papst rechtfertigte sich und zeigte seine Sicht.",
+                en: "The pope justified himself and showed his view.",
               },
             ]
           - [
@@ -109,15 +109,15 @@ blocks:
       - type: text
         text:
           de: |
-            **Die Fürsten** hatten Heinrich ein Ultimatum gestellt. Sie trafen sich im Oktober 1076 in Tribur. Wenn der Papst ihn nicht bis Februar 1077 vom Bann löste, würden sie einen neuen König wählen. Das war der Grund für Canossa: Heinrich musste den Bann loswerden, sonst verlor er die Krone.
+            **Die Fürsten** hatten Heinrich ein Ultimatum gestellt. Sie trafen sich im Oktober 1076 in Tribur. Wenn der Papst ihn nicht bis Februar 1077 vom Bann löste, würden sie einen neuen König wählen. Das war der Grund für Canossa: Heinrich musste den Bann loswerden, sonst verlor er die Krone. Danach ging der Streit weiter: 1080 bannte Gregor ihn erneut.
           en: |
-            **The princes** had given Henry an ultimatum. They met in Tribur in October 1076. If the pope did not free him from the ban by February 1077, they would elect a new king. That was the reason for Canossa: Henry had to get rid of the ban, or he would lose the crown.
+            **The princes** had given Henry an ultimatum. They met in Tribur in October 1076. If the pope did not free him from the ban by February 1077, they would elect a new king. That was the reason for Canossa: Henry had to get rid of the ban, or he would lose the crown. The quarrel went on: in 1080 Gregory banned him again.
       - type: text
         text:
           de: |
-            **Darstellung (19. Jahrhundert):** Im Jahr 1872 sagte der Kanzler Bismarck im Reichstag, man gehe nicht nach Canossa. Seitdem steht der Satz für ein Nachgeben vor einer Macht. Dieser Satz sagt mehr über 1872 als über 1077.
+            **Darstellung (19. Jahrhundert, eine spätere Sicht):** Im Jahr 1872 sagte der Kanzler Bismarck im Reichstag, man gehe nicht nach Canossa. Seitdem steht der Satz für ein Nachgeben vor einer Macht. Dieser Satz sagt mehr über 1872 als über 1077.
           en: |
-            **Representation (19th century):** In 1872 the chancellor Bismarck said in the Reichstag that Germany would not go to Canossa. Ever since, the phrase stands for giving in to a power. This phrase says more about 1872 than about 1077.
+            **Later view (19th century):** In 1872 the chancellor Bismarck said in the Reichstag that Germany would not go to Canossa. Ever since, the phrase stands for giving in to a power. This phrase says more about 1872 than about 1077.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -215,19 +215,20 @@ blocks:
           de: "Wer sagte oder tat was? Ordne zu."
           en: "Who said or did what? Match them."
         pairs:
-          - left: { de: "Heinrich (echt)", en: "Henry (real)" }
-            right: { de: "Ich bin König durch Gottes Ordnung.", en: "I am king by God's order." }
-          - left: { de: "Gregor (echt)", en: "Gregory (real)" }
+          - left: { de: "Heinrich (echter Mensch)", en: "Henry (real person)" }
+            right:
+              { de: "Heinrich: Ich bin von Gott eingesetzt (sinngemäß).", en: "Henry: I am set up by God (in sense)." }
+          - left: { de: "Gregor (echter Mensch)", en: "Gregory (real person)" }
             right:
               {
-                de: "Der König stand drei Tage büßend vor dem Tor.",
-                en: "The king stood three days doing penance at the gate.",
+                de: "Gregor berichtet: Der König stand drei Tage büßend vor dem Tor.",
+                en: "Gregory reports: The king stood three days doing penance at the gate.",
               }
           - left: { de: "Die Fürsten", en: "The princes" }
             right:
               {
-                de: "Wir wählen einen neuen König, wenn der Bann bleibt.",
-                en: "We will elect a new king if the ban stays.",
+                de: "Die Fürsten drohten: Bleibt der Bann, wählen sie einen neuen König.",
+                en: "The princes threatened: if the ban stays, they will elect a new king.",
               }
         explanation:
           de: "Jede Seite hatte ihr eigenes Ziel. Das erkennst du an dem, was sie sagt oder tut."
@@ -235,8 +236,8 @@ blocks:
       - type: multiple-choice
         id: belege
         text:
-          de: "Welche Belege zeigen, dass Canossa auch für Heinrich ein Erfolg war? Wähle alle passenden."
-          en: "Which pieces of evidence show that Canossa was also a success for Henry? Choose all that fit."
+          de: "Welche Aussagen zeigen, dass Canossa auch für Heinrich ein Erfolg war? Wähle alle passenden."
+          en: "Which statements show that Canossa was also a success for Henry? Choose all that fit."
         options:
           - text: { de: "Der Papst löste den Bann.", en: "The pope lifted the ban." }
             correct: true
@@ -245,13 +246,13 @@ blocks:
               en: "Right. With this he was a member of the church again."
           - text:
               {
-                de: "Den Fürsten fehlte nun der Grund für ein Ultimatum.",
-                en: "The princes now lacked the reason for an ultimatum.",
+                de: "Die Fürsten konnten sich nicht mehr auf den Bann berufen.",
+                en: "The princes could no longer point to the ban.",
               }
             correct: true
             info:
-              de: "Richtig. Ihr Ultimatum galt dem Bann."
-              en: "Right. Their ultimatum was about the ban."
+              de: "Richtig. Ihr Ultimatum galt dem Bann. Trotzdem wählten sie im März 1077 mit Rudolf von Rheinfelden einen Gegenkönig."
+              en: "Right. Their ultimatum was about the ban. Still, in March 1077 they elected a rival king, Rudolf of Rheinfelden."
           - text: { de: "Heinrich gab seine Krone ab.", en: "Henry gave up his crown." }
             correct: false
             info:
@@ -290,7 +291,7 @@ blocks:
         options:
           - text:
               {
-                de: "Beide Seiten hatten Gründe. Es hängt davon ab, ob man nach dem Recht der Kirche oder des Königs fragt.",
+                de: "Beide Seiten hatten Gründe, je nachdem, ob man das Recht der Kirche oder das Recht des Königs zum Maßstab nimmt.",
                 en: "Both sides had reasons. It depends on whether one asks by the law of the church or of the king.",
               }
             correct: true
@@ -299,7 +300,7 @@ blocks:
               en: "Right. Gregory saw himself as judge over the king, Henry as king set up by God. Both sources show only their own view."
           - text:
               {
-                de: "Der Papst hatte allein recht, denn der König kam zu ihm.",
+                de: "Der Papst hatte allein recht, denn der König kam zu ihm und bat um Gnade.",
                 en: "The pope alone was right, because the king came to him.",
               }
             correct: false
@@ -308,7 +309,7 @@ blocks:
               en: "Henry came for a reason: the princes' ultimatum. That proves no right of the pope."
           - text:
               {
-                de: "Der König hatte allein recht, denn er war von Gott eingesetzt.",
+                de: "Der König hatte allein recht, denn er war von Gott eingesetzt und der Papst war sein Gegner.",
                 en: "The king alone was right, because he was set up by God.",
               }
             correct: false

@@ -58,7 +58,11 @@ blocks:
                 text: { de: gibt Lehen an, en: grants land to },
                 mehr: { de: geben Lehen an, en: grant land to },
               }
-            - { id: kroent, text: { de: krönt, en: crowns }, mehr: { de: krönen, en: crown } }
+            - {
+                id: kroent,
+                text: { de: krönt zum Kaiser, en: crowns as emperor },
+                mehr: { de: krönen zum Kaiser, en: crown as emperor },
+              }
           texte:
             satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
             wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
@@ -79,7 +83,7 @@ blocks:
       - type: text
         text:
           de: |
-            Ein König wurde in drei Schritten König. Erstens **wählten** ihn die Fürsten. Zweitens **salbte** ihn ein Erzbischof mit heiligem Öl. Die **Salbung** sollte zeigen: Gott hat diesen König ausgewählt. Drittens wurde er **gekrönt** und bekam die Herrschaftszeichen. Von 936 bis 1531 fand die Krönung meist in Aachen statt.
+            Ein König wurde in drei Schritten König. Erstens **wählten** ihn die Fürsten. Zweitens **salbte** ihn ein Erzbischof (ein hoher Bischof) mit heiligem Öl. Die **Salbung** sollte zeigen: Gott hat diesen König ausgewählt. Drittens wurde er **gekrönt** und bekam die Herrschaftszeichen. Von 936 bis 1531 fand die Krönung meist in Aachen statt.
 
             Kaiser wurde ein König erst, wenn der Papst ihn in Rom krönte. Die Krone allein machte also niemanden zum König. Er brauchte die Wahl und die Zustimmung der Fürsten.
           en: |
@@ -93,9 +97,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein rechtmäßiger König. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Das Bild ist eine vereinfachte **Zeichnung**, eine Darstellung von heute. Es ist kein Foto der Originale.
+            **Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Das Bild ist eine vereinfachte **Zeichnung**, eine Darstellung von heute. Es ist kein Foto der Originale. Unten steht ein **Quellenkärtchen**. Es fragt auch: **Überrest** (ein Gegenstand oder Text aus der Zeit selbst) oder **Tradition** (später erzählt)?
           en: |
-            **Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The picture is a simplified **drawing**, a modern representation. It is not a photo of the originals.
+            **Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The picture is a simplified **drawing**, a modern representation. It is not a photo of the originals. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
       - type: labelled-figure
         image: images/herrschaftszeichen.svg
         alt:
@@ -111,7 +115,7 @@ blocks:
           - { x: 30, y: 55, text: { de: Reichsapfel, en: Orb } }
           - { x: 50, y: 45, text: { de: Zepter, en: Sceptre } }
           - { x: 70, y: 50, text: { de: Schwert, en: Sword } }
-          - { x: 90, y: 50, text: { de: Lanze, en: Lance } }
+          - { x: 90, y: 50, text: { de: Heilige Lanze, en: Holy Lance } }
       - type: table
         caption: { de: "Was sie zeigen sollten", en: "What they were meant to show" }
         header:
@@ -143,7 +147,7 @@ blocks:
           - [
               { de: Heilige Lanze, en: Holy Lance },
               {
-                de: "Reliquie, die als Lanze Christi galt: göttlicher Schutz im Kampf",
+                de: "Reliquie (ein heiliger Gegenstand), die als Lanze Christi galt: göttlicher Schutz im Kampf",
                 en: "relic believed to be the lance of Christ: divine protection in battle",
               },
             ]
@@ -168,8 +172,8 @@ blocks:
           - [
               { de: "Wann?", en: "When?" },
               {
-                de: "Im 10. oder 11. Jahrhundert. Fachleute streiten über das genaue Jahr.",
-                en: "In the 10th or 11th century. Experts disagree about the exact year.",
+                de: "Zwischen dem 10. und dem 12. Jahrhundert. Fachleute streiten über das genaue Jahr.",
+                en: "Between the 10th and 12th century. Experts disagree about the exact year.",
               },
             ]
           - [
@@ -246,8 +250,8 @@ blocks:
           en: "Whoever put on the crown was thereby an accepted king."
         answer: false
         explanation:
-          de: "Falsch. Die Zeichen halfen, aber der König brauchte die Wahl durch die Fürsten. Ohne ihre Zustimmung blieb er ein Anspruchsteller."
-          en: "False. The signs helped, but the king needed the election by the princes. Without their consent he remained a claimant."
+          de: "Falsch. Die Zeichen halfen, aber der König brauchte die Wahl durch die Fürsten. Ohne ihre Zustimmung wurde er nicht anerkannt."
+          en: "False. The signs helped, but the king needed the election by the princes. Without their consent he was not accepted."
       - type: single-choice
         id: warum-salbung
         text:

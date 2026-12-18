@@ -86,11 +86,11 @@ blocks:
           de: |
             Die deutschen Könige setzten Bischöfe seit langem selbst ein, mit **Ring und Stab**. Denn Bischöfe regierten für den König ein großes Stück des Reiches. Reformer in der Kirche sagten: Das ist falsch. Ein weltlicher Herrscher darf keine geistlichen Zeichen vergeben. Auch den Verkauf von Kirchenämtern für Geld wollten sie stoppen.
 
-            Papst Gregor VII. ging 1075 noch weiter. In einer Schrift hielt er fest, was der Papst darf. Ein Satz davon steht im Quellenkärtchen.
+            Papst Gregor VII. ging 1075 noch weiter. In einer Schrift hielt er fest, was der Papst darf. Ein Satz davon steht unten. Bald danach, 1076, erklärte Heinrich IV. den Papst für abgesetzt, und Gregor schloss ihn aus der Kirche aus.
           en: |
-            The German kings had appointed bishops themselves for a long time, with **ring and staff**. Bishops ran a large part of the empire for the king. Reformers in the church said: this is wrong. A worldly ruler must not hand out churchly signs. They also wanted to stop the sale of church offices for money.
+            The German kings had appointed bishops themselves for a long time, with **ring and staff**. Bishops ran a large part of the empire for the king. Reformers in the church said: this is wrong. A secular ruler must not hand out churchly signs. They also wanted to stop the sale of church offices for money.
 
-            Pope Gregory VII went further in 1075. In a text he wrote down what the pope may do. One sentence of it is on the source card.
+            Pope Gregory VII went further in 1075. In a text he wrote down what the pope may do. One sentence of it is below. Soon after, in 1076, Henry IV declared the pope deposed, and Gregory excluded him from the church.
       - type: quote
         text:
           de: "Dem Papst ist es erlaubt, Kaiser abzusetzen. Er kann Untertanen von ihrem Treueid gegenüber Ungerechten lösen."
@@ -156,7 +156,7 @@ blocks:
           de: |
             Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Worms im **Wormser Konkordat**. Der Kaiser gab die Investitur mit Ring und Stab auf. Er behielt ein Mitspracherecht, und er verlieh weiter die weltlichen Güter der Bischöfe. Keiner hatte ganz gewonnen.
           en: |
-            The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in Worms in the **Concordat of Worms**. The emperor gave up investiture with ring and staff. He kept a say in the choice, and he went on granting the worldly lands of the bishops. Neither side had won completely.
+            The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in Worms in the **Concordat of Worms**. The emperor gave up investiture with ring and staff. He kept a say in the choice, and he went on granting the secular lands of the bishops. Neither side had won completely.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -189,7 +189,7 @@ blocks:
         id: bischof-macht
         text:
           de: "Ein Bischof war nur ein Geistlicher und hatte keine weltliche Macht."
-          en: "A bishop was only a clergyman and had no worldly power."
+          en: "A bishop was only a clergyman and had no secular power."
         answer: false
         explanation:
           de: "Falsch. Bischöfe herrschten über Land und Burgen und regierten für den König. Darum war ihre Einsetzung so wichtig."
