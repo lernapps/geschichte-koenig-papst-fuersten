@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Eine kurze Wiederholung zu Kaiserkrönung, Heiligem Römischen Reich und Glauben im Mittelalter, dazu der Zeitstrahl.
+  en: A short reminder about the imperial coronation, the Holy Roman Empire and faith in the Middle Ages, plus the timeline.
+recap: [geschichte/kaiserkroenung-800, geschichte/heiliges-roemisches-reich, geschichte/glaube-im-mittelalter]
+blocks:
+  - type: text
+    text:
+      de: |
+        **Leitfrage: Wer bestimmte im Reich: der König, der Papst oder die Fürsten?**
+
+        Kannst du das schon? Wenn nicht, lies hier kurz nach.
+
+        - *Ich kann erklären, warum Karl der Große im Jahr 800 vom Papst zum Kaiser gekrönt wurde und was das für Kaiser und Papst bedeutete.* Der **Papst** ist das Oberhaupt der Kirche in Rom. Er krönte Karl. Seitdem galt: Ein Kaiser wird vom Papst gekrönt.
+        - *Ich kann erklären, wie unter Otto dem Großen das Heilige Römische Reich entstand und warum es mit dem Kaisertum verbunden war.* Otto wurde 962 zum Kaiser gekrönt. Sein Reich hieß später **Heiliges Römisches Reich**.
+        - *Ich kann erklären, welche Rolle der christliche Glaube und die Kirche im Leben der Menschen im Mittelalter spielten.* Fast alle Menschen waren Christen. Bischöfe und Äbte hatten viel Land und waren mächtig.
+      en: |
+        **Key question: Who decided in the empire: the king, the pope or the princes?**
+
+        Can you do this already? If not, read it here.
+
+        - *I can explain why the pope crowned Charlemagne emperor in 800 and what this meant for emperor and pope.* The **pope** is the head of the church in Rome. He crowned Charlemagne. From then on an emperor was crowned by the pope.
+        - *I can explain how the Holy Roman Empire came about under Otto the Great and why it was tied to the emperorship.* Otto was crowned emperor in 962. His empire was later called the **Holy Roman Empire**.
+        - *I can explain what role Christian faith and the church played in the lives of people in the Middle Ages.* Almost everybody was a Christian. Bishops and abbots owned a lot of land and were powerful.
+  - type: vue-component
+    component: ZeitstrahlAnzeige
+    props:
+      massstab: gross
+      abschnitt: { von: 936, bis: 1356, name: { de: "König, Papst und Fürsten", en: "King, pope and princes" } }
+      frueher:
+        - { name: { de: Kaiserkrönung Karls, en: "Charlemagne is crowned" }, jahr: 800 }
+      ereignisse:
+        - { name: { de: Canossa, en: Canossa }, jahr: 1077 }
+        - { name: { de: Wormser Konkordat, en: Concordat of Worms }, jahr: 1122 }
+        - { name: { de: Goldene Bulle, en: Golden Bull }, jahr: 1356 }
+      texte:
+        massstab: { de: "Maßstab: Epochen", en: "Scale: periods" }
+        kaestchen: { de: "", en: "" }
+        satz:
+          de: "Zeitstrahl: Der Explainer liegt im Mittelalter, von 936 bis 1356. Eingetragen sind Canossa 1077, das Wormser Konkordat 1122 und die Goldene Bulle 1356. Davor liegt die Kaiserkrönung Karls im Jahr 800."
+          en: "Timeline: This explainer lies in the Middle Ages, from 936 to 1356. Marked are Canossa 1077, the Concordat of Worms 1122 and the Golden Bull 1356. Before them comes Charlemagne's coronation in 800."
+        ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+        antike: { de: "Antike", en: "Ancient times" }
+        mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+        neuzeit: { de: "Neuzeit", en: "Modern times" }
+        schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+        christi: { de: "Christi Geburt", en: "Birth of Christ" }
+        heute: { de: "heute", en: "today" }
+        vChr: { de: "v. Chr.", en: "BC" }
+        ereignisse: { de: "Eingetragen:", en: "Marked:" }
+        davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+    nojs:
+      de: "Zeitstrahl mit vier Epochen. Der Explainer liegt im Mittelalter von 936 bis 1356. Eingetragen: 1077 Canossa, 1122 Wormser Konkordat, 1356 Goldene Bulle. Davor: 800 Kaiserkrönung Karls."
+      en: "Timeline with four periods. The explainer lies in the Middle Ages from 936 to 1356. Marked: 1077 Canossa, 1122 Concordat of Worms, 1356 Golden Bull. Before: 800 Charlemagne's coronation."

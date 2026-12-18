@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" role="img">
+  <title>Fünf Herrschaftszeichen, vereinfacht gezeichnet</title>
+  <rect width="500" height="200" fill="#f6efdc"/>
+  <g fill="#e0b441" stroke="#4a3a12" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Krone: Reif mit Bügel und Kreuz -->
+    <path d="M18 128 L18 92 L36 108 L50 80 L64 108 L82 92 L82 128 Z"/>
+    <path d="M22 92 Q50 52 78 92" fill="none"/>
+    <path d="M50 52 L50 30 M42 38 L58 38" fill="none"/>
+    <!-- Reichsapfel: Kugel mit Kreuz -->
+    <circle cx="150" cy="110" r="32"/>
+    <path d="M118 110 L182 110 M150 78 L150 142" fill="none"/>
+    <path d="M150 78 L150 52 M141 60 L159 60" fill="none"/>
+    <!-- Zepter: Stab mit Kugel -->
+    <path d="M250 168 L250 62" fill="none" stroke-width="7"/>
+    <circle cx="250" cy="46" r="16"/>
+    <!-- Schwert: Klinge, Parierstange, Griff -->
+    <path d="M350 22 L342 128 L358 128 Z"/>
+    <path d="M326 128 L374 128 M350 128 L350 172" fill="none" stroke-width="7"/>
+    <circle cx="350" cy="178" r="7"/>
+    <!-- Lanze: Schaft und Spitze -->
+    <path d="M450 178 L450 66" fill="none" stroke-width="6"/>
+    <path d="M450 24 L438 66 L462 66 Z"/>
+  </g>
+</svg>

@@ -1,10 +1,13 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: geschichte/mittelalter
+title:
+  de: König, Papst und Fürsten
+  en: King, pope and princes
+intro:
+  de: |
+    Im Heiligen Römischen Reich stritten der König, der Papst und die Fürsten um die Macht. Am Ende waren die Fürsten stark, und sie wählten den König. Du liest alte Quellen, deutest Herrschaftszeichen und urteilst selbst: Wer hatte in Canossa recht?
+  en: |
+    In the Holy Roman Empire the king, the pope and the princes fought over power. In the end the princes were strong, and they chose the king. You read old sources, interpret signs of power and give your own verdict: who was right at Canossa?
+languages: [de, en]
+chapters: [koenig-und-papst]
