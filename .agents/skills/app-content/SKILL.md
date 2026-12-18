@@ -5,59 +5,78 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer "König, Papst und Fürsten" (strand `geschichte/mittelalter`, languages de and en). Rules of the Geschichte
+epic (lernapps/apps#546) apply: Leitfrage and Urteil per chapter, Zeitstrahl at the start of each chapter, sources with
+a card, no class level in any text.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+No Lehrplan: the learning map `https://lernapps.net/apps/map/geschichte.json` gives competencies and order (strand
+`mittelalter`). No class level appears in titles or texts. Where the issue differs from the map, the map wins.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Chapter `koenig-und-papst`:
+- `koenigserhebung` — "Ich kann an einer Königserhebung erklären, wie Rituale und Symbole wie Salbung und Krone die
+  Herrschaft eines Königs rechtfertigten." Page `koenigserhebung`.
+- `investiturstreit` — "Ich kann erklären, worum Kaiser und Papst im Investiturstreit stritten und warum Heinrich IV.
+  nach Canossa ging." Pages `investiturstreit` and `canossa`.
+
+Chapter `fuersten-werden-maechtig`:
+- `fuerstenmacht` — "Ich kann erklären, warum im Heiligen Römischen Reich die Fürsten immer mächtiger wurden und die
+  Macht des Königs abnahm." Page `fuerstenmacht`.
+- `kurfuersten` — "Ich kann erklären, wer die Kurfürsten waren und wie die Goldene Bulle von 1356 die Wahl des Königs
+  regelte." Page `kurfuersten`.
+
+Recap pages (`recap`, no exercises): `ueberblick` in each chapter. Chapter 1: `kaiserkroenung-800`,
+`heiliges-roemisches-reich`, `glaube-im-mittelalter`. Chapter 2: `lehnswesen` (built in #510, not rebuilt here).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Each chapter starts with the recap page `ueberblick`: Leitfrage (text), Zeitstrahl (`vue-component` G-01), short
+repetition. A content page uses the section ids `einstieg`, then topic sections, then `uebung`. Chapter 1's last page
+`canossa` and chapter 2's last page `kurfuersten` end with `urteil` (answer to the Leitfrage with reasons) and
+`kurfuersten` also with `heute` (Gegenwartsbezug: Föderalismus). Each page has at least four exercises of mixed kinds,
+a source has its card (table), a figure per page. Max 350 words of reading text per page.
+
+Leitfrage of the explainer: "Wer bestimmt im Reich: der König, der Papst oder die Fürsten?" Chapter 1 asks: "Wer hatte
+in Canossa recht?"
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+"du". Terms: Machtdreieck, Herrschaftszeichen, Reichskleinodien, Investitur, Investiturstreit, Kirchenbann, Landesfürst,
+Kurfürst, Goldene Bulle. Each is explained at first use on every page and defined once in the glossary (a definition may
+exist only once per app). Dates: "1077", "1356", "um 1220", "11. Jahrhundert". English: plain English; "King of the
+Romans" only where needed, otherwise "king". Real people speak only with words from sources, in our own translation,
+marked "eigene Übersetzung". Invented figures carry the mark "erfunden".
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Quelle und Kontext: `quote` in `material` plus `single-choice` (what does it say about its time?).
+- Zuordnen: `matching` (Herrschaftszeichen – Bedeutung; Recht – Fürst oder König).
+- Reihenfolge: `ordering` without any number in the options (events of the Streit, steps of a Königswahl).
+- Urteil: `single-choice` (Urteilsart) plus `multiple-choice` (Belege), same question at the start and end.
+- Wahrheitsurteil: `true-false` with reason in the feedback.
+- Rechnen mit der Regel: `number` (Anzahl Kurfürsten, Mehrheit von sieben).
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Own SVG drawings in `src/images/`, named as drawings (Nachzeichnung or Zeichnung), no words fixed in the SVG
+(labels via `labelled-figure`, `image: { de, en }` only for text-free images). Components, display only, copied from
+the epic's `vorgaben` branch with origin in the file header: `ZeitstrahlAnzeige` (G-01), `KarteAnzeige` (G-02, Grundkarte
+Europa in `src/data/europa-grundkarte.yaml`), `SchaubildAnzeige` (G-03, Machtdreieck). Each has a `nojs` text. Every
+image has `alt`, caption, author, licence.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Read: de.wikipedia.org (Goldene Bulle, Investiturstreit, Reichskleinodien, Dictatus papae, 2026-12-18). Not opened
+(HTTP 429): Gang nach Canossa, Wormser Konkordat, Kurfürst: facts from them are marked unchecked or left out.
+Primary texts (Brief Gregors VII., Dictatus papae, Goldene Bulle) only as own paraphrase or translation, marked.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
-
-## Rules learned from mistakes
-
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+1. Pick the competency in the map (`lernapps/apps` `map/geschichte.yaml`), never invent one.
+2. Add `src/<chapter>/chapter.yaml` and list it in `chapters` of `src/app.yaml`; start with the recap page and Zeitstrahl.
+3. Write each page in de, then the English page tree; copy section ids.
+4. Add components only by copying G-01..G-04; data into `src/data/`.
+5. Add glossary terms once; run `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`; commit.
