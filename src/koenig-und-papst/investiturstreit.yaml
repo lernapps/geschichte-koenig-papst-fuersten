@@ -1,0 +1,261 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Worum stritten König und Papst?
+  en: What did king and pope quarrel about?
+description:
+  de: "Der Streit um die Einsetzung der Bischöfe, der Investiturstreit: Du erklärst, worum es ging und wie er endete."
+  en: "The quarrel over appointing bishops, the Investiture Controversy: you explain what it was about and how it ended."
+competencies: [investiturstreit]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Einstieg, en: Start }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Das kannst du nach dieser Seite:** Du erklärst, worum König und Papst im Investiturstreit stritten und warum Heinrich IV. am Ende nach Canossa ging.
+
+            Auf der Seite davor hast du gelernt, wie ein König König wurde. Jetzt kommt der Streit mit dem Papst. Es ging um die Bischöfe. Ein **Bischof** war ein Geistlicher und zugleich ein Herr über Land und Burgen. Wer ihn einsetzte, hatte viel Macht. Diese Einsetzung heißt **Investitur**.
+          en: |
+            **What you can do after this page:** You explain what king and pope quarrelled about in the Investiture Controversy and why Henry IV finally went to Canossa.
+
+            On the page before you learned how a king became king. Now comes the quarrel with the pope. It was about the bishops. A **bishop** was a clergyman and also a lord over land and castles. Whoever appointed him had a lot of power. This appointing is called **investiture**.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: koenig
+              art: herrscher
+              platz: oben
+              name: { de: König, en: King }
+              zeile: { de: "Heinrich IV.", en: "Henry IV" }
+              satzVon: { de: Der König, en: The king }
+              satzNach: { de: den König, en: the king }
+            - id: papst
+              art: amt
+              platz: unten-links
+              name: { de: Papst, en: Pope }
+              zeile: { de: "Gregor VII.", en: "Gregory VII" }
+              satzVon: { de: Der Papst, en: The pope }
+              satzNach: { de: den Papst, en: the pope }
+            - id: bischoefe
+              art: versammlung
+              platz: unten-rechts
+              name: { de: Bischöfe, en: Bishops }
+              zeile: { de: "Geistliche mit Land", en: "clergy with land" }
+              satzVon: { de: Die Bischöfe, en: The bishops }
+              satzNach: { de: die Bischöfe, en: the bishops }
+              mehrzahl: true
+          pfeile:
+            - { von: koenig, nach: bischoefe, verb: setzt-ein }
+            - { von: papst, nach: bischoefe, verb: will-einsetzen }
+            - { von: papst, nach: koenig, verb: bannt }
+          verben:
+            - { id: setzt-ein, text: { de: "setzt ein", en: "appoints" }, mehr: { de: "setzen ein", en: "appoint" } }
+            - {
+                id: will-einsetzen,
+                text: { de: "will selbst einsetzen", en: "wants to appoint" },
+                mehr: { de: "wollen selbst einsetzen", en: "want to appoint" },
+              }
+            - {
+                id: bannt,
+                text: { de: "schließt aus der Kirche aus", en: "excludes from the church" },
+                mehr: { de: "schließen aus der Kirche aus", en: "exclude from the church" },
+              }
+          texte:
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+            weg: { de: bis, en: until }
+            titel:
+              { de: "Machtdreieck: der Streit um die Bischöfe", en: "Triangle of power: the quarrel over the bishops" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            volk: { de: Volk, en: People }
+            amt: { de: Kirche, en: Church }
+            versammlung: { de: Bischöfe, en: Bishops }
+            herrscher: { de: König, en: King }
+        nojs:
+          de: "Machtdreieck mit König (oben), Papst (unten links) und Bischöfen (unten rechts). Der König setzt die Bischöfe ein. Der Papst will sie selbst einsetzen. Der Papst schließt den König aus der Kirche aus."
+          en: "Triangle of power with king (top), pope (bottom left) and bishops (bottom right). The king appoints the bishops. The pope wants to appoint them himself. The pope excludes the king from the church."
+  - type: section
+    id: streit
+    title: { de: Wer darf Bischöfe einsetzen?, en: Who may appoint bishops? }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die deutschen Könige setzten Bischöfe seit langem selbst ein, mit **Ring und Stab**. Denn Bischöfe regierten für den König ein großes Stück des Reiches. Reformer in der Kirche sagten: Das ist falsch. Ein weltlicher Herrscher darf keine geistlichen Zeichen vergeben. Auch den Verkauf von Kirchenämtern für Geld wollten sie stoppen.
+
+            Papst Gregor VII. ging 1075 noch weiter. In einer Schrift hielt er fest, was der Papst darf. Ein Satz davon steht im Quellenkärtchen.
+          en: |
+            The German kings had appointed bishops themselves for a long time, with **ring and staff**. Bishops ran a large part of the empire for the king. Reformers in the church said: this is wrong. A worldly ruler must not hand out churchly signs. They also wanted to stop the sale of church offices for money.
+
+            Pope Gregory VII went further in 1075. In a text he wrote down what the pope may do. One sentence of it is on the source card.
+      - type: quote
+        text:
+          de: "Dem Papst ist es erlaubt, Kaiser abzusetzen. Er kann Untertanen von ihrem Treueid gegenüber Ungerechten lösen."
+          en: "The pope is allowed to depose emperors. He can release subjects from their oath of loyalty to unjust rulers."
+        origin:
+          author: { de: "Papst Gregor VII.", en: "Pope Gregory VII" }
+          work:
+            {
+              de: "Dictatus papae, eigene gekürzte Übersetzung der Sätze 12 und 27",
+              en: "Dictatus papae, own shortened translation of sentences 12 and 27",
+            }
+          year: 1075
+        source:
+          {
+            de: "eigene Übersetzung nach dem lateinischen Text (gemeinfrei)",
+            en: "own translation of the Latin text (public domain)",
+          }
+        licence: CC-BY-4.0
+      - type: table
+        caption: { de: "Quellenkärtchen: Dictatus papae", en: "Source card: Dictatus papae" }
+        rowHeaders: true
+        rows:
+          - [
+              { de: "Was?", en: "What?" },
+              { de: "Eine kurze Liste von Grundsätzen des Papstes.", en: "A short list of principles of the pope." },
+            ]
+          - [{ de: "Wer?", en: "Who?" }, { de: "Papst Gregor VII.", en: "Pope Gregory VII." }]
+          - [{ de: "Wann?", en: "When?" }, { de: "1075", en: "1075" }]
+          - [
+              { de: "Für wen?", en: "For whom?" },
+              {
+                de: "Wohl für den Papst und seine Berater. Es war eine Art Denkschrift.",
+                en: "Probably for the pope and his advisers. It was a kind of memorandum.",
+              },
+            ]
+          - [
+              { de: "Warum?", en: "Why?" },
+              { de: "Der Papst hielt fest, wie er seine Rolle sah.", en: "The pope wrote down how he saw his role." },
+            ]
+          - [
+              { de: "Überrest oder Tradition?", en: "Remains or tradition?" },
+              {
+                de: "Überrest: Der Text ist aus dieser Zeit überliefert.",
+                en: "Remains: the text has come down to us from that time.",
+              },
+            ]
+      - type: definition
+        term: { de: Investitur, en: Investiture }
+        explanation:
+          de: Die Einsetzung eines Bischofs oder Abtes in sein Amt, mit Ring und Stab.
+          en: The appointing of a bishop or abbot to his office, with ring and staff.
+      - type: definition
+        term: { de: Kirchenbann, en: Excommunication }
+        explanation:
+          de: Der Ausschluss aus der Kirche. Wer im Bann war, durfte nicht mehr an den Sakramenten teilnehmen.
+          en: Being shut out of the church. Whoever was banned could no longer take part in the sacraments.
+  - type: section
+    id: ende
+    title: { de: Wie der Streit endete, en: How the quarrel ended }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Worms im **Wormser Konkordat**. Der Kaiser gab die Investitur mit Ring und Stab auf. Er behielt ein Mitspracherecht, und er verlieh weiter die weltlichen Güter der Bischöfe. Keiner hatte ganz gewonnen.
+          en: |
+            The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in Worms in the **Concordat of Worms**. The emperor gave up investiture with ring and staff. He kept a say in the choice, and he went on granting the worldly lands of the bishops. Neither side had won completely.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: streitpunkt
+        text:
+          de: "Worum stritten König und Papst im Investiturstreit?"
+          en: "What did king and pope quarrel about in the Investiture Controversy?"
+        options:
+          - text: { de: "Wer die Bischöfe einsetzen darf.", en: "Who may appoint the bishops." }
+            correct: true
+            info:
+              de: "Richtig. Bischöfe hatten Land und Macht, darum wollten beide über sie bestimmen."
+              en: "Right. Bishops had land and power, so both wanted to decide about them."
+          - text: { de: "Wer in Rom wohnen darf.", en: "Who may live in Rome." }
+            correct: false
+            info:
+              de: "Davon war keine Rede. Es ging um Ämter in der Kirche."
+              en: "That was never the issue. It was about offices in the church."
+          - text: { de: "Wie hoch die Steuern der Bauern sind.", en: "How high the peasants' taxes are." }
+            correct: false
+            info:
+              de: "Steuern waren nicht der Streitpunkt. Gestritten wurde um Einfluss auf die Kirche."
+              en: "Taxes were not the point. The quarrel was about influence over the church."
+        explanation:
+          de: "Hinter dem Streit stand die Frage, wer mehr Macht hat: der König oder der Papst."
+          en: "Behind the quarrel stood the question of who has more power: the king or the pope."
+      - type: true-false
+        id: bischof-macht
+        text:
+          de: "Ein Bischof war nur ein Geistlicher und hatte keine weltliche Macht."
+          en: "A bishop was only a clergyman and had no worldly power."
+        answer: false
+        explanation:
+          de: "Falsch. Bischöfe herrschten über Land und Burgen und regierten für den König. Darum war ihre Einsetzung so wichtig."
+          en: "False. Bishops ruled over land and castles and governed for the king. That is why appointing them was so important."
+      - type: matching
+        id: begriffe
+        text:
+          de: "Ordne jedem Begriff die Erklärung zu."
+          en: "Match each term with its explanation."
+        pairs:
+          - left: { de: Investitur, en: Investiture }
+            right: { de: "Einsetzung eines Bischofs in sein Amt", en: "appointing a bishop to his office" }
+          - left: { de: Kirchenbann, en: Excommunication }
+            right: { de: "Ausschluss aus der Kirche", en: "being shut out of the church" }
+          - left: { de: "Ring und Stab", en: "Ring and staff" }
+            right: { de: "Zeichen eines Bischofs bei der Einsetzung", en: "signs of a bishop at his appointment" }
+          - left: { de: "Wormser Konkordat", en: "Concordat of Worms" }
+            right: { de: "Einigung von Kaiser und Papst", en: "agreement of emperor and pope" }
+        explanation:
+          de: "Die Begriffe gehören zusammen: Die Investitur geschah mit Ring und Stab, der Bann war die Waffe des Papstes, das Konkordat beendete den Streit."
+          en: "The terms belong together: investiture took place with ring and staff, the ban was the pope's weapon, the concordat ended the quarrel."
+      - type: ordering
+        id: ablauf-streit
+        text:
+          de: "Bring die Ereignisse des Streits in die richtige Reihenfolge."
+          en: "Put the events of the quarrel in the right order."
+        items:
+          - {
+              de: "Der Papst hält fest, dass er Kaiser absetzen darf.",
+              en: "The pope writes down that he may depose emperors.",
+            }
+          - { de: "Der König erklärt den Papst für abgesetzt.", en: "The king declares the pope deposed." }
+          - {
+              de: "Der Papst schließt den König aus der Kirche aus.",
+              en: "The pope excludes the king from the church.",
+            }
+          - { de: "Der König bittet in Canossa um Vergebung.", en: "The king begs for forgiveness in Canossa." }
+          - { de: "Kaiser und Papst einigen sich in Worms.", en: "Emperor and pope agree in Worms." }
+        explanation:
+          de: "Gregor schrieb 1075, Heinrich setzte ihn 1076 ab und wurde gebannt, 1077 folgte Canossa, 1122 der Kompromiss."
+          en: "Gregory wrote in 1075, Henry declared him deposed in 1076 and was banned, Canossa followed in 1077, the compromise in 1122."
+      - type: single-choice
+        id: dictatus-quelle
+        text:
+          de: "Der Papst schrieb, er dürfe Kaiser absetzen. Was zeigt dieser Satz?"
+          en: "The pope wrote that he may depose emperors. What does this sentence show?"
+        options:
+          - text:
+              {
+                de: "Der Papst hielt sich für mächtiger als den Kaiser.",
+                en: "The pope thought himself more powerful than the emperor.",
+              }
+            correct: true
+            info:
+              de: "Richtig. Wer Kaiser absetzen will, stellt sich über sie."
+              en: "Right. Whoever wants to depose emperors puts himself above them."
+          - text: { de: "Der Papst war schon einmal abgesetzt worden.", en: "The pope had been deposed once before." }
+            correct: false
+            info:
+              de: "Davon sagt der Satz nichts. Er beschreibt, was der Papst für sein Recht hielt."
+              en: "The sentence says nothing of this. It describes what the pope thought was his right."
+          - text: { de: "Der Kaiser war mit dem Papst einverstanden.", en: "The emperor agreed with the pope." }
+            correct: false
+            info:
+              de: "Der Kaiser sah das ganz anders. Darum kam es zum Streit."
+              en: "The emperor saw it very differently. That is why the quarrel began."
+        explanation:
+          de: "Eine Quelle zeigt, was ihr Verfasser meinte. Hier ist es Gregors Sicht, nicht die ganze Wahrheit."
+          en: "A source shows what its author meant. Here it is Gregory's view, not the whole truth."

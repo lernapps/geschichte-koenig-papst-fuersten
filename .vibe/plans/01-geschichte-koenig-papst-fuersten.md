@@ -142,16 +142,17 @@ page, which a link. -->
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Muster: Seite koenig-und-papst/koenigserhebung komplett (Zeitstrahl G-01, Machtdreieck G-03, Herrschaftszeichen als SVG, Leitfrage, Quellenkärtchen, 4+ Übungen, de+en), Komponenten G-01/G-03 kopieren
+- [x] Muster: Seite koenig-und-papst/koenigserhebung komplett (Zeitstrahl G-01, Machtdreieck G-03, Herrschaftszeichen als SVG, Leitfrage, Quellenkärtchen, 4+ Übungen, de+en), Komponenten G-01/G-03 kopieren
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Auftrag: Checkpoints melden, nicht warten; Musterseite per Nachricht gemeldet
 - [ ] Seiten Kapitel 1: ueberblick (recap), investiturstreit, canossa mit Urteil; Machtdreieck Stand 2
 - [ ] Kapitel 2: ueberblick (recap Lehnswesen), fuerstenmacht mit Karte Europa G-02 (Flickenteppich)
 - [ ] Kapitel 2: kurfuersten (Goldene Bulle, Urteil, Gegenwartsbezug Föderalismus), Glossar, Medienübersicht, Englisch vollständig

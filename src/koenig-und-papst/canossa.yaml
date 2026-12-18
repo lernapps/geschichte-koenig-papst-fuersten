@@ -1,0 +1,320 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Canossa, wer hatte recht?
+  en: Canossa, who was right?
+description:
+  de: "Der Gang nach Canossa aus der Sicht beider Seiten: Du liest Quellen und urteilst begründet."
+  en: "The walk to Canossa from both sides: you read sources and give a reasoned verdict."
+competencies: [investiturstreit]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Der Fall, en: The case }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer hatte in Canossa recht?**
+
+            **Das kannst du nach dieser Seite:** Du erklärst, warum Heinrich IV. nach Canossa ging, und du begründest dein Urteil mit Quellen.
+
+            Ende Januar 1077 stand der König drei Tage vor der Burg Canossa in Norditalien. Dort wohnte Papst Gregor VII. Der Papst hatte Heinrich aus der Kirche ausgeschlossen. Warum ging ein König zu Fuß zum Papst?
+          en: |
+            **Key question: Who was right at Canossa?**
+
+            **What you can do after this page:** You explain why Henry IV went to Canossa, and you back up your verdict with sources.
+
+            At the end of January 1077 the king stood for three days in front of the castle of Canossa in northern Italy. Pope Gregory VII was staying there. The pope had shut Henry out of the church. Why did a king go to the pope on foot?
+  - type: section
+    id: sichten
+    title: { de: Zwei Sichten auf den Streit, en: Two views of the quarrel }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Heinrich** (echt, nach seinem Brief von 1076, eigene Übersetzung, sinngemäß): Er sei König durch Gottes Ordnung. Der Papst habe kein Recht, ihn abzusetzen. Gregor sei für ihn kein richtiger Papst mehr.
+          en: |
+            **Henry** (real, after his letter of 1076, own translation, in sense): He was king by God's order. The pope had no right to depose him. For him Gregory was no true pope any more.
+      - type: table
+        caption: { de: "Quellenkärtchen: Brief Heinrichs IV.", en: "Source card: letter of Henry IV" }
+        rowHeaders: true
+        rows:
+          - [
+              { de: "Was?", en: "What?" },
+              { de: "Ein Brief an Gregor VII. aus Worms.", en: "A letter to Gregory VII from Worms." },
+            ]
+          - [
+              { de: "Wer?", en: "Who?" },
+              { de: "König Heinrich IV. mit seinen Bischöfen.", en: "King Henry IV with his bishops." },
+            ]
+          - [{ de: "Wann?", en: "When?" }, { de: "1076", en: "1076" }]
+          - [
+              { de: "Für wen?", en: "For whom?" },
+              {
+                de: "Für den Papst und die Öffentlichkeit im Reich.",
+                en: "For the pope and the public in the empire.",
+              },
+            ]
+          - [
+              { de: "Warum?", en: "Why?" },
+              {
+                de: "Heinrich wollte Gregor absetzen und seine eigene Herrschaft verteidigen.",
+                en: "Henry wanted to depose Gregory and defend his own rule.",
+              },
+            ]
+          - [
+              { de: "Überrest oder Tradition?", en: "Remains or tradition?" },
+              {
+                de: "Überrest: Der Brief ist überliefert. Der Inhalt ist aber seine Sicht.",
+                en: "Remains: the letter has survived. But its content is his view.",
+              },
+            ]
+      - type: text
+        text:
+          de: |
+            **Gregor** (echt, nach seinem Brief an die deutschen Fürsten, 1077, eigene Nacherzählung): Der König habe drei Tage vor dem Tor gestanden, barfuß und in einem Büßergewand, ohne königlichen Prunk. Er habe unter Tränen um Erbarmen gebeten, bis alle Anwesenden Mitleid hatten.
+          en: |
+            **Gregory** (real, after his letter to the German princes, 1077, own retelling): The king had stood three days in front of the gate, barefoot and in a penitent's robe, without royal splendour. He had begged for mercy in tears until all who were there felt pity.
+      - type: table
+        caption: { de: "Quellenkärtchen: Brief Gregors VII.", en: "Source card: letter of Gregory VII" }
+        rowHeaders: true
+        rows:
+          - [
+              { de: "Was?", en: "What?" },
+              { de: "Ein Brief über den Besuch in Canossa.", en: "A letter about the visit to Canossa." },
+            ]
+          - [{ de: "Wer?", en: "Who?" }, { de: "Papst Gregor VII.", en: "Pope Gregory VII." }]
+          - [{ de: "Wann?", en: "When?" }, { de: "1077", en: "1077" }]
+          - [
+              { de: "Für wen?", en: "For whom?" },
+              {
+                de: "Für die Fürsten im Reich, die Heinrich nicht mehr wollten.",
+                en: "For the princes in the empire who no longer wanted Henry.",
+              },
+            ]
+          - [
+              { de: "Warum?", en: "Why?" },
+              {
+                de: "Der Papst wollte zeigen, dass der König ihm gehorchte.",
+                en: "The pope wanted to show that the king obeyed him.",
+              },
+            ]
+          - [
+              { de: "Überrest oder Tradition?", en: "Remains or tradition?" },
+              {
+                de: "Überrest: Der Brief ist überliefert. Er zeigt Gregors Sicht.",
+                en: "Remains: the letter has survived. It shows Gregory's view.",
+              },
+            ]
+      - type: text
+        text:
+          de: |
+            **Die Fürsten** hatten Heinrich ein Ultimatum gestellt. Sie trafen sich im Oktober 1076 in Tribur. Wenn der Papst ihn nicht bis Februar 1077 vom Bann löste, würden sie einen neuen König wählen. Das war der Grund für Canossa: Heinrich musste den Bann loswerden, sonst verlor er die Krone.
+          en: |
+            **The princes** had given Henry an ultimatum. They met in Tribur in October 1076. If the pope did not free him from the ban by February 1077, they would elect a new king. That was the reason for Canossa: Henry had to get rid of the ban, or he would lose the crown.
+      - type: text
+        text:
+          de: |
+            **Darstellung (19. Jahrhundert):** Im Jahr 1872 sagte der Kanzler Bismarck im Reichstag, man gehe nicht nach Canossa. Seitdem steht der Satz für ein Nachgeben vor einer Macht. Dieser Satz sagt mehr über 1872 als über 1077.
+          en: |
+            **Representation (19th century):** In 1872 the chancellor Bismarck said in the Reichstag that Germany would not go to Canossa. Ever since, the phrase stands for giving in to a power. This phrase says more about 1872 than about 1077.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: koenig
+              art: herrscher
+              platz: oben
+              name: { de: König, en: King }
+              zeile: { de: "Heinrich IV.", en: "Henry IV" }
+              satzVon: { de: Der König, en: The king }
+              satzNach: { de: den König, en: the king }
+            - id: papst
+              art: amt
+              platz: unten-links
+              name: { de: Papst, en: Pope }
+              zeile: { de: "Gregor VII.", en: "Gregory VII" }
+              satzVon: { de: Der Papst, en: The pope }
+              satzNach: { de: den Papst, en: the pope }
+            - id: fuersten
+              art: versammlung
+              platz: unten-rechts
+              name: { de: Fürsten, en: Princes }
+              zeile: { de: "Tribur 1076", en: "Tribur 1076" }
+              satzVon: { de: Die Fürsten, en: The princes }
+              satzNach: { de: die Fürsten, en: the princes }
+              mehrzahl: true
+          pfeile:
+            - { von: papst, nach: koenig, verb: bannt }
+            - { von: fuersten, nach: koenig, verb: droht }
+            - { von: koenig, nach: papst, verb: bittet }
+          verben:
+            - {
+                id: bannt,
+                text: { de: "schließt aus der Kirche aus", en: "excludes from the church" },
+                mehr: { de: "schließen aus der Kirche aus", en: "exclude from the church" },
+              }
+            - {
+                id: droht,
+                text: { de: "droht mit einer Neuwahl", en: "threatens a new election" },
+                mehr: { de: "drohen mit einer Neuwahl", en: "threaten a new election" },
+              }
+            - {
+                id: bittet,
+                text: { de: "bittet um Lösung vom Bann", en: "begs to be freed from the ban" },
+                mehr: { de: "bitten um Lösung vom Bann", en: "beg to be freed from the ban" },
+              }
+          texte:
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+            weg: { de: bis, en: until }
+            titel: { de: "Machtdreieck: Canossa 1077", en: "Triangle of power: Canossa 1077" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            volk: { de: Volk, en: People }
+            amt: { de: Kirche, en: Church }
+            versammlung: { de: Fürsten, en: Princes }
+            herrscher: { de: König, en: King }
+        nojs:
+          de: "Machtdreieck 1077: Der Papst schließt den König aus der Kirche aus. Die Fürsten drohen dem König mit einer Neuwahl. Der König bittet den Papst um Lösung vom Bann."
+          en: "Triangle of power 1077: The pope excludes the king from the church. The princes threaten the king with a new election. The king begs the pope to free him from the ban."
+  - type: section
+    id: uebung
+    title: { de: Übung und Urteil, en: Practice and verdict }
+    blocks:
+      - type: single-choice
+        id: warum-canossa
+        text:
+          de: "Warum ging Heinrich IV. nach Canossa?"
+          en: "Why did Henry IV go to Canossa?"
+        options:
+          - text:
+              {
+                de: "Er musste den Bann loswerden, sonst wählten die Fürsten einen neuen König.",
+                en: "He had to get rid of the ban, or the princes would elect a new king.",
+              }
+            correct: true
+            info:
+              de: "Richtig. Das Ultimatum von Tribur setzte ihm eine Frist."
+              en: "Right. The ultimatum of Tribur gave him a deadline."
+          - text: { de: "Er wollte selbst Papst werden.", en: "He wanted to become pope himself." }
+            correct: false
+            info:
+              de: "Davon sagt keine Quelle etwas. Heinrich wollte König bleiben."
+              en: "No source says this. Henry wanted to stay king."
+          - text: { de: "Er wollte dem Papst Land schenken.", en: "He wanted to give the pope land." }
+            correct: false
+            info:
+              de: "Es ging um den Bann, nicht um ein Geschenk."
+              en: "It was about the ban, not about a gift."
+        explanation:
+          de: "Heinrich stand unter Druck von zwei Seiten: Der Papst hatte ihn gebannt, und die Fürsten wollten ihn ersetzen."
+          en: "Henry was under pressure from two sides: the pope had banned him, and the princes wanted to replace him."
+      - type: matching
+        id: stimmen
+        text:
+          de: "Wer sagte oder tat was? Ordne zu."
+          en: "Who said or did what? Match them."
+        pairs:
+          - left: { de: "Heinrich (echt)", en: "Henry (real)" }
+            right: { de: "Ich bin König durch Gottes Ordnung.", en: "I am king by God's order." }
+          - left: { de: "Gregor (echt)", en: "Gregory (real)" }
+            right:
+              {
+                de: "Der König stand drei Tage büßend vor dem Tor.",
+                en: "The king stood three days doing penance at the gate.",
+              }
+          - left: { de: "Die Fürsten", en: "The princes" }
+            right:
+              {
+                de: "Wir wählen einen neuen König, wenn der Bann bleibt.",
+                en: "We will elect a new king if the ban stays.",
+              }
+        explanation:
+          de: "Jede Seite hatte ihr eigenes Ziel. Das erkennst du an dem, was sie sagt oder tut."
+          en: "Each side had its own aim. You can tell from what it says or does."
+      - type: multiple-choice
+        id: belege
+        text:
+          de: "Welche Belege zeigen, dass Canossa auch für Heinrich ein Erfolg war? Wähle alle passenden."
+          en: "Which pieces of evidence show that Canossa was also a success for Henry? Choose all that fit."
+        options:
+          - text: { de: "Der Papst löste den Bann.", en: "The pope lifted the ban." }
+            correct: true
+            info:
+              de: "Richtig. Damit war er wieder Mitglied der Kirche."
+              en: "Right. With this he was a member of the church again."
+          - text:
+              {
+                de: "Den Fürsten fehlte nun der Grund für ein Ultimatum.",
+                en: "The princes now lacked the reason for an ultimatum.",
+              }
+            correct: true
+            info:
+              de: "Richtig. Ihr Ultimatum galt dem Bann."
+              en: "Right. Their ultimatum was about the ban."
+          - text: { de: "Heinrich gab seine Krone ab.", en: "Henry gave up his crown." }
+            correct: false
+            info:
+              de: "Das tat er nicht. Er blieb König."
+              en: "He did not. He stayed king."
+          - text: { de: "Der Streit war damit für immer beendet.", en: "The quarrel was ended for ever." }
+            correct: false
+            info:
+              de: "Falsch. Es gab 1080 einen neuen Bann, und der Streit endete erst 1122."
+              en: "False. There was a new ban in 1080, and the quarrel only ended in 1122."
+        explanation:
+          de: "Für Heinrich war der Gang eine Rettung, auch wenn er demütigend aussah."
+          en: "For Henry the walk was a rescue, even though it looked humiliating."
+      - type: true-false
+        id: canossa-ende
+        text:
+          de: "Mit Canossa im Jahr 1077 war der Investiturstreit zu Ende."
+          en: "With Canossa in 1077 the Investiture Controversy was over."
+        answer: false
+        explanation:
+          de: "Falsch. Erst das Wormser Konkordat beendete den Streit im Jahr 1122."
+          en: "False. Only the Concordat of Worms ended the quarrel in 1122."
+  - type: section
+    id: urteil
+    title: { de: Dein Urteil, en: Your verdict }
+    blocks:
+      - type: text
+        text:
+          de: "**Leitfrage: Wer hatte in Canossa recht?** Entscheide und begründe."
+          en: "**Key question: Who was right at Canossa?** Decide and give reasons."
+      - type: single-choice
+        id: urteil-canossa
+        text:
+          de: "Welches Urteil lässt sich mit den Quellen am besten begründen?"
+          en: "Which verdict can be backed up best with the sources?"
+        options:
+          - text:
+              {
+                de: "Beide Seiten hatten Gründe. Es hängt davon ab, ob man nach dem Recht der Kirche oder des Königs fragt.",
+                en: "Both sides had reasons. It depends on whether one asks by the law of the church or of the king.",
+              }
+            correct: true
+            info:
+              de: "Richtig. Gregor sah sich als Richter über den König, Heinrich als König von Gott eingesetzt. Beide Quellen zeigen nur ihre eigene Sicht."
+              en: "Right. Gregory saw himself as judge over the king, Henry as king set up by God. Both sources show only their own view."
+          - text:
+              {
+                de: "Der Papst hatte allein recht, denn der König kam zu ihm.",
+                en: "The pope alone was right, because the king came to him.",
+              }
+            correct: false
+            info:
+              de: "Dass Heinrich kam, hatte einen Grund: das Ultimatum der Fürsten. Das beweist kein Recht des Papstes."
+              en: "Henry came for a reason: the princes' ultimatum. That proves no right of the pope."
+          - text:
+              {
+                de: "Der König hatte allein recht, denn er war von Gott eingesetzt.",
+                en: "The king alone was right, because he was set up by God.",
+              }
+            correct: false
+            info:
+              de: "Das schrieb Heinrich selbst. Es ist seine Sicht, keine unabhängige Aussage."
+              en: "Henry wrote that himself. It is his view, not an independent statement."
+        explanation:
+          de: "Gute Urteile nennen Gründe aus Quellen und sagen, wessen Sicht sie zeigen. Eine Frage nach Recht hängt vom Maßstab ab."
+          en: "Good verdicts give reasons from sources and say whose view they show. A question of right depends on the standard used."
