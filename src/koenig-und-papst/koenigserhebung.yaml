@@ -190,10 +190,10 @@ blocks:
           de: Die Reichskrone in der Schatzkammer in Wien. Schau, wie viel Gold und Schmuck sie trägt.
           en: The imperial crown in the treasury in Vienna. Look at how much gold and jewellery it carries.
         source:
-          de: "Foto: Gryffindor, Wien 2007 (Wikimedia Commons, vom Urheber freigegeben)"
-          en: "Photo: Gryffindor, Vienna 2007 (Wikimedia Commons, released by the author)"
+          de: "Foto: Gryffindor, Wien 2007 (Wikimedia Commons, vom Fotografen gemeinfrei gestellt)"
+          en: "Photo: Gryffindor, Vienna 2007 (Wikimedia Commons, released into the public domain by the photographer)"
         author: Gryffindor
-        licence: CC0-1.0
+        licence: gemeinfrei
       - type: figure
         image: images/reichskreuz-heilige-lanze-wien.jpg
         alt:
@@ -203,10 +203,10 @@ blocks:
           de: Das Reichskreuz mit der Heiligen Lanze, ebenfalls in Wien.
           en: The imperial cross with the Holy Lance, also in Vienna.
         source:
-          de: "Foto: Gryffindor, Wien 2007 (Wikimedia Commons, vom Urheber freigegeben)"
-          en: "Photo: Gryffindor, Vienna 2007 (Wikimedia Commons, released by the author)"
+          de: "Foto: Gryffindor, Wien 2007 (Wikimedia Commons, vom Fotografen gemeinfrei gestellt)"
+          en: "Photo: Gryffindor, Vienna 2007 (Wikimedia Commons, released into the public domain by the photographer)"
         author: Gryffindor
-        licence: CC0-1.0
+        licence: gemeinfrei
       - type: table
         caption:
           de: Was sie zeigen sollten
