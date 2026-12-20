@@ -68,8 +68,7 @@ marked "eigene Übersetzung". Invented figures carry the mark "erfunden".
 
 ## Figures
 
-Own SVG drawings in `src/images/`, named as drawings (Nachzeichnung or Zeichnung), no words fixed in the SVG
-(labels via `labelled-figure`, `image: { de, en }` only for text-free images). Components, display only, copied from
+Originals only for historical objects, manuscripts and charters (photos in `src/images/*.jpg`, delivered with `nachweis.yaml` in the epic's `vorgaben` branch under `bilder/`): Reichskrone, Reichskreuz mit Heiliger Lanze, Vita Mathildis miniature, Goldene Bulle, Dictatus papae. Never redraw them. Own SVG only for diagrams, maps and the timeline. Components, display only, copied from
 the epic's `vorgaben` branch with origin in the file header: `ZeitstrahlAnzeige` (G-01), `KarteAnzeige` (G-02, Grundkarte
 Europa in `src/data/europa-grundkarte.yaml`), `SchaubildAnzeige` (G-03, Machtdreieck). Each has a `nojs` text. Every
 image has `alt`, caption, author, licence.

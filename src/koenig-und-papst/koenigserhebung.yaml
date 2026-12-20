@@ -174,51 +174,39 @@ blocks:
       - type: text
         text:
           de:
-            "**Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Das Bild ist eine vereinfachte **Zeichnung**, eine Darstellung von heute. Es ist kein Foto der Originale. Unten steht ein **Quellenkärtchen**. Es fragt auch: **Überrest** (ein Gegenstand oder Text aus der Zeit selbst) oder **Tradition** (später erzählt)?
+            "**Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Die Fotos zeigen zwei der Originale in Wien. Unten steht ein **Quellenkärtchen**. Es fragt auch: **Überrest** (ein Gegenstand oder Text aus der Zeit selbst) oder **Tradition** (später erzählt)?
 
             "
           en:
-            "**Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The picture is a simplified **drawing**, a modern representation. It is not a photo of the originals. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
+            "**Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The photos show two of the originals in Vienna. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
 
             "
-      - type: labelled-figure
-        image: images/herrschaftszeichen.svg
+      - type: figure
+        image: images/reichskrone-wien.jpg
         alt:
-          de: "Zeichnung von fünf Herrschaftszeichen nebeneinander. 1 Krone: ein Reif mit Bügel und Kreuz. 2 Reichsapfel: eine Kugel mit Kreuz. 3 Zepter: ein Stab mit Kugel. 4 Schwert. 5 Lanze mit Spitze."
-          en: "Drawing of five signs of power side by side. 1 Crown: a band with an arch and a cross. 2 Orb: a ball with a cross. 3 Sceptre: a rod with a ball. 4 Sword. 5 Lance with a spearhead."
+          de: "Foto der Reichskrone: eine goldene, achteckige Krone mit Edelsteinen, Perlen und Emailplatten. Über ihr liegt ein Bügel mit Kreuz."
+          en: "Photo of the imperial crown: a golden, eight-sided crown with gems, pearls and enamel plates. An arch with a cross runs over it."
         caption:
-          de: Fünf Herrschaftszeichen als Zeichnung. Schau, welche Form jedes Zeichen hat.
-          en: Five signs of power as a drawing. Look at the shape of each sign.
+          de: Die Reichskrone in der Schatzkammer in Wien. Schau, wie viel Gold und Schmuck sie trägt.
+          en: The imperial crown in the treasury in Vienna. Look at how much gold and jewellery it carries.
         source:
-          de: eigene Zeichnung
-          en: own drawing
+          de: "Foto: Gryffindor, Wien 2007 (Wikimedia Commons, vom Urheber freigegeben)"
+          en: "Photo: Gryffindor, Vienna 2007 (Wikimedia Commons, released by the author)"
+        author: Gryffindor
         licence: CC0-1.0
-        labels:
-          - x: 10
-            y: 40
-            text:
-              de: Krone
-              en: Crown
-          - x: 30
-            y: 55
-            text:
-              de: Reichsapfel
-              en: Orb
-          - x: 50
-            y: 45
-            text:
-              de: Zepter
-              en: Sceptre
-          - x: 70
-            y: 50
-            text:
-              de: Schwert
-              en: Sword
-          - x: 90
-            y: 50
-            text:
-              de: Heilige Lanze
-              en: Holy Lance
+      - type: figure
+        image: images/reichskreuz-heilige-lanze-wien.jpg
+        alt:
+          de: Foto eines goldenen Kreuzes mit Edelsteinen und Perlen. In seinem Schaft steckt die Heilige Lanze.
+          en: Photo of a golden cross with gems and pearls. The Holy Lance is set in its shaft.
+        caption:
+          de: Das Reichskreuz mit der Heiligen Lanze, ebenfalls in Wien.
+          en: The imperial cross with the Holy Lance, also in Vienna.
+        source:
+          de: "Foto: Gryffindor, Wien 2007 (Wikimedia Commons, vom Urheber freigegeben)"
+          en: "Photo: Gryffindor, Vienna 2007 (Wikimedia Commons, released by the author)"
+        author: Gryffindor
+        licence: CC0-1.0
       - type: table
         caption:
           de: Was sie zeigen sollten
@@ -261,12 +249,12 @@ blocks:
               en: The imperial crown, a golden band with an arch. Today in Vienna.
           - - de: Wer?
               en: Who?
-            - de: Unbekannte Goldschmiede. Wer sie bestellte, weiß man nicht sicher.
-              en: Unknown goldsmiths. It is not certain who ordered it.
+            - de: Eine westdeutsche Goldschmiedewerkstatt. Wer sie bestellte, weiß man nicht sicher.
+              en: A goldsmiths' workshop in western Germany. It is not certain who ordered it.
           - - de: Wann?
               en: When?
-            - de: Zwischen dem 10. und dem 12. Jahrhundert. Fachleute streiten über das genaue Jahr.
-              en: Between the 10th and 12th century. Experts disagree about the exact year.
+            - de: "Die Krone selbst: wohl zweite Hälfte des 10. Jahrhunderts. Kreuz und Bügel kamen im 11. Jahrhundert dazu. Fachleute streiten über Einzelheiten."
+              en: "The crown itself: probably second half of the 10th century. Cross and arch were added in the 11th century. Experts disagree on details."
           - - de: Für wen?
               en: For whom?
             - de: Für die Herrscher des Reiches bei ihrer Krönung.

@@ -181,6 +181,19 @@ blocks:
           de: eigene Übersetzung nach dem lateinischen Text (gemeinfrei)
           en: own translation of the Latin text (public domain)
         licence: CC-BY-4.0
+      - type: figure
+        image: images/dictatus-papae.jpg
+        alt:
+          de: Foto einer Pergamentseite mit lateinischer Liste von nummerierten Sätzen unter einer Überschrift.
+          en: Photo of a parchment page with a Latin list of numbered sentences under a heading.
+        caption:
+          de: Die Seite des Dictatus papae im päpstlichen Register von 1075.
+          en: The page of the Dictatus papae in the papal register of 1075.
+        source:
+          de: Dictatus papae, Registrum Vaticanum 2, 1075, Vatikanisches Archiv; Reproduktion (Wikimedia Commons, gemeinfrei)
+          en: Dictatus papae, Registrum Vaticanum 2, 1075, Vatican Archives; reproduction (Wikimedia Commons, public domain)
+        author: Kanzlei Gregors VII.
+        licence: gemeinfrei
       - type: table
         caption:
           de: "Quellenkärtchen: Dictatus papae"

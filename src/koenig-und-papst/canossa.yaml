@@ -253,6 +253,53 @@ blocks:
         nojs:
           de: "Machtdreieck 1077: Der Papst schließt den König aus der Kirche aus. Die Fürsten drohen dem König mit einer Neuwahl. Der König bittet den Papst um Lösung vom Bann."
           en: "Triangle of power 1077: The pope excludes the king from the church. The princes threaten the king with a new election. The king begs the pope to free him from the ban."
+      - type: text
+        text:
+          de: "**Darstellung (um 1115):** Die Miniatur zeigt, wie ein Mönch den Besuch sah, der Mathilde nahestand. Sie entstand lange nach 1077."
+          en: "**Representation (about 1115):** The miniature shows how a monk close to Matilda saw the visit. It was made long after 1077."
+      - type: figure
+        image: images/vita-mathildis-canossa.jpg
+        alt:
+          de: "Buchmalerei aus dem Mittelalter: Ein Herrscher kniet vor einem Abt. Rechts sitzt Mathilde unter einem Rundbogen."
+          en: "Medieval book painting: a ruler kneels before an abbot. On the right Matilda sits under a round arch."
+        caption:
+          de: Heinrich IV. kniet vor Abt Hugo von Cluny. Rechts sitzt Mathilde von Tuszien. Miniatur in der Vita Mathildis des Donizo, um 1115.
+          en: Henry IV kneels before Abbot Hugh of Cluny. Matilda of Tuscany sits on the right. Miniature in the Vita Mathildis by Donizo, about 1115.
+        source:
+          de: Donizo von Canossa, Vita Mathildis, um 1115, Biblioteca Apostolica Vaticana, Vat. lat. 4922, fol. 49v (Wikimedia Commons, gemeinfrei)
+          en: Donizo of Canossa, Vita Mathildis, about 1115, Vatican Library, Vat. lat. 4922, fol. 49v (Wikimedia Commons, public domain)
+        author: Donizo von Canossa
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: die Miniatur"
+          en: "Source card: the miniature"
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Eine Buchmalerei zu Canossa.
+              en: A book painting of Canossa.
+          - - de: Wer?
+              en: Who?
+            - de: Der Mönch Donizo. Er schrieb das Buch über Mathilde.
+              en: The monk Donizo. He wrote the book about Matilda.
+          - - de: Wann?
+              en: When?
+            - de: Um 1115, fast 40 Jahre nach Canossa.
+              en: About 1115, almost 40 years after Canossa.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Mathilde und ihr Umfeld.
+              en: For Matilda and her circle.
+          - - de: Warum?
+              en: Why?
+            - de: Es sollte Mathilde und Hugo als Vermittler zeigen.
+              en: It was meant to show Matilda and Hugh as peacemakers.
+          - - de: Überrest oder Tradition?
+              en: Remains or tradition?
+            - de: "Tradition: Es wurde später gemalt und zeigt eine spätere Sicht."
+              en: "Tradition: it was painted later and shows a later view."
   - type: section
     id: uebung
     title:
@@ -289,6 +336,57 @@ blocks:
         explanation:
           de: "Heinrich stand unter Druck von zwei Seiten: Der Papst hatte ihn gebannt, und die Fürsten wollten ihn ersetzen."
           en: "Henry was under pressure from two sides: the pope had banned him, and the princes wanted to replace him."
+      - type: single-choice
+        id: miniatur-deuten
+        text:
+          de: Die Miniatur entstand um 1115. Was lässt sich daraus über das Bild schließen?
+          en: The miniature was made about 1115. What can you conclude about the picture?
+        options:
+          - text:
+              de: Es zeigt, wie jemand aus Mathildes Umfeld Canossa später sah, und nicht, wie es wirklich war.
+              en: It shows how someone from Matilda's circle saw Canossa later, not how it really was.
+            correct: true
+            info:
+              de: Richtig. Eine spätere Darstellung zeigt eine Sicht, sie ist kein Foto des Ereignisses.
+              en: Right. A later representation shows a view, it is not a photo of the event.
+          - text:
+              de: Es ist ein Augenzeugenbericht, denn der Maler stand vor dem Tor von Canossa.
+              en: It is an eyewitness account, since the painter stood in front of the gate of Canossa.
+            correct: false
+            info:
+              de: Zwischen 1077 und 1115 liegen fast 40 Jahre.
+              en: Almost 40 years lie between 1077 and 1115.
+          - text:
+              de: Es gibt Heinrichs Sicht wieder, denn er hat das Bild in Auftrag gegeben.
+              en: It gives Henry's view, because he ordered the picture.
+            correct: false
+            info:
+              de: Heinrich war schon tot. Das Buch ehrt Mathilde.
+              en: Henry was already dead. The book honours Matilda.
+          - text:
+              de: Es ist eine Fälschung, weil es nach 1077 gemalt wurde.
+              en: It is a forgery, because it was painted after 1077.
+            correct: false
+            info:
+              de: Spätere Quellen sind keine Fälschungen.
+              en: Later sources are not forgeries.
+        explanation:
+          de: Wer wann für wen malt, bestimmt die Sicht. Darum steht es im Quellenkärtchen.
+          en: Who paints when and for whom shapes the view. That is why it is on the source card.
+        material:
+          - type: figure
+            image: images/vita-mathildis-canossa.jpg
+            alt:
+              de: "Buchmalerei: Ein Herrscher kniet vor einem Abt, rechts sitzt Mathilde unter einem Rundbogen."
+              en: "Book painting: a ruler kneels before an abbot, on the right Matilda sits under a round arch."
+            caption:
+              de: Miniatur, um 1115.
+              en: Miniature, about 1115.
+            source:
+              de: Donizo von Canossa, um 1115, Vat. lat. 4922 (Wikimedia Commons, gemeinfrei)
+              en: Donizo of Canossa, about 1115, Vat. lat. 4922 (Wikimedia Commons, public domain)
+            author: Donizo von Canossa
+            licence: gemeinfrei
       - type: matching
         id: stimmen
         text:
@@ -351,8 +449,8 @@ blocks:
               de: Der Streit um die Bischöfe ging weiter, bis 1122.
               en: The quarrel over the bishops went on until 1122.
         explanation:
-          de: Für Heinrich war der Gang eine Rettung, auch wenn er demütigend aussah.
-          en: For Henry the walk was a rescue, even though it looked humiliating.
+          de: Der Gang war für Heinrich eine Rettung.
+          en: The walk was a rescue for Henry.
       - type: single-choice
         id: canossa-ende
         text:

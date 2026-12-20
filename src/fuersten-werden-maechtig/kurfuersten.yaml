@@ -126,6 +126,19 @@ blocks:
           de: eigene Nacherzählung nach der Goldenen Bulle (gemeinfrei)
           en: own retelling of the Golden Bull (public domain)
         licence: CC-BY-4.0
+      - type: figure
+        image: images/goldene-bulle-trier-exemplar.jpg
+        alt:
+          de: Foto einer aufgeschlagenen Handschrift mit lateinischem Text. Darunter hängt ein goldenes Siegel mit einem thronenden Herrscher. Im Bild ist eine Hand mit Handschuh zu sehen.
+          en: Photo of an open manuscript with Latin text. A golden seal with an enthroned ruler hangs below it. A gloved hand is visible in the picture.
+        caption:
+          de: Das Trierer Exemplar der Goldenen Bulle von 1356 mit dem goldenen Siegel.
+          en: The Trier copy of the Golden Bull of 1356 with its golden seal.
+        source:
+          de: Goldene Bulle Karls IV., 1356, Trierer Exemplar, Hauptstaatsarchiv Stuttgart; Foto 2012 (Wikimedia Commons, gemeinfrei)
+          en: Golden Bull of Charles IV, 1356, Trier copy, Hauptstaatsarchiv Stuttgart; photo 2012 (Wikimedia Commons, public domain)
+        author: Karl IV. (Urkunde)
+        licence: gemeinfrei
       - type: table
         caption:
           de: "Quellenkärtchen: Goldene Bulle"
