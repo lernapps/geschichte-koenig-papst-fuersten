@@ -98,10 +98,10 @@ Interaktiv: Machtdreieck 1077: Der Papst schließt den König aus der Kirche aus
 - Aufgabe: Warum ging Heinrich IV. nach Canossa?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er musste den Bann loswerden, sonst wählten die Fürsten einen neuen König. – Richtig. Das Ultimatum von Tribur setzte ihm eine Frist.
-  - ✗ Er wollte selbst Papst werden. – Davon sagt keine Quelle etwas. Heinrich wollte König bleiben.
-  - ✗ Er wollte dem Papst Land schenken. – Es ging um den Bann, nicht um ein Geschenk.
-- Lösung: Er musste den Bann loswerden, sonst wählten die Fürsten einen neuen König.
+  - ✓ Er musste vom Bann loskommen, sonst hätten ihn die Fürsten ersetzt. – Richtig. Das Ultimatum von Tribur setzte ihm eine Frist.
+  - ✗ Er sah ein, dass der Papst ihn zu Recht absetzen darf, und wollte büßen. – Heinrich selbst bestritt dieses Recht des Papstes. Er büßte aus Berechnung.
+  - ✗ Er wollte dem Papst die Einsetzung der Bischöfe für immer überlassen. – Davon war in Canossa keine Rede. Der Streit ging weiter.
+- Lösung: Er musste vom Bann loskommen, sonst hätten ihn die Fürsten ersetzt.
 - Erklärung: Heinrich stand unter Druck von zwei Seiten: Der Papst hatte ihn gebannt, und die Fürsten wollten ihn ersetzen.
 - Link: [../?via=tutor#warum-canossa](../?via=tutor#warum-canossa)
 
@@ -120,18 +120,23 @@ Interaktiv: Machtdreieck 1077: Der Papst schließt den König aus der Kirche aus
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Papst löste den Bann. – Richtig. Damit war er wieder Mitglied der Kirche.
   - ✓ Die Fürsten konnten sich nicht mehr auf den Bann berufen. – Richtig. Ihr Ultimatum galt dem Bann. Trotzdem wählten sie im März 1077 mit Rudolf von Rheinfelden einen Gegenkönig.
-  - ✗ Heinrich gab seine Krone ab. – Das tat er nicht. Er blieb König.
-  - ✗ Der Streit war damit für immer beendet. – Falsch. Es gab 1080 einen neuen Bann, und der Streit endete erst 1122.
+  - ✗ Der Papst erkannte an, dass er einen König nicht absetzen darf. – Das tat Gregor nicht. Er löste nur den Bann.
+  - ✗ Gregor verzichtete darauf, Bischöfe selbst einzusetzen. – Der Streit um die Bischöfe ging weiter, bis 1122.
 - Lösung: Der Papst löste den Bann.; Die Fürsten konnten sich nicht mehr auf den Bann berufen.
 - Erklärung: Für Heinrich war der Gang eine Rettung, auch wenn er demütigend aussah.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Aufgabe canossa-ende
 
-- Aufgabe: Mit Canossa im Jahr 1077 war der Investiturstreit zu Ende.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Erst das Wormser Konkordat beendete den Streit im Jahr 1122.
+- Aufgabe: Welche Aussage über die Folgen von Canossa ist richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Heinrichs Problem mit dem Bann war gelöst, der Streit um die Bischöfe nicht. – Richtig. Der Streit endete erst 1122 im Wormser Konkordat.
+  - ✗ Der Papst hatte nun für alle Zeit über den König gesiegt. – Heinrich blieb König und zog später gegen Rom.
+  - ✗ Der König hatte gezeigt, dass er über dem Papst steht. – Er hatte gebüßt und um Gnade gebeten. Das zeigte das Gegenteil.
+  - ✗ Der Bann war gelöst, und die Fürsten gaben ihren Plan auf. – Die Fürsten wählten im März 1077 Rudolf von Rheinfelden zum Gegenkönig.
+- Lösung: Heinrichs Problem mit dem Bann war gelöst, der Streit um die Bischöfe nicht.
+- Erklärung: Canossa löste ein Problem, nicht den ganzen Streit.
 - Link: [../?via=tutor#canossa-ende](../?via=tutor#canossa-ende)
 
 ### Aufgabe urteil-canossa
@@ -139,9 +144,9 @@ Interaktiv: Machtdreieck 1077: Der Papst schließt den König aus der Kirche aus
 - Aufgabe: Welches Urteil lässt sich mit den Quellen am besten begründen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beide Seiten hatten Gründe, je nachdem, ob man das Recht der Kirche oder das Recht des Königs zum Maßstab nimmt. – Richtig. Gregor sah sich als Richter über den König, Heinrich als König von Gott eingesetzt. Beide Quellen zeigen nur ihre eigene Sicht.
-  - ✗ Der Papst hatte allein recht, denn der König kam zu ihm und bat um Gnade. – Dass Heinrich kam, hatte einen Grund: das Ultimatum der Fürsten. Das beweist kein Recht des Papstes.
-  - ✗ Der König hatte allein recht, denn er war von Gott eingesetzt und der Papst war sein Gegner. – Das schrieb Heinrich selbst. Es ist seine Sicht, keine unabhängige Aussage.
-- Lösung: Beide Seiten hatten Gründe, je nachdem, ob man das Recht der Kirche oder das Recht des Königs zum Maßstab nimmt.
+  - ✓ Beide Seiten hatten Gründe, je nachdem, ob man Kirchenrecht oder Königsrecht zum Maßstab nimmt. – Richtig. Gregor sah sich als Richter über den König, Heinrich sich als von Gott eingesetzt. Beide Quellen zeigen nur ihre eigene Sicht.
+  - ✗ Der Papst hatte recht, denn der König kam zu ihm und bat um Gnade. – Heinrich kam wegen des Ultimatums der Fürsten. Das beweist kein Recht des Papstes.
+  - ✗ Der König hatte recht, denn er war von Gott eingesetzt und gesalbt. – Das schrieb Heinrich selbst. Es ist seine Sicht, keine unabhängige Aussage.
+- Lösung: Beide Seiten hatten Gründe, je nachdem, ob man Kirchenrecht oder Königsrecht zum Maßstab nimmt.
 - Erklärung: Gute Urteile nennen Gründe aus Quellen und sagen, wessen Sicht sie zeigen. Eine Frage nach Recht hängt vom Maßstab ab.
 - Link: [../?via=tutor#urteil-canossa](../?via=tutor#urteil-canossa)

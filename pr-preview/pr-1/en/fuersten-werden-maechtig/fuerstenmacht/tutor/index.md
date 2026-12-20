@@ -81,22 +81,23 @@ Interactive: Triangle of power with king, pope and princes. The princes elect th
 
 ### Exercise karte-lesen
 
-- Task: The empire changed between about 1100 and 1250. How did it change?
+- Task: The charters gave the princes rights over coins, tolls and castles. What was the result for the empire?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A kingdom became many lordships of the princes. – Right. The princes governed their land almost by themselves.
-  - ✗ The empire became much larger. – The size stayed similar. What changed was who held the power.
-  - ✗ The empire became part of the church. – The church did not win the empire. It was mainly the princes who gained.
-- Solution: A kingdom became many lordships of the princes.
+  - ✓ Many lordships arose, and the king could enforce less in the whole empire. – Right. Whoever has money, tolls and castles governs his land almost by himself.
+  - ✗ The king grew stronger, because the princes gave him money and land back. – The rights went from the king to the princes, not back.
+  - ✗ The bishops lost their power, because the secular princes got everything. – As early as 1220 it was the church princes who had received these rights.
+  - ✗ The pope now governed the empire, because the king was weaker. – The pope gained no rule in the empire by this.
+- Solution: Many lordships arose, and the king could enforce less in the whole empire.
 - Explanation: A single kingdom became an empire with many strong lordships.
 - Link: [../?via=tutor#karte-lesen](../?via=tutor#karte-lesen)
 
 ### Exercise rechte
 
-- Task: The king no longer kept everything. What could the princes now do in their own land? Match them.
+- Task: The princes could mint coins, charge tolls and build castles. What did each bring them? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: Coins – mint themselves; Tolls – charge themselves; Castles – build themselves
-- Explanation: These rights had belonged to the king before. Now they belonged to the princes.
+- Solution: Mint their own coins – Money and income in their own land; Charge tolls – Income from merchants on their roads; Build castles – Protection and power over the surrounding land
+- Explanation: These rights had belonged to the king before. Now they gave the princes money and strength.
 - Link: [../?via=tutor#rechte](../?via=tutor#rechte)
 
 ### Exercise gruende-auswahl
@@ -114,8 +115,13 @@ Interactive: Triangle of power with king, pope and princes. The princes elect th
 
 ### Exercise quelle-friedrich
 
-- Task: The charter shows that the king gave up rights because he needed something from the princes.
-- Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: Right. The kings needed the princes' consent, for example to elect the son. That is why they gave up rights.
+- Task: What does the charter show about the balance of power?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The king gave up rights because he needed the princes' consent. – Right. He paid with rights for their support.
+  - ✗ The king forced the princes to hand their rights over to him. – The charter gives rights to the princes, it takes none.
+  - ✗ The princes took the rights without the king's consent. – The king issued the charter himself.
+  - ✗ The church demanded that the king give up rights. – The charter says nothing of this. It was about princes and king.
+- Solution: The king gave up rights because he needed the princes' consent.
+- Explanation: A charter shows what the issuer was ready to give. From that you see who was strong.
 - Link: [../?via=tutor#quelle-friedrich](../?via=tutor#quelle-friedrich)

@@ -92,19 +92,24 @@ The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in W
 - Task: What did king and pope quarrel about in the Investiture Controversy?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Who may appoint the bishops. – Right. Bishops had land and power, so both wanted to decide about them.
-  - ✗ Who may live in Rome. – That was never the issue. It was about offices in the church.
-  - ✗ How high the peasants' taxes are. – Taxes were not the point. The quarrel was about influence over the church.
-- Solution: Who may appoint the bishops.
+  - ✓ Who may appoint the bishops to their office. – Right. Bishops had land and power, so both wanted to decide about them.
+  - ✗ Whether the king may demand taxes from the church. – Taxes were not the issue. It was about offices.
+  - ✗ Who may crown the king as emperor. – The imperial crowning by the pope was not disputed. The quarrel was about the bishops.
+  - ✗ Whether the princes may elect the king. – The election was not the trigger. It became important only later.
+- Solution: Who may appoint the bishops to their office.
 - Explanation: Behind the quarrel stood the question of who has more power: the king or the pope.
 - Link: [../?via=tutor#streitpunkt](../?via=tutor#streitpunkt)
 
 ### Exercise bischof-macht
 
-- Task: A bishop was only a clergyman and had no secular power.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. Bishops ruled over land and castles and governed for the king. That is why appointing them was so important.
+- Task: Why did the king want to appoint the bishops himself?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Bishops managed land and castles and governed part of the empire for him. – Right. He needed loyal men in these offices.
+  - ✗ Bishops led the pope's army and had to obey him. – Bishops were not the pope's army leaders. They often served the king.
+  - ✗ Bishops could elect the king and then supported his crowning. – The election lay with the princes. Bishops were often princes as well, though.
+- Solution: Bishops managed land and castles and governed part of the empire for him.
+- Explanation: Whoever appointed a bishop gained an administrator, an adviser and land.
 - Link: [../?via=tutor#bischof-macht](../?via=tutor#bischof-macht)
 
 ### Exercise begriffe
@@ -125,12 +130,12 @@ The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in W
 
 ### Exercise dictatus-quelle
 
-- Task: The pope wrote that he may depose emperors. What does this sentence show?
+- Task: In 1075 the pope wrote: he may depose emperors and release subjects from their oath. What does that show?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The pope thought himself more powerful than the emperor. – Right. Whoever wants to depose emperors puts himself above them.
-  - ✗ The pope had been deposed once before. – The sentence says nothing of this. It describes what the pope thought was his right.
-  - ✗ The emperor agreed with the pope. – The emperor saw it very differently. That is why the quarrel began.
-- Solution: The pope thought himself more powerful than the emperor.
-- Explanation: A source shows what its author meant. Here it is Gregory's view, not the whole truth.
+  - ✓ Gregory claimed to stand above the king and to punish him for disobedience. – Right. Whoever can release oaths can withdraw obedience.
+  - ✗ Gregory only described the old custom that all popes before him had lived. – This was a new, sharp demand. That is why the quarrel began.
+  - ✗ Gregory wanted to help the king keep his bishops against the princes. – The pope set himself against the king, not beside him.
+- Solution: Gregory claimed to stand above the king and to punish him for disobedience.
+- Explanation: A source shows what its author wanted. Here it is Gregory's view, not the whole truth.
 - Link: [../?via=tutor#dictatus-quelle](../?via=tutor#dictatus-quelle)

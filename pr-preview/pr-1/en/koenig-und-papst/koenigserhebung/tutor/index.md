@@ -93,10 +93,10 @@ Source card: the imperial crown:
 
 ### Exercise zeichen-bedeutung
 
-- Task: Match each sign of power with what it stood for.
+- Task: A chronicler describes what the king does. Which sign of power stands for this task?
 - Answer format: match each item on the left with one on the right
-- Solution: Crown – the ruler's dignity, given by God; Orb – rule over the world under the cross; Sceptre – right to command and to judge; Sword – protection of land and church
-- Explanation: Each sign stood for one part of rule. The crown showed dignity, the orb the claim to the world, the sceptre the right to rule, the sword protection.
+- Solution: He settles a dispute between two nobles and gives judgement. – Sceptre; He defends the land and the church against attackers. – Sword; He shows that God has given him his dignity. – Crown; He claims rule over the Christian world. – Orb
+- Explanation: Each sign stood for a task of the king. Whoever recognises the task recognises the sign.
 - Link: [../?via=tutor#zeichen-bedeutung](../?via=tutor#zeichen-bedeutung)
 
 ### Exercise koenig-werden
@@ -109,20 +109,24 @@ Source card: the imperial crown:
 
 ### Exercise krone-reicht
 
-- Task: Whoever put on the crown was thereby an accepted king.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. The signs helped, but the king needed the election by the princes. Without their consent he was not accepted.
+- Task: About 1100 a noble takes the crown from the treasury and puts it on. The princes have not elected him. What holds?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ He is king all the same, because whoever owns the signs rules. – The signs helped, but they did not replace the election.
+  - ✓ He is not accepted, because the election by the princes is missing. – Right. The signs supported rule, but the election and the princes' consent came first.
+  - ✗ He becomes king as soon as a bishop anoints him later. – The anointing followed the election. It could not replace it.
+- Solution: He is not accepted, because the election by the princes is missing.
+- Explanation: Without election and consent of the princes a ruler remained a claimant, even with a crown.
 - Link: [../?via=tutor#krone-reicht](../?via=tutor#krone-reicht)
 
 ### Exercise warum-salbung
 
-- Task: Why did an archbishop anoint the king?
+- Task: What did the anointing of a king achieve?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The anointing showed: God has chosen him. – Right. The holy oil gave the king a special, churchly dignity.
-  - ✗ With it the king paid the church. – The anointing was a religious custom. It was not a payment.
-  - ✗ With it the bishops elected the king. – The king was elected by the princes. The anointing came afterwards.
-- Solution: The anointing showed: God has chosen him.
-- Explanation: The anointing supported rule: the king ruled not only through election but also in the name of God.
+  - ✓ It showed that God had chosen the king and gave his rule churchly dignity. – Right. The holy oil raised the king above other nobles.
+  - ✗ It replaced the election by the princes, since God had already decided. – The election remained necessary. The anointing came afterwards.
+  - ✗ It made the king emperor, because the pope performed it. – He became emperor only through the pope's crowning in Rome. An archbishop usually did the anointing.
+- Solution: It showed that God had chosen the king and gave his rule churchly dignity.
+- Explanation: The anointing supported rule: the king ruled not only by election but also in the name of God.
 - Link: [../?via=tutor#warum-salbung](../?via=tutor#warum-salbung)

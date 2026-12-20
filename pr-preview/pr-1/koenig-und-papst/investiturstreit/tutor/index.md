@@ -92,19 +92,24 @@ Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Wo
 - Aufgabe: Worum stritten König und Papst im Investiturstreit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer die Bischöfe einsetzen darf. – Richtig. Bischöfe hatten Land und Macht, darum wollten beide über sie bestimmen.
-  - ✗ Wer in Rom wohnen darf. – Davon war keine Rede. Es ging um Ämter in der Kirche.
-  - ✗ Wie hoch die Steuern der Bauern sind. – Steuern waren nicht der Streitpunkt. Gestritten wurde um Einfluss auf die Kirche.
-- Lösung: Wer die Bischöfe einsetzen darf.
+  - ✓ Wer die Bischöfe in ihr Amt einsetzen darf. – Richtig. Bischöfe hatten Land und Macht, darum wollten beide über sie bestimmen.
+  - ✗ Ob der König von der Kirche Steuern verlangen darf. – Steuern waren nicht der Streitpunkt. Es ging um Ämter.
+  - ✗ Wer den König zum Kaiser krönen darf. – Die Kaiserkrönung durch den Papst war nicht umstritten. Der Streit ging um die Bischöfe.
+  - ✗ Ob die Fürsten den König wählen dürfen. – Die Wahl war nicht der Auslöser. Sie wurde erst später wichtig.
+- Lösung: Wer die Bischöfe in ihr Amt einsetzen darf.
 - Erklärung: Hinter dem Streit stand die Frage, wer mehr Macht hat: der König oder der Papst.
 - Link: [../?via=tutor#streitpunkt](../?via=tutor#streitpunkt)
 
 ### Aufgabe bischof-macht
 
-- Aufgabe: Ein Bischof war nur ein Geistlicher und hatte keine weltliche Macht.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Bischöfe herrschten über Land und Burgen und regierten für den König. Darum war ihre Einsetzung so wichtig.
+- Aufgabe: Warum wollte der König die Bischöfe selbst einsetzen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Bischöfe verwalteten Land und Burgen und regierten für ihn einen Teil des Reiches. – Richtig. Er brauchte treue Männer in diesen Ämtern.
+  - ✗ Bischöfe führten das Heer des Papstes und mussten ihm gehorchen. – Bischöfe waren keine Heerführer des Papstes. Sie dienten oft dem König.
+  - ✗ Bischöfe durften den König wählen und stützten dann seine Krönung. – Die Wahl lag bei den Fürsten. Bischöfe waren aber oft zugleich Fürsten.
+- Lösung: Bischöfe verwalteten Land und Burgen und regierten für ihn einen Teil des Reiches.
+- Erklärung: Wer einen Bischof einsetzte, gewann einen Verwalter, einen Berater und Land.
 - Link: [../?via=tutor#bischof-macht](../?via=tutor#bischof-macht)
 
 ### Aufgabe begriffe
@@ -125,12 +130,12 @@ Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Wo
 
 ### Aufgabe dictatus-quelle
 
-- Aufgabe: Der Papst schrieb, er dürfe Kaiser absetzen. Was zeigt dieser Satz?
+- Aufgabe: Der Papst schrieb 1075: Er darf Kaiser absetzen und Untertanen vom Eid lösen. Was zeigt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Papst hielt sich für mächtiger als den Kaiser. – Richtig. Wer Kaiser absetzen will, stellt sich über sie.
-  - ✗ Der Papst war schon einmal abgesetzt worden. – Davon sagt der Satz nichts. Er beschreibt, was der Papst für sein Recht hielt.
-  - ✗ Der Kaiser war mit dem Papst einverstanden. – Der Kaiser sah das ganz anders. Darum kam es zum Streit.
-- Lösung: Der Papst hielt sich für mächtiger als den Kaiser.
-- Erklärung: Eine Quelle zeigt, was ihr Verfasser meinte. Hier ist es Gregors Sicht, nicht die ganze Wahrheit.
+  - ✓ Gregor beanspruchte, über dem König zu stehen und ihn bei Ungehorsam zu bestrafen. – Richtig. Wer Eide lösen kann, kann Gehorsam entziehen.
+  - ✗ Gregor beschrieb nur den alten Brauch, den alle Päpste vor ihm gelebt hatten. – Das war eine neue, scharfe Forderung. Darum kam es zum Streit.
+  - ✗ Gregor wollte dem König helfen, seine Bischöfe gegen die Fürsten zu behalten. – Der Papst stellte sich gegen den König, nicht neben ihn.
+- Lösung: Gregor beanspruchte, über dem König zu stehen und ihn bei Ungehorsam zu bestrafen.
+- Erklärung: Eine Quelle zeigt, was ihr Verfasser wollte. Hier ist es Gregors Sicht, nicht die ganze Wahrheit.
 - Link: [../?via=tutor#dictatus-quelle](../?via=tutor#dictatus-quelle)

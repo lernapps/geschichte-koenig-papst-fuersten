@@ -93,10 +93,10 @@ Quellenkärtchen: die Reichskrone:
 
 ### Aufgabe zeichen-bedeutung
 
-- Aufgabe: Ordne jedem Herrschaftszeichen zu, wofür es stand.
+- Aufgabe: Ein Chronist beschreibt, was der König tut. Welches Herrschaftszeichen steht für diese Aufgabe?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Krone – Würde des Herrschers, von Gott verliehen; Reichsapfel – Herrschaft über die Welt unter dem Kreuz; Zepter – Recht zu befehlen und Recht zu sprechen; Schwert – Schutz von Land und Kirche
-- Erklärung: Jedes Zeichen stand für einen Teil der Herrschaft. Die Krone zeigte die Würde, der Reichsapfel den Anspruch auf die Welt, das Zepter das Recht, das Schwert den Schutz.
+- Lösung: Er schlichtet einen Streit zwischen zwei Adligen und spricht Recht. – Zepter; Er verteidigt das Land und die Kirche gegen Angreifer. – Schwert; Er zeigt, dass Gott ihm seine Würde verliehen hat. – Krone; Er beansprucht Herrschaft über die christliche Welt. – Reichsapfel
+- Erklärung: Jedes Zeichen stand für eine Aufgabe des Königs. Wer die Aufgabe erkennt, erkennt das Zeichen.
 - Link: [../?via=tutor#zeichen-bedeutung](../?via=tutor#zeichen-bedeutung)
 
 ### Aufgabe koenig-werden
@@ -109,20 +109,24 @@ Quellenkärtchen: die Reichskrone:
 
 ### Aufgabe krone-reicht
 
-- Aufgabe: Wer die Krone aufsetzte, war damit ein anerkannter König.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Die Zeichen halfen, aber der König brauchte die Wahl durch die Fürsten. Ohne ihre Zustimmung wurde er nicht anerkannt.
+- Aufgabe: Um 1100 nimmt ein Adliger die Krone aus dem Schatz und setzt sie sich auf. Die Fürsten haben ihn nicht gewählt. Was gilt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Er ist trotzdem König, denn wer die Zeichen besitzt, herrscht. – Die Zeichen halfen, sie ersetzten aber die Wahl nicht.
+  - ✓ Er ist nicht anerkannt, denn die Wahl durch die Fürsten fehlt. – Richtig. Die Zeichen stützten die Herrschaft, die Wahl und die Zustimmung der Fürsten kamen zuerst.
+  - ✗ Er wird König, sobald ein Bischof ihn später salbt. – Die Salbung folgte auf die Wahl. Sie konnte sie nicht ersetzen.
+- Lösung: Er ist nicht anerkannt, denn die Wahl durch die Fürsten fehlt.
+- Erklärung: Ohne Wahl und Zustimmung der Fürsten blieb ein Herrscher ein Anspruchsteller, auch mit Krone.
 - Link: [../?via=tutor#krone-reicht](../?via=tutor#krone-reicht)
 
 ### Aufgabe warum-salbung
 
-- Aufgabe: Warum salbte ein Erzbischof den König?
+- Aufgabe: Was bewirkte die Salbung eines Königs?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Salbung zeigte: Gott hat ihn ausgewählt. – Richtig. Das heilige Öl gab dem König eine besondere, kirchliche Würde.
-  - ✗ Damit bezahlte der König die Kirche. – Die Salbung war ein religiöser Brauch. Sie war keine Zahlung.
-  - ✗ Damit wählten die Bischöfe den König. – Gewählt wurde der König von den Fürsten. Die Salbung kam danach.
-- Lösung: Die Salbung zeigte: Gott hat ihn ausgewählt.
+  - ✓ Sie zeigte, dass Gott den König ausgewählt hatte, und gab seiner Herrschaft kirchliche Würde. – Richtig. Das heilige Öl hob den König über andere Adlige.
+  - ✗ Sie ersetzte die Wahl durch die Fürsten, denn Gott hatte schon entschieden. – Die Wahl blieb nötig. Die Salbung kam danach.
+  - ✗ Sie machte den König zum Kaiser, weil sie vom Papst vorgenommen wurde. – Kaiser wurde er erst durch die Krönung des Papstes in Rom. Die Salbung nahm meist ein Erzbischof vor.
+- Lösung: Sie zeigte, dass Gott den König ausgewählt hatte, und gab seiner Herrschaft kirchliche Würde.
 - Erklärung: Die Salbung stützte die Herrschaft: Der König regierte nicht nur durch Wahl, sondern auch im Namen Gottes.
 - Link: [../?via=tutor#warum-salbung](../?via=tutor#warum-salbung)

@@ -124,18 +124,28 @@ The rights of the princes were the start of a long development. Even today Germa
 
 ### Exercise wahl-ablauf
 
-- Task: Put the course of a royal election according to the Golden Bull in the right order.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The king dies., 2. The archbishop of Mainz calls the prince-electors to Frankfurt., 3. The prince-electors swear to vote honestly., 4. The majority of the votes decides.
-- Explanation: After the king's death Mainz called the electors together. Then came the oath and the vote.
+- Task: How were double elections to be avoided according to the Golden Bull?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The majority of the seven prince-electors decides. – Right. With seven votes there is always a majority.
+  - ✗ All seven prince-electors must agree. – One single elector could then have blocked the election. The majority was enough.
+  - ✗ The pope decides if the princes cannot agree. – The pope no longer had a say in the election.
+  - ✗ The eldest of the prince-electors decides alone. – The votes were to decide, not one person.
+- Solution: The majority of the seven prince-electors decides.
+- Explanation: Election by majority was meant to end disputes over the right king.
 - Link: [../?via=tutor#wahl-ablauf](../?via=tutor#wahl-ablauf)
 
 ### Exercise papst-bestaetigt
 
-- Task: According to the Golden Bull the pope had to confirm the election of the king.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. The election was freed from the pope's consent. The man elected held all the rights of a king.
+- Task: What held for the elected king after 1338 and the Golden Bull?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ He was king with all rights, even without the pope's consent. – Right. The election was freed from the pope's consent.
+  - ✗ He was king only once the pope had confirmed him. – Popes had claimed that earlier. It no longer held.
+  - ✗ He was king only once all princes of the empire had agreed. – Only the seven prince-electors voted, and the majority was enough.
+  - ✗ He was king only once the archbishop of Mainz had installed him. – Mainz called the election together. The man elected did not depend on him.
+- Solution: He was king with all rights, even without the pope's consent.
+- Explanation: The election alone made the king. The pope had no say.
 - Link: [../?via=tutor#papst-bestaetigt](../?via=tutor#papst-bestaetigt)
 
 ### Exercise urteil-reich
@@ -143,17 +153,22 @@ The rights of the princes were the start of a long development. Even today Germa
 - Task: Who decided most in the empire in the 14th century?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The princes. They had rights of their own and elected the king. – Right. The charters of 1220 and 1232 and the Golden Bull show this.
-  - ✗ The pope. He confirmed every king. – The Golden Bull freed the election from the pope's consent.
-  - ✗ The king alone. He ruled the whole empire. – The king had given many rights to the princes and was elected by them.
-- Solution: The princes. They had rights of their own and elected the king.
-- Explanation: In the triangle of power the corner of the princes grew. The king depended on them, and the pope no longer had a say in the election.
+  - ✓ The princes: they had rights of their own in their land and elected the king. – Right. The charters of 1231 and 1232 and the Golden Bull show this.
+  - ✗ The king: he ruled the whole empire through crown and anointing. – The king had given away many rights and was elected by the princes.
+  - ✗ The pope: he crowned the emperor and could ban any king. – The pope had no say in the election. His power in the empire was limited.
+- Solution: The princes: they had rights of their own in their land and elected the king.
+- Explanation: In the triangle of power the corner of the princes grew. The king depended on them, and the pope had no say in the election.
 - Link: [../?via=tutor#urteil-reich](../?via=tutor#urteil-reich)
 
 ### Exercise foederal-heute
 
-- Task: In Germany today the states have rights of their own, for example for schools.
-- Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: Right. The state decides a lot about its schools. This is reminiscent of the long history of territorial rule.
+- Task: Which statement about Germany today fits the long history of the princes' rights?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The states decide a lot themselves, for example at their schools. – Right. The federation and the states share power. This is called federalism.
+  - ✗ All laws are made by the federal government in Berlin alone. – The states have rights of their own, for example for schools and police.
+  - ✗ The states are only administrative districts without rights of their own. – They have governments and parliaments of their own.
+  - ✗ The federal president appoints the governments of the states. – The states choose their own governments.
+- Solution: The states decide a lot themselves, for example at their schools.
+- Explanation: This is reminiscent of the long history of territorial rule.
 - Link: [../?via=tutor#foederal-heute](../?via=tutor#foederal-heute)

@@ -81,22 +81,23 @@ Interaktiv: Machtdreieck mit König, Papst und Fürsten. Die Fürsten wählen de
 
 ### Aufgabe karte-lesen
 
-- Aufgabe: Das Reich wurde zwischen etwa 1100 und 1250 anders. Wie veränderte es sich?
+- Aufgabe: Die Urkunden gaben den Fürsten Rechte über Münzen, Zölle und Burgen. Welche Folge hatte das für das Reich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Aus einem Königreich wurden viele Herrschaften der Fürsten. – Richtig. Die Fürsten regierten ihr Land fast selbst.
-  - ✗ Das Reich wurde viel größer. – Die Größe blieb ähnlich. Verändert hat sich, wer die Macht hatte.
-  - ✗ Das Reich wurde ein Teil der Kirche. – Die Kirche gewann nicht das Reich. Es waren vor allem die Fürsten, die gewannen.
-- Lösung: Aus einem Königreich wurden viele Herrschaften der Fürsten.
+  - ✓ Es entstanden viele Herrschaften, und der König konnte weniger im ganzen Reich durchsetzen. – Richtig. Wer Geld, Zölle und Burgen hat, regiert sein Land fast selbst.
+  - ✗ Der König wurde stärker, weil die Fürsten ihm Geld und Land zurückgaben. – Die Rechte gingen vom König an die Fürsten, nicht zurück.
+  - ✗ Die Bischöfe verloren ihre Macht, weil die weltlichen Fürsten alles bekamen. – Schon 1220 hatten gerade die geistlichen Fürsten diese Rechte erhalten.
+  - ✗ Der Papst regierte nun das Reich, weil der König schwächer war. – Der Papst gewann dadurch keine Herrschaft im Reich.
+- Lösung: Es entstanden viele Herrschaften, und der König konnte weniger im ganzen Reich durchsetzen.
 - Erklärung: Ein einziges Königreich wurde zu einem Reich mit vielen starken Herrschaften.
 - Link: [../?via=tutor#karte-lesen](../?via=tutor#karte-lesen)
 
 ### Aufgabe rechte
 
-- Aufgabe: Dem König blieb nicht mehr alles. Was durften die Fürsten in ihrem Land nun selbst tun? Ordne zu.
+- Aufgabe: Die Fürsten durften Münzen prägen, Zölle verlangen und Burgen bauen. Was brachte ihnen das jeweils? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Münzen – selbst prägen; Zölle – selbst verlangen; Burgen – selbst bauen
-- Erklärung: Diese Rechte hatten vorher dem König gehört. Nun gehörten sie den Fürsten.
+- Lösung: Eigene Münzen prägen – Geld und Einnahmen im eigenen Land; Zölle verlangen – Einnahmen von Händlern auf ihren Straßen; Burgen bauen – Schutz und Macht über das Umland
+- Erklärung: Diese Rechte hatten vorher dem König gehört. Nun gaben sie den Fürsten Geld und Stärke.
 - Link: [../?via=tutor#rechte](../?via=tutor#rechte)
 
 ### Aufgabe gruende-auswahl
@@ -114,8 +115,13 @@ Interaktiv: Machtdreieck mit König, Papst und Fürsten. Die Fürsten wählen de
 
 ### Aufgabe quelle-friedrich
 
-- Aufgabe: Die Urkunde zeigt, dass der König Rechte abgab, weil er etwas von den Fürsten brauchte.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Richtig. Die Könige brauchten die Zustimmung der Fürsten, zum Beispiel für die Wahl des Sohnes. Darum gaben sie Rechte ab.
+- Aufgabe: Was zeigt die Urkunde über die Machtverhältnisse?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der König gab Rechte ab, weil er die Zustimmung der Fürsten brauchte. – Richtig. Er bezahlte mit Rechten für ihre Unterstützung.
+  - ✗ Der König zwang die Fürsten, ihm ihre Rechte zu überlassen. – Die Urkunde gibt Rechte an die Fürsten, sie nimmt keine.
+  - ✗ Die Fürsten nahmen sich die Rechte, ohne dass der König zustimmte. – Der König stellte die Urkunde selbst aus.
+  - ✗ Die Kirche verlangte, dass der König Rechte abgibt. – In der Urkunde steht davon nichts. Es ging um Fürsten und König.
+- Lösung: Der König gab Rechte ab, weil er die Zustimmung der Fürsten brauchte.
+- Erklärung: Eine Urkunde zeigt, was der Aussteller bereit war zu geben. Daran erkennst du, wer stark war.
 - Link: [../?via=tutor#quelle-friedrich](../?via=tutor#quelle-friedrich)

@@ -98,10 +98,10 @@ Interactive: Triangle of power 1077: The pope excludes the king from the church.
 - Task: Why did Henry IV go to Canossa?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He had to get rid of the ban, or the princes would elect a new king. – Right. The ultimatum of Tribur gave him a deadline.
-  - ✗ He wanted to become pope himself. – No source says this. Henry wanted to stay king.
-  - ✗ He wanted to give the pope land. – It was about the ban, not about a gift.
-- Solution: He had to get rid of the ban, or the princes would elect a new king.
+  - ✓ He had to get free of the ban, or the princes would have replaced him. – Right. The ultimatum of Tribur gave him a deadline.
+  - ✗ He saw that the pope may rightly depose him and wanted to do penance. – Henry himself denied this right of the pope. He did penance out of calculation.
+  - ✗ He wanted to leave the appointing of bishops to the pope for ever. – This was not discussed at Canossa. The quarrel went on.
+- Solution: He had to get free of the ban, or the princes would have replaced him.
 - Explanation: Henry was under pressure from two sides: the pope had banned him, and the princes wanted to replace him.
 - Link: [../?via=tutor#warum-canossa](../?via=tutor#warum-canossa)
 
@@ -120,18 +120,23 @@ Interactive: Triangle of power 1077: The pope excludes the king from the church.
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The pope lifted the ban. – Right. With this he was a member of the church again.
   - ✓ The princes could no longer point to the ban. – Right. Their ultimatum was about the ban. Still, in March 1077 they elected a rival king, Rudolf of Rheinfelden.
-  - ✗ Henry gave up his crown. – He did not. He stayed king.
-  - ✗ The quarrel was ended for ever. – False. There was a new ban in 1080, and the quarrel only ended in 1122.
+  - ✗ The pope accepted that he may not depose a king. – Gregory did not. He only lifted the ban.
+  - ✗ Gregory gave up appointing bishops himself. – The quarrel over the bishops went on until 1122.
 - Solution: The pope lifted the ban.; The princes could no longer point to the ban.
 - Explanation: For Henry the walk was a rescue, even though it looked humiliating.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Exercise canossa-ende
 
-- Task: With Canossa in 1077 the Investiture Controversy was over.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. Only the Concordat of Worms ended the quarrel in 1122.
+- Task: Which statement about the consequences of Canossa is right?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Henry's problem with the ban was solved, the quarrel over the bishops was not. – Right. The quarrel only ended in 1122 in the Concordat of Worms.
+  - ✗ The pope had now won over the king for all time. – Henry stayed king and later marched on Rome.
+  - ✗ The king had shown that he stands above the pope. – He had done penance and begged for mercy. That showed the opposite.
+  - ✗ The ban was lifted and the princes gave up their plan. – In March 1077 the princes elected Rudolf of Rheinfelden as rival king.
+- Solution: Henry's problem with the ban was solved, the quarrel over the bishops was not.
+- Explanation: Canossa solved one problem, not the whole quarrel.
 - Link: [../?via=tutor#canossa-ende](../?via=tutor#canossa-ende)
 
 ### Exercise urteil-canossa
@@ -139,9 +144,9 @@ Interactive: Triangle of power 1077: The pope excludes the king from the church.
 - Task: Which verdict can be backed up best with the sources?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Both sides had reasons. It depends on whether one asks by the law of the church or of the king. – Right. Gregory saw himself as judge over the king, Henry as king set up by God. Both sources show only their own view.
-  - ✗ The pope alone was right, because the king came to him. – Henry came for a reason: the princes' ultimatum. That proves no right of the pope.
-  - ✗ The king alone was right, because he was set up by God. – Henry wrote that himself. It is his view, not an independent statement.
-- Solution: Both sides had reasons. It depends on whether one asks by the law of the church or of the king.
+  - ✓ Both sides had reasons, depending on whether church law or royal law is the standard. – Right. Gregory saw himself as judge over the king, Henry as set up by God. Both sources show only their own view.
+  - ✗ The pope was right, because the king came to him and begged for mercy. – Henry came because of the princes' ultimatum. That proves no right of the pope.
+  - ✗ The king was right, because he was set up and anointed by God. – Henry wrote that himself. It is his view, not an independent statement.
+- Solution: Both sides had reasons, depending on whether church law or royal law is the standard.
 - Explanation: Good verdicts give reasons from sources and say whose view they show. A question of right depends on the standard used.
 - Link: [../?via=tutor#urteil-canossa](../?via=tutor#urteil-canossa)

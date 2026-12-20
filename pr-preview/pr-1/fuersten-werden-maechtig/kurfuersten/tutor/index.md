@@ -124,36 +124,51 @@ Die starke Stellung der Fürsten prägte die deutsche Geschichte lange. Noch heu
 
 ### Aufgabe wahl-ablauf
 
-- Aufgabe: Bring den Ablauf einer Königswahl nach der Goldenen Bulle in die richtige Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der König stirbt., 2. Der Erzbischof von Mainz ruft die Kurfürsten nach Frankfurt., 3. Die Kurfürsten schwören, ehrlich zu wählen., 4. Die Mehrheit der Stimmen entscheidet.
-- Erklärung: Nach dem Tod des Königs rief Mainz die Wähler zusammen. Dann folgten Eid und Wahl.
+- Aufgabe: Wie sollten Doppelwahlen nach der Goldenen Bulle vermieden werden?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Mehrheit der sieben Kurfürsten entscheidet. – Richtig. Bei sieben Stimmen gibt es immer eine Mehrheit.
+  - ✗ Alle sieben Kurfürsten müssen sich einig sein. – Dann hätte ein einziger Kurfürst die Wahl blockieren können. Die Mehrheit genügte.
+  - ✗ Der Papst entscheidet, wenn die Fürsten sich nicht einigen. – Der Papst hatte bei der Wahl nichts mehr zu sagen.
+  - ✗ Der Älteste der Kurfürsten entscheidet allein. – Entscheiden sollten die Stimmen, nicht ein Einzelner.
+- Lösung: Die Mehrheit der sieben Kurfürsten entscheidet.
+- Erklärung: Die Mehrheitswahl sollte Streit über den richtigen König beenden.
 - Link: [../?via=tutor#wahl-ablauf](../?via=tutor#wahl-ablauf)
 
 ### Aufgabe papst-bestaetigt
 
-- Aufgabe: Nach der Goldenen Bulle musste der Papst die Wahl des Königs bestätigen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Die Wahl war von der Zustimmung des Papstes gelöst. Der Gewählte hatte alle Rechte eines Königs.
+- Aufgabe: Was galt nach 1338 und der Goldenen Bulle für den gewählten König?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er war König mit allen Rechten, auch ohne Zustimmung des Papstes. – Richtig. Die Wahl war von der Zustimmung des Papstes gelöst.
+  - ✗ Er war erst König, wenn der Papst ihn bestätigt hatte. – Das beanspruchten Päpste früher. Nun galt es nicht mehr.
+  - ✗ Er war erst König, wenn alle Fürsten des Reiches zugestimmt hatten. – Nur die sieben Kurfürsten stimmten ab, und die Mehrheit genügte.
+  - ✗ Er war erst König, wenn der Erzbischof von Mainz ihn eingesetzt hatte. – Mainz rief die Wahl zusammen. Der Gewählte war damit nicht von ihm abhängig.
+- Lösung: Er war König mit allen Rechten, auch ohne Zustimmung des Papstes.
+- Erklärung: Die Wahl allein machte den König. Der Papst redete nicht mit.
 - Link: [../?via=tutor#papst-bestaetigt](../?via=tutor#papst-bestaetigt)
 
 ### Aufgabe urteil-reich
 
-- Aufgabe: Wer bestimmte im Reich im 14. Jahrhundert am meisten?
+- Aufgabe: Wer bestimmte im 14. Jahrhundert im Reich am meisten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Fürsten. Sie hatten eigene Rechte und wählten den König. – Richtig. Das zeigen die Urkunden von 1220 und 1232 und die Goldene Bulle.
-  - ✗ Der Papst. Er bestätigte jeden König. – Die Goldene Bulle löste die Wahl von der Zustimmung des Papstes.
-  - ✗ Der König allein. Er herrschte über das ganze Reich. – Der König hatte viele Rechte an die Fürsten abgegeben und wurde von ihnen gewählt.
-- Lösung: Die Fürsten. Sie hatten eigene Rechte und wählten den König.
+  - ✓ Die Fürsten: Sie hatten eigene Rechte im Land und wählten den König. – Richtig. Das zeigen die Urkunden von 1231 und 1232 und die Goldene Bulle.
+  - ✗ Der König: Er herrschte durch Krone und Salbung über das ganze Reich. – Der König hatte viele Rechte abgegeben und wurde von den Fürsten gewählt.
+  - ✗ Der Papst: Er krönte den Kaiser und konnte jeden König bannen. – Bei der Wahl hatte der Papst nichts mehr zu sagen. Seine Macht im Reich war begrenzt.
+- Lösung: Die Fürsten: Sie hatten eigene Rechte im Land und wählten den König.
 - Erklärung: Im Machtdreieck wuchs die Ecke der Fürsten. Der König war auf sie angewiesen, und der Papst hatte bei der Wahl nichts mehr zu sagen.
 - Link: [../?via=tutor#urteil-reich](../?via=tutor#urteil-reich)
 
 ### Aufgabe foederal-heute
 
-- Aufgabe: In Deutschland haben heute die Bundesländer eigene Rechte, zum Beispiel bei der Schule.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Richtig. Das Bundesland entscheidet viel über seine Schulen. Das erinnert an die lange Geschichte der Landesherrschaft.
+- Aufgabe: Welche Aussage über Deutschland heute passt zur langen Geschichte der Fürstenrechte?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Bundesländer entscheiden vieles selbst, zum Beispiel an ihren Schulen. – Richtig. Bund und Länder teilen sich die Macht. Das nennt man Föderalismus.
+  - ✗ Alle Gesetze macht allein die Bundesregierung in Berlin. – Die Länder haben eigene Rechte, etwa für Schulen und Polizei.
+  - ✗ Die Länder sind nur Verwaltungsbezirke ohne eigene Rechte. – Sie haben eigene Regierungen und Parlamente.
+  - ✗ Der Bundespräsident ernennt die Regierungen der Länder. – Die Länder wählen ihre Regierungen selbst.
+- Lösung: Die Bundesländer entscheiden vieles selbst, zum Beispiel an ihren Schulen.
+- Erklärung: Das erinnert an die lange Geschichte der Landesherrschaft.
 - Link: [../?via=tutor#foederal-heute](../?via=tutor#foederal-heute)
