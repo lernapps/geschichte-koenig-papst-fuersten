@@ -174,11 +174,11 @@ blocks:
       - type: text
         text:
           de:
-            "**Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Die Fotos zeigen zwei der Originale in Wien. Unten steht ein **Quellenkärtchen**. Es fragt auch: **Überrest** (ein Gegenstand oder Text aus der Zeit selbst) oder **Tradition** (später erzählt)?
+            "**Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Die Fotos zeigen Originale in Wien: Krone, Kreuz mit Lanze, Reichsapfel und Szepter. Unten steht ein **Quellenkärtchen**. Es fragt auch: **Überrest** (ein Gegenstand oder Text aus der Zeit selbst) oder **Tradition** (später erzählt)?
 
             "
           en:
-            "**Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The photos show two of the originals in Vienna. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
+            "**Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The photos show originals in Vienna: crown, cross with lance, orb and sceptre. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
 
             "
       - type: figure
@@ -206,6 +206,19 @@ blocks:
           de: "Foto: Gryffindor, Wien 2007 (Wikimedia Commons, vom Fotografen gemeinfrei gestellt)"
           en: "Photo: Gryffindor, Vienna 2007 (Wikimedia Commons, released into the public domain by the photographer)"
         author: Gryffindor
+        licence: gemeinfrei
+      - type: figure
+        image: images/reichsapfel-szepter-wien-schatzkammer.jpg
+        alt:
+          de: "Braunes altes Foto: ein goldener Reichsapfel mit Edelsteinen und Kreuz. Darunter liegen zwei Szepter über Kreuz."
+          en: "Old brown photo: a golden orb with gems and a cross. Below it two sceptres lie crossed."
+        caption:
+          de: Reichsapfel und zwei Szepter in der Schatzkammer in Wien. Das Foto ist eine alte Postkarte.
+          en: The orb and two sceptres in the treasury in Vienna. The photo is an old postcard.
+        source:
+          de: Verlagspostkarte „Wien. Schatzkammer“, zwischen 1884 und 1931, Library of Congress (keine bekannten Nutzungsbeschränkungen)
+          en: Publisher's postcard "Wien. Schatzkammer", between 1884 and 1931, Library of Congress (no known restrictions)
+        author: unbekannt
         licence: gemeinfrei
       - type: table
         caption:
