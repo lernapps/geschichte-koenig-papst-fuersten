@@ -57,11 +57,13 @@ Kaiser wurde ein König erst, wenn der Papst ihn in Rom krönte. Die Krone allei
 
 ### Die Herrschaftszeichen
 
-**Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Die Fotos zeigen zwei der Originale in Wien. Unten steht ein **Quellenkärtchen**. Es fragt auch: **Überrest** (ein Gegenstand oder Text aus der Zeit selbst) oder **Tradition** (später erzählt)?
+**Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Die Fotos zeigen Originale in Wien: Krone, Kreuz mit Lanze, Reichsapfel und Szepter. Unten steht ein **Quellenkärtchen**. Es fragt auch: **Überrest** (ein Gegenstand oder Text aus der Zeit selbst) oder **Tradition** (später erzählt)?
 
 Bild: Foto der Reichskrone: eine goldene, achteckige Krone mit Edelsteinen, Perlen und Emailplatten. Über ihr liegt ein Bügel mit Kreuz. Bildunterschrift: Die Reichskrone in der Schatzkammer in Wien. Schau, wie viel Gold und Schmuck sie trägt.
 
 Bild: Foto eines goldenen Kreuzes mit Edelsteinen und Perlen. In seinem Schaft steckt die Heilige Lanze. Bildunterschrift: Das Reichskreuz mit der Heiligen Lanze, ebenfalls in Wien.
+
+Bild: Braunes altes Foto: ein goldener Reichsapfel mit Edelsteinen und Kreuz. Darunter liegen zwei Szepter über Kreuz. Bildunterschrift: Reichsapfel und zwei Szepter in der Schatzkammer in Wien. Das Foto ist eine alte Postkarte.
 
 Was sie zeigen sollten:
 - Zeichen | Bedeutung

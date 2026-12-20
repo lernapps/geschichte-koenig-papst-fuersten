@@ -57,11 +57,13 @@ A king only became emperor when the pope crowned him in Rome. So the crown alone
 
 ### The signs of power
 
-**Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The photos show two of the originals in Vienna. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
+**Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The photos show originals in Vienna: crown, cross with lance, orb and sceptre. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
 
 Picture: Photo of the imperial crown: a golden, eight-sided crown with gems, pearls and enamel plates. An arch with a cross runs over it. Caption: The imperial crown in the treasury in Vienna. Look at how much gold and jewellery it carries.
 
 Picture: Photo of a golden cross with gems and pearls. The Holy Lance is set in its shaft. Caption: The imperial cross with the Holy Lance, also in Vienna.
+
+Picture: Old brown photo: a golden orb with gems and a cross. Below it two sceptres lie crossed. Caption: The orb and two sceptres in the treasury in Vienna. The photo is an old postcard.
 
 What they were meant to show:
 - Sign | Meaning
