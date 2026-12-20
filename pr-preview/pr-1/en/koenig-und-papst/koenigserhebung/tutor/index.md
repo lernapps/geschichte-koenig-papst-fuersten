@@ -57,9 +57,11 @@ A king only became emperor when the pope crowned him in Rome. So the crown alone
 
 ### The signs of power
 
-**Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The picture is a simplified **drawing**, a modern representation. It is not a photo of the originals. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
+**Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The photos show two of the originals in Vienna. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
 
-Picture: Drawing of five signs of power side by side. 1 Crown: a band with an arch and a cross. 2 Orb: a ball with a cross. 3 Sceptre: a rod with a ball. 4 Sword. 5 Lance with a spearhead. Caption: Five signs of power as a drawing. Look at the shape of each sign. Labels: 1 Crown, 2 Orb, 3 Sceptre, 4 Sword, 5 Holy Lance
+Picture: Photo of the imperial crown: a golden, eight-sided crown with gems, pearls and enamel plates. An arch with a cross runs over it. Caption: The imperial crown in the treasury in Vienna. Look at how much gold and jewellery it carries.
+
+Picture: Photo of a golden cross with gems and pearls. The Holy Lance is set in its shaft. Caption: The imperial cross with the Holy Lance, also in Vienna.
 
 What they were meant to show:
 - Sign | Meaning
@@ -71,8 +73,8 @@ What they were meant to show:
 
 Source card: the imperial crown:
 - What? | The imperial crown, a golden band with an arch. Today in Vienna.
-- Who? | Unknown goldsmiths. It is not certain who ordered it.
-- When? | Between the 10th and 12th century. Experts disagree about the exact year.
+- Who? | A goldsmiths' workshop in western Germany. It is not certain who ordered it.
+- When? | The crown itself: probably second half of the 10th century. Cross and arch were added in the 11th century. Experts disagree on details.
 - For whom? | For the rulers of the empire at their crowning.
 - Why? | It made rule visible and was meant to justify it.
 - Remains or tradition? | Remains: the object itself has survived.

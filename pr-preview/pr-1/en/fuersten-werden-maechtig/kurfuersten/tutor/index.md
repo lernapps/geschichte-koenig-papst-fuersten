@@ -59,6 +59,8 @@ The archbishop of Mainz had to call the others together after the king's death. 
 >
 > – Emperor Charles IV, Golden Bull, own retelling, 1356
 
+Picture: Photo of an open manuscript with Latin text. A golden seal with an enthroned ruler hangs below it. A gloved hand is visible in the picture. Caption: The Trier copy of the Golden Bull of 1356 with its golden seal.
+
 Source card: Golden Bull:
 - What? | A book of law in the form of a charter, in Latin.
 - Who? | Emperor Charles IV with the princes.

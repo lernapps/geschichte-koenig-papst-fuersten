@@ -59,6 +59,8 @@ Papst Gregor VII. ging 1075 noch weiter. In einer Schrift hielt er fest, was der
 >
 > – Papst Gregor VII., Dictatus papae, eigene gekürzte Übersetzung der Sätze 12 und 27, 1075
 
+Bild: Foto einer Pergamentseite mit lateinischer Liste von nummerierten Sätzen unter einer Überschrift. Bildunterschrift: Die Seite des Dictatus papae im päpstlichen Register von 1075.
+
 Quellenkärtchen: Dictatus papae:
 - Was? | Eine kurze Liste von Grundsätzen des Papstes.
 - Wer? | Papst Gregor VII.

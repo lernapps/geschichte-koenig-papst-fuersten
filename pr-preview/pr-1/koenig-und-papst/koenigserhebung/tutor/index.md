@@ -57,9 +57,11 @@ Kaiser wurde ein König erst, wenn der Papst ihn in Rom krönte. Die Krone allei
 
 ### Die Herrschaftszeichen
 
-**Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Das Bild ist eine vereinfachte **Zeichnung**, eine Darstellung von heute. Es ist kein Foto der Originale. Unten steht ein **Quellenkärtchen**. Es fragt auch: **Überrest** (ein Gegenstand oder Text aus der Zeit selbst) oder **Tradition** (später erzählt)?
+**Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Die Fotos zeigen zwei der Originale in Wien. Unten steht ein **Quellenkärtchen**. Es fragt auch: **Überrest** (ein Gegenstand oder Text aus der Zeit selbst) oder **Tradition** (später erzählt)?
 
-Bild: Zeichnung von fünf Herrschaftszeichen nebeneinander. 1 Krone: ein Reif mit Bügel und Kreuz. 2 Reichsapfel: eine Kugel mit Kreuz. 3 Zepter: ein Stab mit Kugel. 4 Schwert. 5 Lanze mit Spitze. Bildunterschrift: Fünf Herrschaftszeichen als Zeichnung. Schau, welche Form jedes Zeichen hat. Beschriftungen: 1 Krone, 2 Reichsapfel, 3 Zepter, 4 Schwert, 5 Heilige Lanze
+Bild: Foto der Reichskrone: eine goldene, achteckige Krone mit Edelsteinen, Perlen und Emailplatten. Über ihr liegt ein Bügel mit Kreuz. Bildunterschrift: Die Reichskrone in der Schatzkammer in Wien. Schau, wie viel Gold und Schmuck sie trägt.
+
+Bild: Foto eines goldenen Kreuzes mit Edelsteinen und Perlen. In seinem Schaft steckt die Heilige Lanze. Bildunterschrift: Das Reichskreuz mit der Heiligen Lanze, ebenfalls in Wien.
 
 Was sie zeigen sollten:
 - Zeichen | Bedeutung
@@ -71,8 +73,8 @@ Was sie zeigen sollten:
 
 Quellenkärtchen: die Reichskrone:
 - Was? | Die Reichskrone, ein goldener Reif mit Bügel. Heute in Wien.
-- Wer? | Unbekannte Goldschmiede. Wer sie bestellte, weiß man nicht sicher.
-- Wann? | Zwischen dem 10. und dem 12. Jahrhundert. Fachleute streiten über das genaue Jahr.
+- Wer? | Eine westdeutsche Goldschmiedewerkstatt. Wer sie bestellte, weiß man nicht sicher.
+- Wann? | Die Krone selbst: wohl zweite Hälfte des 10. Jahrhunderts. Kreuz und Bügel kamen im 11. Jahrhundert dazu. Fachleute streiten über Einzelheiten.
 - Für wen? | Für die Herrscher des Reiches bei ihrer Krönung.
 - Warum? | Sie machte die Herrschaft sichtbar und sollte sie rechtfertigen.
 - Überrest oder Tradition? | Überrest: Der Gegenstand selbst ist erhalten.

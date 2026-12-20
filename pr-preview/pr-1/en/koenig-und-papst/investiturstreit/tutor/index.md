@@ -59,6 +59,8 @@ Pope Gregory VII went further in 1075. In a text he wrote down what the pope may
 >
 > – Pope Gregory VII, Dictatus papae, own shortened translation of sentences 12 and 27, 1075
 
+Picture: Photo of a parchment page with a Latin list of numbered sentences under a heading. Caption: The page of the Dictatus papae in the papal register of 1075.
+
 Source card: Dictatus papae:
 - What? | A short list of principles of the pope.
 - Who? | Pope Gregory VII.

@@ -77,9 +77,23 @@ Source card: letter of Gregory VII:
 
 Interactive: Triangle of power 1077: The pope excludes the king from the church. The princes threaten the king with a new election. The king begs the pope to free him from the ban.
 
+**Representation (about 1115):** The miniature shows how a monk close to Matilda saw the visit. It was made long after 1077.
+
+Picture: Medieval book painting: a ruler kneels before an abbot. On the right Matilda sits under a round arch. Caption: Henry IV kneels before Abbot Hugh of Cluny. Matilda of Tuscany sits on the right. Miniature in the Vita Mathildis by Donizo, about 1115.
+
+Source card: the miniature:
+- What? | A book painting of Canossa.
+- Who? | The monk Donizo. He wrote the book about Matilda.
+- When? | About 1115, almost 40 years after Canossa.
+- For whom? | For Matilda and her circle.
+- Why? | It was meant to show Matilda and Hugh as peacemakers.
+- Remains or tradition? | Tradition: it was painted later and shows a later view.
+
 ### Practice and verdict
 
 - Exercise `warum-canossa` (below)
+
+- Exercise `miniatur-deuten` (below)
 
 - Exercise `stimmen` (below)
 
@@ -105,6 +119,19 @@ Interactive: Triangle of power 1077: The pope excludes the king from the church.
 - Explanation: Henry was under pressure from two sides: the pope had banned him, and the princes wanted to replace him.
 - Link: [../?via=tutor#warum-canossa](../?via=tutor#warum-canossa)
 
+### Exercise miniatur-deuten
+
+- Task: The miniature was made about 1115. What can you conclude about the picture?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ It shows how someone from Matilda's circle saw Canossa later, not how it really was. – Right. A later representation shows a view, it is not a photo of the event.
+  - ✗ It is an eyewitness account, since the painter stood in front of the gate of Canossa. – Almost 40 years lie between 1077 and 1115.
+  - ✗ It gives Henry's view, because he ordered the picture. – Henry was already dead. The book honours Matilda.
+  - ✗ It is a forgery, because it was painted after 1077. – Later sources are not forgeries.
+- Solution: It shows how someone from Matilda's circle saw Canossa later, not how it really was.
+- Explanation: Who paints when and for whom shapes the view. That is why it is on the source card.
+- Link: [../?via=tutor#miniatur-deuten](../?via=tutor#miniatur-deuten)
+
 ### Exercise stimmen
 
 - Task: Who said or did what? Match them.
@@ -123,7 +150,7 @@ Interactive: Triangle of power 1077: The pope excludes the king from the church.
   - ✗ The pope accepted that he may not depose a king. – Gregory did not. He only lifted the ban.
   - ✗ Gregory gave up appointing bishops himself. – The quarrel over the bishops went on until 1122.
 - Solution: The pope lifted the ban.; The princes could no longer point to the ban.
-- Explanation: For Henry the walk was a rescue, even though it looked humiliating.
+- Explanation: The walk was a rescue for Henry.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Exercise canossa-ende

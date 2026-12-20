@@ -59,6 +59,8 @@ Der Erzbischof von Mainz musste die anderen nach dem Tod des Königs zusammenruf
 >
 > – Kaiser Karl IV., Goldene Bulle, eigene Nacherzählung, 1356
 
+Bild: Foto einer aufgeschlagenen Handschrift mit lateinischem Text. Darunter hängt ein goldenes Siegel mit einem thronenden Herrscher. Im Bild ist eine Hand mit Handschuh zu sehen. Bildunterschrift: Das Trierer Exemplar der Goldenen Bulle von 1356 mit dem goldenen Siegel.
+
 Quellenkärtchen: Goldene Bulle:
 - Was? | Ein Gesetzbuch in Form einer Urkunde, lateinisch.
 - Wer? | Kaiser Karl IV. mit den Fürsten.

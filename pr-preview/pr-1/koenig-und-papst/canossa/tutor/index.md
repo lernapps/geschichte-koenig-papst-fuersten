@@ -77,9 +77,23 @@ Quellenkärtchen: Brief Gregors VII.:
 
 Interaktiv: Machtdreieck 1077: Der Papst schließt den König aus der Kirche aus. Die Fürsten drohen dem König mit einer Neuwahl. Der König bittet den Papst um Lösung vom Bann.
 
+**Darstellung (um 1115):** Die Miniatur zeigt, wie ein Mönch den Besuch sah, der Mathilde nahestand. Sie entstand lange nach 1077.
+
+Bild: Buchmalerei aus dem Mittelalter: Ein Herrscher kniet vor einem Abt. Rechts sitzt Mathilde unter einem Rundbogen. Bildunterschrift: Heinrich IV. kniet vor Abt Hugo von Cluny. Rechts sitzt Mathilde von Tuszien. Miniatur in der Vita Mathildis des Donizo, um 1115.
+
+Quellenkärtchen: die Miniatur:
+- Was? | Eine Buchmalerei zu Canossa.
+- Wer? | Der Mönch Donizo. Er schrieb das Buch über Mathilde.
+- Wann? | Um 1115, fast 40 Jahre nach Canossa.
+- Für wen? | Für Mathilde und ihr Umfeld.
+- Warum? | Es sollte Mathilde und Hugo als Vermittler zeigen.
+- Überrest oder Tradition? | Tradition: Es wurde später gemalt und zeigt eine spätere Sicht.
+
 ### Übung und Urteil
 
 - Aufgabe `warum-canossa` (unten)
+
+- Aufgabe `miniatur-deuten` (unten)
 
 - Aufgabe `stimmen` (unten)
 
@@ -105,6 +119,19 @@ Interaktiv: Machtdreieck 1077: Der Papst schließt den König aus der Kirche aus
 - Erklärung: Heinrich stand unter Druck von zwei Seiten: Der Papst hatte ihn gebannt, und die Fürsten wollten ihn ersetzen.
 - Link: [../?via=tutor#warum-canossa](../?via=tutor#warum-canossa)
 
+### Aufgabe miniatur-deuten
+
+- Aufgabe: Die Miniatur entstand um 1115. Was lässt sich daraus über das Bild schließen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Es zeigt, wie jemand aus Mathildes Umfeld Canossa später sah, und nicht, wie es wirklich war. – Richtig. Eine spätere Darstellung zeigt eine Sicht, sie ist kein Foto des Ereignisses.
+  - ✗ Es ist ein Augenzeugenbericht, denn der Maler stand vor dem Tor von Canossa. – Zwischen 1077 und 1115 liegen fast 40 Jahre.
+  - ✗ Es gibt Heinrichs Sicht wieder, denn er hat das Bild in Auftrag gegeben. – Heinrich war schon tot. Das Buch ehrt Mathilde.
+  - ✗ Es ist eine Fälschung, weil es nach 1077 gemalt wurde. – Spätere Quellen sind keine Fälschungen.
+- Lösung: Es zeigt, wie jemand aus Mathildes Umfeld Canossa später sah, und nicht, wie es wirklich war.
+- Erklärung: Wer wann für wen malt, bestimmt die Sicht. Darum steht es im Quellenkärtchen.
+- Link: [../?via=tutor#miniatur-deuten](../?via=tutor#miniatur-deuten)
+
 ### Aufgabe stimmen
 
 - Aufgabe: Wer sagte oder tat was? Ordne zu.
@@ -123,7 +150,7 @@ Interaktiv: Machtdreieck 1077: Der Papst schließt den König aus der Kirche aus
   - ✗ Der Papst erkannte an, dass er einen König nicht absetzen darf. – Das tat Gregor nicht. Er löste nur den Bann.
   - ✗ Gregor verzichtete darauf, Bischöfe selbst einzusetzen. – Der Streit um die Bischöfe ging weiter, bis 1122.
 - Lösung: Der Papst löste den Bann.; Die Fürsten konnten sich nicht mehr auf den Bann berufen.
-- Erklärung: Für Heinrich war der Gang eine Rettung, auch wenn er demütigend aussah.
+- Erklärung: Der Gang war für Heinrich eine Rettung.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Aufgabe canossa-ende
