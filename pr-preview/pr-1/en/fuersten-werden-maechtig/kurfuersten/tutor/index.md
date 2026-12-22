@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “King, pope and prince
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,21 +41,29 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Who elects the king?”
 
-The prince-electors and the Golden Bull of 1356: you explain who elected the king and by which rules.
+Seven princes elect the king: you explain who these prince-electors were and which rules applied to the election.
 
 ### Seven electors
 
 **What you can do after this page:** You explain who the prince-electors were and how the Golden Bull of 1356 regulated the election of the king.
 
-For a long time many princes voted, and there was often a dispute over who the right king was. In 1356 Emperor Charles IV wrote down in a law what had developed since the 13th century: seven princes elect the king. They are called **prince-electors**. "To elect" is "küren" in old German. The law is called the **Golden Bull**, after the golden seal on the charter.
+**There was often a dispute.** For a long time many princes elected the king. Sometimes two groups elected two different kings. Then it was unclear whose vote counted.
+
+**Seven electors.** A small, fixed circle made this clear. From the 13th century on it became the rule: only seven princes elect the king. They are called **prince-electors**. The German word is "Kurfürsten", from "küren", an old word for "to elect".
+
+**A law.** Emperor Charles IV wanted to end the disputes. So in 1356 he had the rules written down. The law is called the **Golden Bull**, after its golden seal.
+
+Where were the lands of the seven prince-electors? The map shows it.
 
 Interactive: Sketch map of the seven electorates of 1356: Mainz, Cologne, Trier, Palatinate, Saxony, Brandenburg and Bohemia. Places: Frankfurt (election) and Aachen.
 
 ### The rules of the Golden Bull
 
-Three of the electors were archbishops: Mainz, Cologne and Trier. Four were secular (non-church) princes: the king of Bohemia, the count palatine of the Rhine, the duke of Saxony and the margrave of Brandenburg.
+**Who voted?** Three prince-electors were archbishops, that is, high-ranking bishops: those of Mainz, Cologne and Trier. Four were **secular princes**, so they did not belong to the church: the king of Bohemia, the count palatine of the Rhine, the duke of Saxony and the margrave of Brandenburg.
 
-The archbishop of Mainz had to call the others together after the king's death. They voted in Frankfurt. The **majority** could decide. Since 1338 it had held that the man elected is king, even without the pope's consent. The Golden Bull wrote the procedure down in 1356.
+**How did the election work?** When the king died, the archbishop of Mainz called the others together. They voted in Frankfurt. The **majority** decided. So one alone could not stop the election.
+
+**And the pope?** Earlier, popes wanted to have a say in who is king. But the prince-electors wanted to decide alone. So in 1338 the prince-electors declared together: the man elected by the majority is king, even without the pope's consent. In 1356 the Golden Bull fixed the election by majority.
 
 > The right to elect the king lies with the electors alone. They swear to vote without secret deals, reward or payment.
 >
@@ -61,13 +71,17 @@ The archbishop of Mainz had to call the others together after the king's death. 
 
 Picture: Photo of an open manuscript with Latin text. A golden seal with an enthroned ruler hangs below it. A gloved hand is visible in the picture. Caption: The Trier copy of the Golden Bull of 1356 with its golden seal.
 
+Who made the law, when and what for? The source card tells you.
+
 Source card: Golden Bull:
-- What? | A book of law in the form of a charter, in Latin.
-- Who? | Emperor Charles IV with the princes.
+- What? | A book of law in the form of a charter, written in Latin.
+- Who? | Emperor Charles IV together with the princes.
 - When? | 1356, proclaimed in Nuremberg and Metz.
 - For whom? | For the whole empire.
-- Why? | Disputes over the kingship were to be ruled out in future.
+- Why? | In future there was to be no more dispute about who is king.
 - Remains or tradition? | Remains: several copies have survived.
+
+What did this mean for king, pope and princes? The **triangle of power** shows it.
 
 Interactive: Triangle of power after the Golden Bull: The prince-electors elect the king. That the pope confirms the king no longer holds since 1338.
 
@@ -87,15 +101,17 @@ Interactive: Triangle of power after the Golden Bull: The prince-electors elect 
 
 ### Your verdict
 
-**Key question: Why did the princes become so strong in the end that they elected the king?** And: **Who decided in the empire: the king, the pope or the princes?**
+**Key question: How did the princes become so strong, and why did only seven of them elect the king in the end?** And: **Who decided in the empire: the king, the pope or the princes?**
 
 - Exercise `urteil-reich` (below)
 
+- Exercise `lage-und-motive` (below)
+
 ### And today?
 
-The rights of the princes were the start of a long development. Even today Germany is **federal**: the states have rights of their own, for example for schools. The federation and the states share power.
+That the princes governed their lands themselves shaped Germany for a long time. It is still **federal** today: the states have rights of their own, and the federation shares power with them.
 
-- **Federalism**: A state in which the federation and the states share power.
+- **Federalism**: The way a state is organised when the federation and the states share power.
 
 - Exercise `foederal-heute` (below)
 
@@ -104,73 +120,87 @@ The rights of the princes were the start of a long development. Even today Germa
 - Task: How many prince-electors were allowed to elect the king according to the Golden Bull?
 - Answer format: type a number
 - Solution: 7
-- Explanation: Three church princes and four secular (non-church) princes elected the king.
+- Explanation: Three church princes and four secular princes elected the king.
 - Typical mistakes and what the app says:
-  - 3: Count all the electors, not only one group.
-  - 4: Count all the electors, not only one group.
+  - 3: The secular princes are missing.
+  - 4: The archbishops are missing.
 - Link: [../?via=tutor#anzahl-kurfuersten](../?via=tutor#anzahl-kurfuersten)
 
 ### Exercise geistliche
 
-- Task: Which prince-electors were archbishops? Choose all that fit.
+- Task: Which electorates were ruled by an archbishop? Choose all that fit.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Mainz – Right. The archbishop of Mainz called the election together.
-  - ✓ Cologne – Right. Cologne was an archbishopric.
+  - ✗ Saxony – Saxony was ruled by a duke, a secular prince.
+  - ✓ Mainz – Right. He called the election together.
+  - ✗ Bohemia – The king of Bohemia was a secular prince.
+  - ✓ Cologne – Right. Cologne had an archbishop.
   - ✓ Trier – Right. Trier too had an archbishop.
-  - ✗ Saxony – Saxony was ruled by a duke, a secular (non-church) prince.
-  - ✗ Bohemia – Bohemia had a king, a secular (non-church) ruler.
 - Solution: Mainz; Cologne; Trier
-- Explanation: Three of the seven prince-electors were archbishops. The other four were secular (non-church) princes.
+- Explanation: Three prince-electors were archbishops, four secular princes.
 - Link: [../?via=tutor#geistliche](../?via=tutor#geistliche)
 
 ### Exercise wahl-ablauf
 
-- Task: How were double elections to be avoided according to the Golden Bull?
+- Task: How did the Golden Bull try to prevent two kings from being elected?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The majority of the seven prince-electors decides. – Right. With seven votes there is always a majority.
-  - ✗ All seven prince-electors must agree. – One single elector could then have blocked the election. The majority was enough.
-  - ✗ The pope decides if the princes cannot agree. – The pope no longer had a say in the election.
-  - ✗ The eldest of the prince-electors decides alone. – The votes were to decide, not one person.
-- Solution: The majority of the seven prince-electors decides.
-- Explanation: Election by majority was meant to end disputes over the right king.
+  - ✗ All seven prince-electors must agree on the same man. – Then one single elector could have stopped the election. The majority was enough.
+  - ✗ The pope decides if the prince-electors cannot agree. – The prince-electors wanted to decide without the pope.
+  - ✗ The eldest prince-elector alone decides who becomes king. – The votes of all seven counted, not one person.
+  - ✓ The majority of the seven prince-electors decides the election. – Right. The man whom at least four want is elected.
+- Solution: The majority of the seven prince-electors decides the election.
+- Explanation: So there was to be only one king.
 - Link: [../?via=tutor#wahl-ablauf](../?via=tutor#wahl-ablauf)
 
 ### Exercise papst-bestaetigt
 
-- Task: What held for the elected king after 1338 and the Golden Bull?
+- Task: From 1338: when was an elected man really king?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He was king with all rights, even without the pope's consent. – Right. The election was freed from the pope's consent.
-  - ✗ He was king only once the pope had confirmed him. – Popes had claimed that earlier. It no longer held.
-  - ✗ He was king only once all princes of the empire had agreed. – Only the seven prince-electors voted, and the majority was enough.
-  - ✗ He was king only once the archbishop of Mainz had installed him. – Mainz called the election together. The man elected did not depend on him.
-- Solution: He was king with all rights, even without the pope's consent.
-- Explanation: The election alone made the king. The pope had no say.
+  - ✗ Only once the pope had checked and confirmed the election. – Popes had demanded that earlier. It no longer held.
+  - ✓ Through the election itself, even without the pope's consent. – Right. The king no longer needed the pope's yes.
+  - ✗ Only once all princes of the empire had agreed. – Only the seven prince-electors voted, and the majority was enough.
+  - ✗ Only once the archbishop of Mainz had installed him. – The archbishop called the election together. He could not decide alone.
+- Solution: Through the election itself, even without the pope's consent.
+- Explanation: The election alone made the king.
 - Link: [../?via=tutor#papst-bestaetigt](../?via=tutor#papst-bestaetigt)
 
 ### Exercise urteil-reich
 
-- Task: Who decided most in the empire in the 14th century?
+- Task: Who had the most say in the empire in the 14th century?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The princes: they had rights of their own in their land and elected the king. – Right. The charters of 1231 and 1232 and the Golden Bull show this.
-  - ✗ The king: he ruled the whole empire through crown and anointing. – The king had given away many rights and was elected by the princes.
-  - ✗ The pope: he crowned the emperor and could ban any king. – The pope had no say in the election. His power in the empire was limited.
-- Solution: The princes: they had rights of their own in their land and elected the king.
-- Explanation: In the triangle of power the corner of the princes grew. The king depended on them, and the pope had no say in the election.
+  - ✗ The king: through crown and anointing he alone ruled the whole empire. – The king had given away many rights, and the prince-electors elected him.
+  - ✗ The pope: he crowned the emperor and could have any king removed. – The pope no longer had a say in the election of the king.
+  - ✓ The princes: they governed their lands themselves, and seven elected the king. – Right. The charters of 1231 and 1232 and the Golden Bull show this.
+- Solution: The princes: they governed their lands themselves, and seven elected the king.
+- Explanation: The king needed the princes.
 - Link: [../?via=tutor#urteil-reich](../?via=tutor#urteil-reich)
+
+### Exercise lage-und-motive
+
+- Task: Describe in your own words the situation in the empire. Why did kings give the princes rights? Why did seven princes elect the king in the end, and why without the pope?
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The princes wanted to keep their land in the family and decide for themselves, so they used the king's quarrels and needs. Source: [/fuersten-werden-maechtig/fuerstenmacht/#gruende](../../../fuersten-werden-maechtig/fuerstenmacht/#gruende)
+  - P2 (content) The king needed the princes' help and gave them rights for it. Source: [/fuersten-werden-maechtig/fuerstenmacht/#gruende](../../../fuersten-werden-maechtig/fuerstenmacht/#gruende)
+  - P3 (content) The pope wanted a say in who is king, but the prince-electors wanted to decide alone. Source: [/fuersten-werden-maechtig/kurfuersten/#regeln](../../../fuersten-werden-maechtig/kurfuersten/#regeln)
+  - P4 (content) The Golden Bull set fixed rules so that there would be no more dispute over the king. Source: [/fuersten-werden-maechtig/kurfuersten/#regeln](../../../fuersten-werden-maechtig/kurfuersten/#regeln)
+  - P5 (form) You link your sentences with words like "because" or "so".
+- Model answer: The princes wanted to pass their land on to their sons and decide things there themselves. So they took advantage when the king quarrelled with the pope or needed help. The king needed their support, so he gave them rights. The pope wanted a say in who is king. The prince-electors wanted to decide that alone. Because there was often a dispute over the king, a fixed circle of seven princes was to elect him. In 1356 the Golden Bull set rules for this.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#lage-und-motive](../?via=tutor#lage-und-motive)
 
 ### Exercise foederal-heute
 
-- Task: Which statement about Germany today fits the long history of the princes' rights?
+- Task: The princes had rights of their own in their lands. Which statement about the German states today is true?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The states decide a lot themselves, for example at their schools. – Right. The federation and the states share power. This is called federalism.
-  - ✗ All laws are made by the federal government in Berlin alone. – The states have rights of their own, for example for schools and police.
-  - ✗ The states are only administrative districts without rights of their own. – They have governments and parliaments of their own.
-  - ✗ The federal president appoints the governments of the states. – The states choose their own governments.
-- Solution: The states decide a lot themselves, for example at their schools.
-- Explanation: This is reminiscent of the long history of territorial rule.
+  - ✗ All laws for the states are made by the federal government in Berlin alone. – The states also make their own laws, for example for schools.
+  - ✗ The states are only administrative districts and have no rights of their own. – They have parliaments and governments of their own.
+  - ✗ The federal president decides who governs in each of the states. – In the states, elections decide who governs.
+  - ✓ The states decide some things themselves, for example about their schools. – Right. The federation and the states share power. This is called federalism.
+- Solution: The states decide some things themselves, for example about their schools.
+- Explanation: This has a long history.
 - Link: [../?via=tutor#foederal-heute](../?via=tutor#foederal-heute)

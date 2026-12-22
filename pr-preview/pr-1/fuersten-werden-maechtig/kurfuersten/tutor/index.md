@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „König, Papst 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,21 +41,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Wer wählt den König?“
 
-Die Kurfürsten und die Goldene Bulle von 1356: Du erklärst, wer den König wählte und nach welchen Regeln.
+Sieben Fürsten wählen den König: Du erklärst, wer diese Kurfürsten waren und welche Regeln für die Wahl galten.
 
 ### Sieben Wähler
 
 **Das kannst du nach dieser Seite:** Du erklärst, wer die Kurfürsten waren und wie die Goldene Bulle von 1356 die Wahl des Königs regelte.
 
-Lange wählten viele Fürsten, und oft gab es Streit, wer der richtige König war. 1356 schrieb Kaiser Karl IV. in einem Gesetz fest, was sich seit dem 13. Jahrhundert herausgebildet hatte: Sieben Fürsten wählen den König. Sie heißen **Kurfürsten**. „Küren“ ist ein altes Wort für „wählen“. Das Gesetz heißt **Goldene Bulle**, nach dem goldenen Siegel an der Urkunde.
+**Oft gab es Streit.** Lange wählten viele Fürsten den König. Manchmal wählten zwei Gruppen zwei verschiedene Könige. Dann war unklar, wessen Stimme zählt.
+
+**Sieben Wähler.** Ein kleiner, fester Kreis machte das klar. Seit dem 13. Jahrhundert setzte sich durch: Nur sieben Fürsten wählen den König. Sie heißen **Kurfürsten**, denn „küren“ ist ein altes Wort für „wählen“.
+
+**Ein Gesetz.** Kaiser Karl IV. wollte den Streit beenden. Deshalb ließ er 1356 die Regeln aufschreiben. Das Gesetz heißt **Goldene Bulle**, nach ihrem goldenen Siegel.
+
+Wo lagen die Länder der sieben Kurfürsten? Das zeigt die Karte.
 
 Interaktiv: Schematische Karte der sieben Kurfürstentümer von 1356: Mainz, Köln, Trier, Pfalz, Sachsen, Brandenburg und Böhmen. Orte: Frankfurt (Wahl) und Aachen.
 
 ### Die Regeln der Goldenen Bulle
 
-Drei der Kurfürsten waren Erzbischöfe: Mainz, Köln und Trier. Vier waren weltliche Fürsten: der König von Böhmen, der Pfalzgraf bei Rhein, der Herzog von Sachsen und der Markgraf von Brandenburg.
+**Wer wählte?** Drei Kurfürsten waren Erzbischöfe, also hohe Bischöfe: die von Mainz, Köln und Trier. Vier waren **weltliche Fürsten**, gehörten also nicht zur Kirche: der König von Böhmen, der Pfalzgraf bei Rhein, der Herzog von Sachsen und der Markgraf von Brandenburg.
 
-Der Erzbischof von Mainz musste die anderen nach dem Tod des Königs zusammenrufen. Sie wählten in Frankfurt. Entscheiden durfte die **Mehrheit**. Schon seit 1338 galt: Der Gewählte ist König, auch ohne Zustimmung des Papstes. Die Goldene Bulle schrieb das Verfahren 1356 fest.
+**Wie lief die Wahl ab?** Starb der König, rief der Erzbischof von Mainz die anderen zusammen. Sie wählten in Frankfurt. Die **Mehrheit** entschied. So konnte einer allein die Wahl nicht aufhalten.
+
+**Und der Papst?** Früher wollten Päpste mitbestimmen, wer König ist. Die Kurfürsten wollten aber allein entscheiden. 1338 erklärten die Kurfürsten deshalb gemeinsam: Wen die Mehrheit wählt, der ist König, auch ohne Zustimmung des Papstes. Die Goldene Bulle schrieb die Wahl durch die Mehrheit 1356 fest.
 
 > Das Recht, den König zu wählen, liegt allein bei den Kurfürsten. Sie schwören, ohne geheime Absprache, Belohnung oder Bezahlung zu wählen.
 >
@@ -61,13 +71,17 @@ Der Erzbischof von Mainz musste die anderen nach dem Tod des Königs zusammenruf
 
 Bild: Foto einer aufgeschlagenen Handschrift mit lateinischem Text. Darunter hängt ein goldenes Siegel mit einem thronenden Herrscher. Im Bild ist eine Hand mit Handschuh zu sehen. Bildunterschrift: Das Trierer Exemplar der Goldenen Bulle von 1356 mit dem goldenen Siegel.
 
+Wer machte das Gesetz, wann und wozu? Das steht im Quellenkärtchen.
+
 Quellenkärtchen: Goldene Bulle:
-- Was? | Ein Gesetzbuch in Form einer Urkunde, lateinisch.
-- Wer? | Kaiser Karl IV. mit den Fürsten.
+- Was? | Ein Gesetzbuch in Form einer Urkunde, auf Latein geschrieben.
+- Wer? | Kaiser Karl IV. zusammen mit den Fürsten.
 - Wann? | 1356, in Nürnberg und Metz verkündet.
 - Für wen? | Für das ganze Reich.
-- Warum? | Streit um die Königswürde sollte künftig ausgeschlossen sein.
+- Warum? | Künftig sollte es keinen Streit mehr darum geben, wer König ist.
 - Überrest oder Tradition? | Überrest: Mehrere Ausfertigungen sind erhalten.
+
+Was bedeutete das für König, Papst und Fürsten? Das zeigt das **Machtdreieck**.
 
 Interaktiv: Machtdreieck nach der Goldenen Bulle: Die Kurfürsten wählen den König. Dass der Papst den König bestätigt, gilt nicht mehr seit 1338.
 
@@ -87,15 +101,17 @@ Interaktiv: Machtdreieck nach der Goldenen Bulle: Die Kurfürsten wählen den K�
 
 ### Dein Urteil
 
-**Leitfrage: Warum wurden am Ende die Fürsten so stark, dass sie den König wählten?** Und: **Wer bestimmte im Reich: der König, der Papst oder die Fürsten?**
+**Leitfrage: Wie wurden die Fürsten so stark, und warum wählten am Ende nur noch sieben von ihnen den König?** Und: **Wer bestimmte im Reich: der König, der Papst oder die Fürsten?**
 
 - Aufgabe `urteil-reich` (unten)
 
+- Aufgabe `lage-und-motive` (unten)
+
 ### Und heute?
 
-Die starke Stellung der Fürsten prägte die deutsche Geschichte lange. Noch heute ist Deutschland **föderal**: Die Bundesländer haben eigene Rechte, zum Beispiel bei der Schule. Der Bund und die Länder teilen sich die Macht.
+Dass die Fürsten ihre Länder selbst regierten, prägte Deutschland lange. Noch heute ist es **föderal**: Die Bundesländer haben eigene Rechte, und der Bund teilt sich die Macht mit ihnen.
 
-- **Föderalismus**: Ein Staat, in dem Bund und Länder die Macht teilen.
+- **Föderalismus**: Die Ordnung eines Staates, in dem sich Bund und Länder die Macht teilen.
 
 - Aufgabe `foederal-heute` (unten)
 
@@ -106,71 +122,85 @@ Die starke Stellung der Fürsten prägte die deutsche Geschichte lange. Noch heu
 - Lösung: 7
 - Erklärung: Drei geistliche und vier weltliche Fürsten wählten den König.
 - Typische Fehler und was die App sagt:
-  - 3: Zähle alle Wähler, nicht nur eine Gruppe.
-  - 4: Zähle alle Wähler, nicht nur eine Gruppe.
+  - 3: Es fehlen die weltlichen Fürsten.
+  - 4: Es fehlen die Erzbischöfe.
 - Link: [../?via=tutor#anzahl-kurfuersten](../?via=tutor#anzahl-kurfuersten)
 
 ### Aufgabe geistliche
 
-- Aufgabe: Welche Kurfürsten waren Erzbischöfe? Wähle alle passenden.
+- Aufgabe: In welchen Kurfürstentümern herrschte ein Erzbischof? Wähle alle passenden.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mainz – Richtig. Der Erzbischof von Mainz rief die Wahl zusammen.
-  - ✓ Köln – Richtig. Köln war ein Erzbistum.
-  - ✓ Trier – Richtig. Auch Trier hatte einen Erzbischof.
-  - ✗ Sachsen – Sachsen wurde von einem Herzog regiert, also von einem weltlichen Fürsten.
-  - ✗ Böhmen – Böhmen hatte einen König, also einen weltlichen Herrscher.
+  - ✗ Sachsen – In Sachsen herrschte ein Herzog, also ein weltlicher Fürst.
+  - ✓ Mainz – Richtig. Er rief die Wahl zusammen.
+  - ✗ Böhmen – Böhmens König war ein weltlicher Fürst.
+  - ✓ Köln – Richtig. In Köln saß ein Erzbischof.
+  - ✓ Trier – Richtig. Auch in Trier saß ein Erzbischof.
 - Lösung: Mainz; Köln; Trier
-- Erklärung: Drei der sieben Kurfürsten waren Erzbischöfe. Die vier anderen waren weltliche Fürsten.
+- Erklärung: Drei Kurfürsten waren Erzbischöfe, vier weltliche Fürsten.
 - Link: [../?via=tutor#geistliche](../?via=tutor#geistliche)
 
 ### Aufgabe wahl-ablauf
 
-- Aufgabe: Wie sollten Doppelwahlen nach der Goldenen Bulle vermieden werden?
+- Aufgabe: Wie wollte die Goldene Bulle verhindern, dass zwei Könige gewählt werden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Mehrheit der sieben Kurfürsten entscheidet. – Richtig. Bei sieben Stimmen gibt es immer eine Mehrheit.
-  - ✗ Alle sieben Kurfürsten müssen sich einig sein. – Dann hätte ein einziger Kurfürst die Wahl blockieren können. Die Mehrheit genügte.
-  - ✗ Der Papst entscheidet, wenn die Fürsten sich nicht einigen. – Der Papst hatte bei der Wahl nichts mehr zu sagen.
-  - ✗ Der Älteste der Kurfürsten entscheidet allein. – Entscheiden sollten die Stimmen, nicht ein Einzelner.
-- Lösung: Die Mehrheit der sieben Kurfürsten entscheidet.
-- Erklärung: Die Mehrheitswahl sollte Streit über den richtigen König beenden.
+  - ✗ Alle sieben Kurfürsten müssen sich auf denselben Mann einigen. – Dann hätte ein einziger Kurfürst die Wahl aufhalten können. Die Mehrheit genügte.
+  - ✗ Der Papst entscheidet, wenn die Kurfürsten sich nicht einigen. – Die Kurfürsten wollten ohne den Papst entscheiden.
+  - ✗ Der älteste Kurfürst entscheidet allein, wer König wird. – Es zählten die Stimmen aller sieben, nicht ein Einzelner.
+  - ✓ Die Mehrheit der sieben Kurfürsten entscheidet die Wahl. – Richtig. Gewählt ist, wen mindestens vier wollen.
+- Lösung: Die Mehrheit der sieben Kurfürsten entscheidet die Wahl.
+- Erklärung: So sollte es nur noch einen König geben.
 - Link: [../?via=tutor#wahl-ablauf](../?via=tutor#wahl-ablauf)
 
 ### Aufgabe papst-bestaetigt
 
-- Aufgabe: Was galt nach 1338 und der Goldenen Bulle für den gewählten König?
+- Aufgabe: Seit 1338: Wann war ein gewählter Mann wirklich König?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er war König mit allen Rechten, auch ohne Zustimmung des Papstes. – Richtig. Die Wahl war von der Zustimmung des Papstes gelöst.
-  - ✗ Er war erst König, wenn der Papst ihn bestätigt hatte. – Das beanspruchten Päpste früher. Nun galt es nicht mehr.
-  - ✗ Er war erst König, wenn alle Fürsten des Reiches zugestimmt hatten. – Nur die sieben Kurfürsten stimmten ab, und die Mehrheit genügte.
-  - ✗ Er war erst König, wenn der Erzbischof von Mainz ihn eingesetzt hatte. – Mainz rief die Wahl zusammen. Der Gewählte war damit nicht von ihm abhängig.
-- Lösung: Er war König mit allen Rechten, auch ohne Zustimmung des Papstes.
-- Erklärung: Die Wahl allein machte den König. Der Papst redete nicht mit.
+  - ✗ Erst dann, wenn der Papst die Wahl geprüft und bestätigt hatte. – Das verlangten Päpste früher. Nun galt es nicht mehr.
+  - ✓ Schon durch die Wahl, auch ohne Zustimmung des Papstes. – Richtig. Der König brauchte das Ja des Papstes nicht mehr.
+  - ✗ Erst dann, wenn alle Fürsten des Reiches zugestimmt hatten. – Nur die sieben Kurfürsten stimmten ab, und die Mehrheit genügte.
+  - ✗ Erst dann, wenn der Erzbischof von Mainz ihn eingesetzt hatte. – Der Erzbischof rief die Wahl zusammen. Allein bestimmen durfte er nicht.
+- Lösung: Schon durch die Wahl, auch ohne Zustimmung des Papstes.
+- Erklärung: Die Wahl allein machte den König.
 - Link: [../?via=tutor#papst-bestaetigt](../?via=tutor#papst-bestaetigt)
 
 ### Aufgabe urteil-reich
 
-- Aufgabe: Wer bestimmte im 14. Jahrhundert im Reich am meisten?
+- Aufgabe: Wer hatte im 14. Jahrhundert im Reich am meisten zu sagen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Fürsten: Sie hatten eigene Rechte im Land und wählten den König. – Richtig. Das zeigen die Urkunden von 1231 und 1232 und die Goldene Bulle.
-  - ✗ Der König: Er herrschte durch Krone und Salbung über das ganze Reich. – Der König hatte viele Rechte abgegeben und wurde von den Fürsten gewählt.
-  - ✗ Der Papst: Er krönte den Kaiser und konnte jeden König bannen. – Bei der Wahl hatte der Papst nichts mehr zu sagen. Seine Macht im Reich war begrenzt.
-- Lösung: Die Fürsten: Sie hatten eigene Rechte im Land und wählten den König.
-- Erklärung: Im Machtdreieck wuchs die Ecke der Fürsten. Der König war auf sie angewiesen, und der Papst hatte bei der Wahl nichts mehr zu sagen.
+  - ✗ Der König: Durch Krone und Salbung herrschte er allein über das ganze Reich. – Der König hatte viele Rechte abgegeben, und die Kurfürsten wählten ihn.
+  - ✗ Der Papst: Er krönte den Kaiser und konnte jeden König absetzen lassen. – Bei der Königswahl hatte der Papst nichts mehr zu sagen.
+  - ✓ Die Fürsten: Sie regierten ihre Länder selbst, und sieben wählten den König. – Richtig. Das zeigen die Urkunden von 1231 und 1232 und die Goldene Bulle.
+- Lösung: Die Fürsten: Sie regierten ihre Länder selbst, und sieben wählten den König.
+- Erklärung: Der König brauchte die Fürsten.
 - Link: [../?via=tutor#urteil-reich](../?via=tutor#urteil-reich)
+
+### Aufgabe lage-und-motive
+
+- Aufgabe: Beschreibe in eigenen Worten die Lage im Reich. Warum gaben Könige den Fürsten Rechte? Warum wählten am Ende sieben Fürsten den König, und warum ohne den Papst?
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Fürsten wollten ihr Land in der Familie behalten und selbst bestimmen, deshalb nutzten sie Streit und Not des Königs. Quelle: [/fuersten-werden-maechtig/fuerstenmacht/#gruende](../../../fuersten-werden-maechtig/fuerstenmacht/#gruende)
+  - P2 (Inhalt) Der König brauchte die Hilfe der Fürsten und gab ihnen dafür Rechte. Quelle: [/fuersten-werden-maechtig/fuerstenmacht/#gruende](../../../fuersten-werden-maechtig/fuerstenmacht/#gruende)
+  - P3 (Inhalt) Der Papst wollte mitbestimmen, wer König ist, doch die Kurfürsten wollten allein entscheiden. Quelle: [/fuersten-werden-maechtig/kurfuersten/#regeln](../../../fuersten-werden-maechtig/kurfuersten/#regeln)
+  - P4 (Inhalt) Die Goldene Bulle legte feste Regeln fest, damit es keinen Streit mehr um den König gibt. Quelle: [/fuersten-werden-maechtig/kurfuersten/#regeln](../../../fuersten-werden-maechtig/kurfuersten/#regeln)
+  - P5 (Form) Du verbindest deine Sätze mit Wörtern wie „weil“ oder „deshalb“.
+- Musterantwort: Die Fürsten wollten ihr Land an ihre Söhne weitergeben und dort selbst bestimmen. Deshalb nutzten sie es aus, wenn der König mit dem Papst stritt oder Hilfe brauchte. Der König brauchte ihre Unterstützung, darum gab er ihnen Rechte ab. Der Papst wollte mitbestimmen, wer König ist. Die Kurfürsten wollten das allein entscheiden. Weil es oft Streit um den König gab, sollte ein fester Kreis von sieben Fürsten wählen. Die Goldene Bulle legte 1356 dafür Regeln fest.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-und-motive](../?via=tutor#lage-und-motive)
 
 ### Aufgabe foederal-heute
 
-- Aufgabe: Welche Aussage über Deutschland heute passt zur langen Geschichte der Fürstenrechte?
+- Aufgabe: Die Fürsten hatten eigene Rechte in ihren Ländern. Welche Aussage über die Bundesländer heute stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Bundesländer entscheiden vieles selbst, zum Beispiel an ihren Schulen. – Richtig. Bund und Länder teilen sich die Macht. Das nennt man Föderalismus.
-  - ✗ Alle Gesetze macht allein die Bundesregierung in Berlin. – Die Länder haben eigene Rechte, etwa für Schulen und Polizei.
-  - ✗ Die Länder sind nur Verwaltungsbezirke ohne eigene Rechte. – Sie haben eigene Regierungen und Parlamente.
-  - ✗ Der Bundespräsident ernennt die Regierungen der Länder. – Die Länder wählen ihre Regierungen selbst.
-- Lösung: Die Bundesländer entscheiden vieles selbst, zum Beispiel an ihren Schulen.
-- Erklärung: Das erinnert an die lange Geschichte der Landesherrschaft.
+  - ✗ Alle Gesetze für die Länder macht allein die Bundesregierung in Berlin. – Die Länder machen auch eigene Gesetze, zum Beispiel für die Schulen.
+  - ✗ Die Länder sind nur Bezirke der Verwaltung und haben keine eigenen Rechte. – Sie haben eigene Parlamente und Regierungen.
+  - ✗ Der Bundespräsident bestimmt, wer in den einzelnen Ländern regiert. – In den Ländern entscheiden Wahlen, wer regiert.
+  - ✓ Die Bundesländer entscheiden manches selbst, zum Beispiel über ihre Schulen. – Richtig. Bund und Länder teilen sich die Macht. Das nennt man Föderalismus.
+- Lösung: Die Bundesländer entscheiden manches selbst, zum Beispiel über ihre Schulen.
+- Erklärung: Das hat eine lange Geschichte.
 - Link: [../?via=tutor#foederal-heute](../?via=tutor#foederal-heute)

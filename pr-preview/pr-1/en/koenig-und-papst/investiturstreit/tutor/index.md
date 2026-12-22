@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “King, pope and prince
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,15 +47,25 @@ The quarrel over appointing bishops, the Investiture Controversy: you explain wh
 
 **What you can do after this page:** You explain what king and pope quarrelled about in the Investiture Controversy and why Henry IV finally went to Canossa.
 
-On the page before you learned how a king became king. Now comes the quarrel with the pope. It was about the bishops. A **bishop** was a clergyman and also a lord over land and castles. Whoever appointed him had a lot of power. This appointing is called **investiture**.
+Now comes the quarrel between king and pope. It was about the bishops.
+
+A **bishop** led the church in his region. At the same time he ruled over land and castles. So whoever appointed him to his office had a lot of power. This appointing is called **investiture**.
+
+Bishops were **clergy**, that is, men in the service of the church. Who wanted to appoint them? The triangle of power shows it.
 
 Interactive: Triangle of power with king (top), pope (bottom left) and bishops (bottom right). The king appoints the bishops. The pope wants to appoint them himself. The pope excludes the king from the church.
 
 ### Who may appoint bishops?
 
-The German kings had appointed bishops themselves for a long time, with **ring and staff**. Bishops ran a large part of the empire for the king. Reformers in the church said: this is wrong. A secular ruler must not hand out churchly signs. They also wanted to stop the sale of church offices for money.
+**The king:** The German kings had appointed the bishops themselves for a long time. In doing so they gave them **ring and staff**. Bishops ran a large part of the empire for the king. So he wanted loyal men in these offices.
 
-Pope Gregory VII went further in 1075. In a text he wrote down what the pope may do. One sentence of it is below. Soon after, in 1076, Henry IV declared the pope deposed, and Gregory excluded him from the church.
+**The reformers:** Some people in the church wanted to renew it. A **secular** ruler, that is, one who holds no church office, they said, must not hand out **churchly** signs, that is, signs of a church office. They also wanted to stop the sale of church offices for money.
+
+**The pope:** In 1075 Gregory VII went further. He wanted the pope to stand above everyone, even above kings and emperors. In a text he wrote down what the pope may do.
+
+**The break:** Henry IV was king then, not yet emperor. At the end of 1075 Gregory rebuked him for still appointing bishops, and threatened him. Henry did not want to give in, because he needed the bishops. In 1076 he declared the pope deposed. Gregory answered with excommunication: he shut Henry out of the church.
+
+What did Gregory demand? Read two sentences. **Subjects** are people who must obey a ruler. With the **oath of loyalty** they swear to be loyal to him.
 
 > The pope is allowed to depose emperors. He can release subjects from their oath of loyalty to unjust rulers.
 >
@@ -61,12 +73,14 @@ Pope Gregory VII went further in 1075. In a text he wrote down what the pope may
 
 Picture: Photo of a parchment page with a Latin list of numbered sentences under a heading. Caption: The page of the Dictatus papae in the papal register of 1075.
 
+Who wrote this, when and why?
+
 Source card: Dictatus papae:
 - What? | A short list of principles of the pope.
 - Who? | Pope Gregory VII.
 - When? | 1075
 - For whom? | Probably for the pope and his advisers. It was a kind of memorandum.
-- Why? | The pope wrote down how he saw his role.
+- Why? | The pope wrote down which rights he believed he had as pope.
 - Remains or tradition? | Remains: the text has come down to us from that time.
 
 - **Investiture**: The appointing of a bishop or abbot to his office, with ring and staff.
@@ -75,7 +89,11 @@ Source card: Dictatus papae:
 
 ### How the quarrel ended
 
-The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in Worms in the **Concordat of Worms**. The emperor gave up investiture with ring and staff. He kept a say in the choice, and he went on granting the secular lands of the bishops. Neither side had won completely.
+The quarrel lasted almost 50 years. Neither side could defeat the other completely.
+
+In 1122 there was a new emperor and a new pope. They came to an agreement in Worms. It is called the **Concordat of Worms**.
+
+The solution separated two things. The emperor gave up investiture with ring and staff, because the churchly office was to be a matter for the church. Now clergy of the bishop's church elected the bishop. The emperor was allowed to have a say in this election. He also gave the bishop land and rights, because he still needed him to govern.
 
 ### Practice
 
@@ -94,12 +112,12 @@ The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in W
 - Task: What did king and pope quarrel about in the Investiture Controversy?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Who may appoint the bishops to their office. – Right. Bishops had land and power, so both wanted to decide about them.
   - ✗ Whether the king may demand taxes from the church. – Taxes were not the issue. It was about offices.
   - ✗ Who may crown the king as emperor. – The imperial crowning by the pope was not disputed. The quarrel was about the bishops.
+  - ✓ Who may appoint the bishops to their office. – Right. Bishops had land and power, so both wanted to decide about them.
   - ✗ Whether the princes may elect the king. – The election was not the trigger. It became important only later.
 - Solution: Who may appoint the bishops to their office.
-- Explanation: Behind the quarrel stood the question of who has more power: the king or the pope.
+- Explanation: Behind it stood a bigger question: who stands higher, the king or the pope?
 - Link: [../?via=tutor#streitpunkt](../?via=tutor#streitpunkt)
 
 ### Exercise bischof-macht
@@ -107,10 +125,10 @@ The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in W
 - Task: Why did the king want to appoint the bishops himself?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Bishops managed land and castles and governed part of the empire for him. – Right. He needed loyal men in these offices.
-  - ✗ Bishops led the pope's army and had to obey him. – Bishops were not the pope's army leaders. They often served the king.
-  - ✗ Bishops could elect the king and then supported his crowning. – The election lay with the princes. Bishops were often princes as well, though.
-- Solution: Bishops managed land and castles and governed part of the empire for him.
+  - ✓ They governed parts of the empire for him, so he needed loyal men. – Right. A loyal bishop helped the king to run his empire.
+  - ✗ They led the pope's army, so he wanted to control it. – Bishops were not the pope's army leaders. They often served the king.
+  - ✗ They alone could elect the pope, so he wanted them on his side. – Electing the pope was not the reason. The king needed the bishops to govern.
+- Solution: They governed parts of the empire for him, so he needed loyal men.
 - Explanation: Whoever appointed a bishop gained an administrator, an adviser and land.
 - Link: [../?via=tutor#bischof-macht](../?via=tutor#bischof-macht)
 
@@ -118,8 +136,8 @@ The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in W
 
 - Task: Match each term with its explanation.
 - Answer format: match each item on the left with one on the right
-- Solution: Investiture – appointing a bishop to his office; Excommunication – being shut out of the church; Ring and staff – signs of a bishop at his appointment; Concordat of Worms – agreement of emperor and pope
-- Explanation: The terms belong together: investiture took place with ring and staff, the ban was the pope's weapon, the concordat ended the quarrel.
+- Solution: Investiture – appointing a bishop to his office; Excommunication – being shut out of the church; Ring and staff – signs of a bishop at his appointment; Concordat of Worms – agreement between emperor and pope in 1122
+- Explanation: This is how it all connects: investiture took place with ring and staff. With excommunication the pope put pressure on the king. The concordat ended the quarrel.
 - Link: [../?via=tutor#begriffe](../?via=tutor#begriffe)
 
 ### Exercise ablauf-streit
@@ -127,7 +145,7 @@ The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in W
 - Task: Put the events of the quarrel in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The pope writes down that he may depose emperors., 2. The king declares the pope deposed., 3. The pope excludes the king from the church., 4. The king begs for forgiveness in Canossa., 5. Emperor and pope agree in Worms.
-- Explanation: Gregory wrote in 1075, Henry declared him deposed in 1076 and was banned, Canossa followed in 1077, the compromise in 1122.
+- Explanation: In 1075 Gregory wrote down his demands. In 1076 Henry declared him deposed and was excommunicated. That is why he went to Canossa in 1077. Emperor and pope only agreed in 1122.
 - Link: [../?via=tutor#ablauf-streit](../?via=tutor#ablauf-streit)
 
 ### Exercise dictatus-quelle
@@ -135,9 +153,9 @@ The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in W
 - Task: In 1075 the pope wrote: he may depose emperors and release subjects from their oath. What does that show?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Gregory claimed to stand above the king and to punish him for disobedience. – Right. Whoever can release oaths can withdraw obedience.
-  - ✗ Gregory only described the old custom that all popes before him had lived. – This was a new, sharp demand. That is why the quarrel began.
-  - ✗ Gregory wanted to help the king keep his bishops against the princes. – The pope set himself against the king, not beside him.
-- Solution: Gregory claimed to stand above the king and to punish him for disobedience.
-- Explanation: A source shows what its author wanted. Here it is Gregory's view, not the whole truth.
+  - ✗ Gregory only described what all kings had long allowed the popes to do. – This was a new, sharp demand. That is why the quarrel began.
+  - ✓ Gregory wanted to stand above emperors and kings and be able to punish them. – Right. Whoever can release oaths can withdraw obedience.
+  - ✗ Gregory wanted to help the king keep his power over the princes. – The pope set himself against the king, not beside him.
+- Solution: Gregory wanted to stand above emperors and kings and be able to punish them.
+- Explanation: A source shows what its author wanted. Here you read Gregory's view. Others saw it differently.
 - Link: [../?via=tutor#dictatus-quelle](../?via=tutor#dictatus-quelle)

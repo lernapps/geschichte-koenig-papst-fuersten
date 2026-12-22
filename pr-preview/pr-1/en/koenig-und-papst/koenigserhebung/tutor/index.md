@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “King, pope and prince
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,27 +45,39 @@ Election, anointing, crowning and the signs of power: you explain how a king jus
 
 ### Start
 
-**What you can do after this page:** You explain how someone became king in the Middle Ages and what the signs of power stood for.
+**What you can do after this page:** You explain how someone became king in the Middle Ages. You also explain how anointing, crown and other signs were meant to show: this king is allowed to rule.
 
-There were three forces in the empire. The **king** ruled. The **princes** were powerful nobles with land of their own. The **pope** was the head of the church in Rome. Together they form the **triangle of power**. It changes from page to page. First: who supports the king?
+There were three forces in the empire. The **king** ruled. The **princes** were powerful nobles with land of their own. The king also gave them land as a **fief**, that is, only on loan. In return they swore loyalty to him. The **pope** was the head of the church in Rome.
+
+Together the three form the **triangle of power**. It shows: who gives what to whom? It changes from page to page. First the question is: who supports the king?
 
 Interactive: Triangle of power with three boxes: king (top), pope (bottom left) and princes (bottom right). The princes elect the king. The king grants the princes land as fiefs. The pope crowns the king as emperor.
 
 ### Three steps to kingship
 
-A king became king in three steps. First the princes **elected** him. Second an archbishop **anointed** him with holy oil. The **anointing** was meant to show: God has chosen this king. Third he was **crowned** and received the signs of power. From 936 to 1531 the crowning mostly took place in Aachen.
+A man became king in three steps.
 
-A king only became emperor when the pope crowned him in Rome. So the crown alone did not make anyone king. He needed the election and the consent of the princes.
+First the princes **elected** him. He could not rule without them, because they had their own land and much power. So he needed their consent.
+
+Second an archbishop (a high bishop) **anointed** him with holy oil. The **anointing** was meant to show: God has chosen this king. Whoever disobeyed him also went against God.
+
+Third he was **crowned** and received the signs of power. From 936 to 1531 the crowning mostly took place in Aachen. So everyone could see: he is king now.
+
+That did not yet make him emperor. A king only became emperor when the pope crowned him in Rome.
 
 ### The signs of power
 
-**Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The photos show originals in Vienna: crown, cross with lance, orb and sceptre. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
+**Signs of power** are objects that show: here rules a king who is allowed to rule. Together they are called the **imperial regalia**. Whoever owned them found it easier to be accepted as king. But they did not replace the election by the princes.
+
+What did they look like? The photos show the originals in Vienna: crown, cross with lance, orb and sceptre.
 
 Picture: Photo of the imperial crown: a golden, eight-sided crown with gems, pearls and enamel plates. An arch with a cross runs over it. Caption: The imperial crown in the treasury in Vienna. Look at how much gold and jewellery it carries.
 
 Picture: Photo of a golden cross with gems and pearls. The Holy Lance is set in its shaft. Caption: The imperial cross with the Holy Lance, also in Vienna.
 
 Picture: Old brown photo: a golden orb with gems and a cross. Below it two sceptres lie crossed. Caption: The orb and two sceptres in the treasury in Vienna. The photo is an old postcard.
+
+Which task of the king was each sign meant to show? The table tells you.
 
 What they were meant to show:
 - Sign | Meaning
@@ -73,12 +87,14 @@ What they were meant to show:
 - Sword | protecting land and church, enforcing the law
 - Holy Lance | relic believed to be the lance of Christ: divine protection in battle
 
+What do we know about the crown itself? The **source card** sums it up. It also asks whether the source is **remains** (an object or text from the time itself) or **tradition** (told later).
+
 Source card: the imperial crown:
 - What? | The imperial crown, a golden band with an arch. Today in Vienna.
 - Who? | A goldsmiths' workshop in western Germany. It is not certain who ordered it.
 - When? | The crown itself: probably second half of the 10th century. Cross and arch were added in the 11th century. Experts disagree on details.
 - For whom? | For the rulers of the empire at their crowning.
-- Why? | It made rule visible and was meant to justify it.
+- Why? | It was meant to let everyone see who rules, and to show that he is allowed to rule.
 - Remains or tradition? | Remains: the object itself has survived.
 
 - **Imperial regalia**: The signs of power of the kings and emperors of the Holy Roman Empire, for example crown, orb, sceptre, sword and Holy Lance.
@@ -97,7 +113,7 @@ Source card: the imperial crown:
 
 ### Exercise zeichen-bedeutung
 
-- Task: A chronicler describes what the king does. Which sign of power stands for this task?
+- Task: A chronicler (someone who writes down events) describes what the king does. Which sign of power stands for this task?
 - Answer format: match each item on the left with one on the right
 - Solution: He settles a dispute between two nobles and gives judgement. – Sceptre; He defends the land and the church against attackers. – Sword; He shows that God has given him his dignity. – Crown; He claims rule over the Christian world. – Orb
 - Explanation: Each sign stood for a task of the king. Whoever recognises the task recognises the sign.
@@ -105,10 +121,10 @@ Source card: the imperial crown:
 
 ### Exercise koenig-werden
 
-- Task: Put the steps in the right order in which a king became king.
+- Task: How did a man become king and later emperor? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The princes elect him., 2. An archbishop anoints him with holy oil., 3. He is crowned and receives the signs of power., 4. The pope crowns him emperor in Rome.
-- Explanation: The election came first, because without the princes nobody was king. Anointing and crowning made rule visible. A king only became emperor last.
+- Explanation: The election came first, because nobody could rule without the princes. Then anointing and crowning showed everyone that he is allowed to rule. A king only became emperor last, through the pope.
 - Link: [../?via=tutor#koenig-werden](../?via=tutor#koenig-werden)
 
 ### Exercise krone-reicht
@@ -116,21 +132,21 @@ Source card: the imperial crown:
 - Task: About 1100 a noble takes the crown from the treasury and puts it on. The princes have not elected him. What holds?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ He is king all the same, because whoever owns the signs rules. – The signs helped, but they did not replace the election.
-  - ✓ He is not accepted, because the election by the princes is missing. – Right. The signs supported rule, but the election and the princes' consent came first.
-  - ✗ He becomes king as soon as a bishop anoints him later. – The anointing followed the election. It could not replace it.
-- Solution: He is not accepted, because the election by the princes is missing.
-- Explanation: Without election and consent of the princes a ruler remained a claimant, even with a crown.
+  - ✗ He is not yet king, because he lacks the crowning by the pope. – The pope crowned emperors. A man became king before that.
+  - ✓ He is not yet king, because he lacks the election by the princes. – Right. The signs supported rule, but the election came first.
+  - ✗ He is not yet king, because he lacks the orb and sceptre. – Even all the signs together did not replace the election.
+- Solution: He is not yet king, because he lacks the election by the princes.
+- Explanation: The princes wanted to decide for themselves whom to obey. Without their election even the crown did not help.
 - Link: [../?via=tutor#krone-reicht](../?via=tutor#krone-reicht)
 
 ### Exercise warum-salbung
 
-- Task: What did the anointing of a king achieve?
+- Task: A noble does not obey an anointed king. How was this seen because of the anointing?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It showed that God had chosen the king and gave his rule churchly dignity. – Right. The holy oil raised the king above other nobles.
-  - ✗ It replaced the election by the princes, since God had already decided. – The election remained necessary. The anointing came afterwards.
-  - ✗ It made the king emperor, because the pope performed it. – He became emperor only through the pope's crowning in Rome. An archbishop usually did the anointing.
-- Solution: It showed that God had chosen the king and gave his rule churchly dignity.
-- Explanation: The anointing supported rule: the king ruled not only by election but also in the name of God.
+  - ✓ The noble is thereby also going against God. – Right. The anointing was meant to show that God had chosen the king.
+  - ✗ The noble is thereby also going against the pope. – An archbishop did the anointing. It was meant to show God's choice.
+  - ✗ The noble thereby loses his land to the archbishop. – The archbishop anointed the king. This gave him no land of the nobles.
+- Solution: The noble is thereby also going against God.
+- Explanation: The anointing supported rule: the king ruled not only because princes had elected him, but also in the name of God.
 - Link: [../?via=tutor#warum-salbung](../?via=tutor#warum-salbung)

@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “King, pope and prince
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,35 +41,53 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Why did the princes become so strong?”
 
-From one empire to many lordships: you explain why the princes grew more powerful and the king weaker.
+The empire split into many lordships. You explain why the princes grew more powerful and the king weaker.
 
 ### Two maps
 
 **What you can do after this page:** You explain why the princes in the empire grew more and more powerful and the power of the king shrank.
 
-At Canossa you saw: the princes could threaten the king. Here you see what came of it. Switch between the two stages. The map is a **sketch**, not an exact map. It shows a selection. The coasts come from Natural Earth (public domain), the areas are my own rough drawings.
+In the quarrel about Canossa you saw: the princes could even threaten the king that they would elect another one. Here you see how their power went on growing.
 
-Interactive: Sketch map of the empire. About 1100 it is a kingdom under one king. About 1250 it consists of many lordships of the princes: Bohemia, Brandenburg, Saxony, Palatinate, Mainz, Cologne, Trier, Bavaria, Austria, Swabia, Hesse and Thuringia, North German duchies and Brunswick-Lüneburg.
+Who had the power in the empire, about 1100 and about 1250? The map shows it. Switch between the two years. The map is a **sketch**: it is not exact and shows only a selection. The coasts come from Natural Earth (public domain), the areas are roughly drawn.
+
+Interactive: Sketch map of the empire. About 1100 it is a kingdom under one king. About 1250 it consists of many lordships of the princes: Bohemia, Brandenburg, Saxony, Palatinate, Mainz, Cologne, Trier, Bavaria, Austria, Swabian lordships, Hesse and Thuringia, North German duchies and Brunswick-Lüneburg.
 
 ### How the princes became strong
 
-There were three reasons. First, princes passed their land on to their sons. The fief became family property. Second, they used the quarrel between the king and the pope. In 1077 they elected Rudolf of Rheinfelden as rival king. According to later reports he had to promise that kings would also be elected in future. Third, the king needed their help. Emperor Frederick II lived mostly in Italy, and his son King Henry (VII) needed the princes. In return they gave rights to the princes.
+Three things made the princes strong.
 
-> In the land of the princes the king gives up minting coins, charging tolls and building castles or towns.
+**The land stayed in the family.** The princes wanted their sons to get their fief. In time they simply passed it on. So land on loan became almost their family property, and the king could hardly give it to anyone else.
+
+**The quarrel with the pope helped them.** In 1077 many princes were against King Henry IV. They elected Rudolf of Rheinfelden as rival king. They wanted to decide themselves who is king. So, according to later reports, Rudolf had to promise that kings would also be elected in future.
+
+**Frederick and his son needed their help.** Emperor Frederick II lived mostly in Italy. So his son Henry (VII) ruled north of the Alps as king. Frederick wanted the princes to elect the son. And Henry needed their help to govern. In return the princes wanted more rights in their land. So father and son gave rights to them.
+
+As early as 1220 Frederick had promised the bishops and abbots not to set up new toll stations or mints in their land against their will. To **mint** coins means to make pieces of money. **Tolls** are money that merchants have to pay on their way.
+
+This source shows what was added in 1231.
+
+> The king promises not to build new castles or towns to the harm of the princes. He will also not have coins minted in a prince's land that would harm that prince's coins.
 >
 > – King Henry (VII), confirmed by Emperor Frederick II, Statute in favour of the princes, own retelling, 1231
+
+Who gave the princes these rights, when and why? The source card tells you. **Church princes** are bishops and abbots with land of their own.
 
 Source card: concessions to the princes:
 - What? | A charter with rights for the princes.
 - Who? | Henry (VII) and Frederick II.
-- When? | 1220 for church princes, 1231 and 1232 for all princes. The quote comes from the statute of 1231.
+- When? | 1220 for the church princes, 1231 and 1232 for all princes. The quote comes from the charter of 1231.
 - For whom? | For the princes in the empire.
-- Why? | He needed their consent, for example to elect his son as king.
+- Why? | The king needed the consent of the princes, for example to have his son elected king.
 - Remains or tradition? | Remains: the charters have survived.
 
-Interactive: Triangle of power with king, pope and princes. The princes elect the king and limit his power. The pope crowns the king.
+Who now had power over whom? The **triangle of power** with king, pope and princes shows it.
 
-- **Territorial prince**: A powerful noble who rules in his land almost like a king.
+Interactive: Triangle of power with king, pope and princes. The princes elect the king and limit his power. The pope crowns the king as emperor.
+
+So many princes became **territorial princes**: in their own land they decided almost everything themselves.
+
+- **Territorial prince**: A powerful prince who rules in his land almost like a king.
 
 ### Practice
 
@@ -81,47 +101,48 @@ Interactive: Triangle of power with king, pope and princes. The princes elect th
 
 ### Exercise karte-lesen
 
-- Task: The charters gave the princes rights over coins, tolls and castles. What was the result for the empire?
+- Task: The princes got rights over coins, tolls and castles. What did this mean for the empire?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many lordships arose, and the king could enforce less in the whole empire. – Right. Whoever has money, tolls and castles governs his land almost by himself.
-  - ✗ The king grew stronger, because the princes gave him money and land back. – The rights went from the king to the princes, not back.
-  - ✗ The bishops lost their power, because the secular princes got everything. – As early as 1220 it was the church princes who had received these rights.
-  - ✗ The pope now governed the empire, because the king was weaker. – The pope gained no rule in the empire by this.
-- Solution: Many lordships arose, and the king could enforce less in the whole empire.
-- Explanation: A single kingdom became an empire with many strong lordships.
+  - ✗ The king grew stronger, because the princes gave him money and land back for it. – It was the other way round: the rights went from the king to the princes.
+  - ✗ The bishops lost their power, because only the secular princes got rights. – As early as 1220 it was the church princes, for example bishops, who got such rights.
+  - ✓ Many strong lordships arose, and the king could enforce less. – Right. Whoever has his own money, tolls and castles governs his land almost by himself.
+  - ✗ The pope now governed the empire, because the king had become too weak for it. – The rights went to the princes, not to the pope.
+- Solution: Many strong lordships arose, and the king could enforce less.
+- Explanation: Little by little a kingdom became an empire with many strong lordships.
 - Link: [../?via=tutor#karte-lesen](../?via=tutor#karte-lesen)
 
 ### Exercise rechte
 
-- Task: The princes could mint coins, charge tolls and build castles. What did each bring them? Match them.
+- Task: Who did what? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: Mint their own coins – Money and income in their own land; Charge tolls – Income from merchants on their roads; Build castles – Protection and power over the surrounding land
-- Explanation: These rights had belonged to the king before. Now they gave the princes money and strength.
+- Solution: Frederick II – lived far away and wanted his son elected; Henry (VII) – ruled north of the Alps and needed helpers; Henry IV – got an opponent as second king in 1077; Rudolf of Rheinfelden – probably promised that kings would be elected
+- Explanation: Each time it helped the princes: whoever fought for the crown or needed help had to meet them halfway.
 - Link: [../?via=tutor#rechte](../?via=tutor#rechte)
 
 ### Exercise gruende-auswahl
 
-- Task: Which reasons made the princes stronger? Choose all that fit.
+- Task: What made the princes stronger? Choose all that fit.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They passed their land on to their sons. – Right. So the land stayed in the family.
-  - ✓ The king quarrelled with the pope and needed help. – Right. The princes took advantage of it.
-  - ✓ The king gave rights to them. – Right. This was in the charters of 1220 and 1232.
-  - ✗ The pope made them kings. – We know nothing of this. The princes stayed princes.
-- Solution: They passed their land on to their sons.; The king quarrelled with the pope and needed help.; The king gave rights to them.
-- Explanation: Several things came together. No single reason explains alone why the princes became so strong.
+  - ✓ The princes passed on their fiefs within their own family. – Right. So the land stayed in the family.
+  - ✗ The princes returned their fiefs to the king when they died. – The princes passed their fiefs on to their sons.
+  - ✓ The princes used a quarrel and elected a rival king. – Right. This happened in 1077 in the quarrel between king and pope.
+  - ✗ The princes received their rights as thanks from the pope in Rome. – The rights came from the king, not from the pope.
+  - ✓ The princes had their support paid for with rights. – Right. The charters from 1220 to 1232 show this.
+- Solution: The princes passed on their fiefs within their own family.; The princes used a quarrel and elected a rival king.; The princes had their support paid for with rights.
+- Explanation: Several things came together. No single reason explains why the princes became so strong.
 - Link: [../?via=tutor#gruende-auswahl](../?via=tutor#gruende-auswahl)
 
 ### Exercise quelle-friedrich
 
-- Task: What does the charter show about the balance of power?
+- Task: What does the charter of 1231 tell you about who had power?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The king gave up rights because he needed the princes' consent. – Right. He paid with rights for their support.
-  - ✗ The king forced the princes to hand their rights over to him. – The charter gives rights to the princes, it takes none.
-  - ✗ The princes took the rights without the king's consent. – The king issued the charter himself.
-  - ✗ The church demanded that the king give up rights. – The charter says nothing of this. It was about princes and king.
-- Solution: The king gave up rights because he needed the princes' consent.
-- Explanation: A charter shows what the issuer was ready to give. From that you see who was strong.
+  - ✗ The king forced the princes to hand him their rights in the land. – It is the other way round: in the charter the king gives up rights.
+  - ✓ The king gave up rights because he needed the princes' help. – Right. He paid for their support with rights.
+  - ✗ The princes took the rights without the king agreeing. – The king issued the charter himself. So he did agree.
+  - ✗ The church demanded that the king give the princes rights. – The source says nothing of this. It is about the king and the princes.
+- Solution: The king gave up rights because he needed the princes' help.
+- Explanation: A charter shows what its issuer was ready to give. Whoever had to give a lot depended on others.
 - Link: [../?via=tutor#quelle-friedrich](../?via=tutor#quelle-friedrich)

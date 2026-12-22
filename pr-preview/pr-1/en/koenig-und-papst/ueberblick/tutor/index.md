@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “King, pope and prince
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,10 +45,14 @@ A short reminder about the imperial coronation, the Holy Roman Empire and faith 
 
 **Key question: Who decided in the empire: the king, the pope or the princes?**
 
-Can you do this already? If not, read it here.
+All three wanted a say. The **king** wanted to rule the empire. The **pope** was the head of the church in Rome. The **princes** were powerful nobles with land of their own. That is why there were often quarrels.
 
-- *I can explain why the pope crowned Charlemagne emperor in 800 and what this meant for emperor and pope.* The **pope** is the head of the church in Rome. He crowned Charlemagne. From then on an emperor was crowned by the pope.
-- *I can explain how the Holy Roman Empire came about under Otto the Great and why it was tied to the emperorship.* Otto was crowned emperor in 962. His empire was later called the **Holy Roman Empire**.
-- *I can explain what role Christian faith and the church played in the lives of people in the Middle Ages.* Almost everybody was a Christian. Bishops and abbots owned a lot of land and were powerful.
+For this chapter it helps to know what happened before. Can you do these three things already? If not, read about them here.
 
-Interactive: Timeline with four periods. The explainer lies in the Middle Ages from 936 to 1356. Marked: 1077 Canossa, 1122 Concordat of Worms, 1356 Golden Bull. Before: 800 Charlemagne's coronation.
+- *I can explain why the pope crowned Charlemagne emperor in 800 and what this meant for emperor and pope.* The pope crowned Charlemagne. Charlemagne was to protect the church, and in return the pope gave him an especially high dignity. From then on an emperor was crowned by the pope.
+- *I can explain how the Holy Roman Empire came about under Otto the Great and why it was tied to the emperorship.* Otto was king. In 962 the pope crowned him emperor. From then on the German kings could expect to become emperor too. The empire was later called the **Holy Roman Empire**.
+- *I can explain what role Christian faith and the church played in the lives of people in the Middle Ages.* Almost everybody was a Christian. The church was very important to them. Bishops and abbots (heads of monasteries) owned a lot of land and were powerful.
+
+**When did all this happen?** The timeline shows where this chapter lies in history.
+
+Interactive: Timeline with four periods. The app lies in the Middle Ages from 936 to 1356. Marked: 1077 Canossa, 1122 Concordat of Worms, 1356 Golden Bull. Before: 800 Charlemagne's coronation.

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „König, Papst 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,35 +41,53 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Warum wurden die Fürsten so stark?“
 
-Von einem Reich zu vielen Herrschaften: Du erklärst, warum die Fürsten mächtiger wurden und der König schwächer.
+Das Reich zerfiel in viele Herrschaften. Du erklärst, warum die Fürsten mächtiger wurden und der König schwächer.
 
 ### Zwei Karten
 
 **Das kannst du nach dieser Seite:** Du erklärst, warum im Reich die Fürsten immer mächtiger wurden und die Macht des Königs abnahm.
 
-Beim Streit um Canossa hast du gesehen: Die Fürsten konnten dem König drohen. Hier siehst du, was daraus wurde. Schalte zwischen den beiden Ständen um. Die Karte ist ein **Schema**, keine genaue Karte. Sie zeigt eine Auswahl. Die Küsten stammen von Natural Earth (gemeinfrei), die Gebiete sind eigene grobe Zeichnungen.
+Beim Streit um Canossa hast du gesehen: Die Fürsten konnten dem König sogar drohen, einen anderen zu wählen. Hier siehst du, wie ihre Macht weiter wuchs.
 
-Interaktiv: Schematische Karte des Reiches. Um 1100 ist es ein Königreich unter einem König. Um 1250 besteht es aus vielen Herrschaften der Fürsten: Böhmen, Brandenburg, Sachsen, Pfalz, Mainz, Köln, Trier, Bayern, Österreich, Schwaben, Hessen, Norddeutsche Herzogtümer und Braunschweig-Lüneburg.
+Wer hatte im Reich die Macht, um 1100 und um 1250? Das zeigt die Karte. Schalte zwischen den beiden Jahren um. Die Karte ist ein **Schema**: Sie ist nicht genau und zeigt nur eine Auswahl. Die Küsten stammen von Natural Earth (gemeinfrei), die Gebiete sind grob gezeichnet.
+
+Interaktiv: Schematische Karte des Reiches. Um 1100 ist es ein Königreich unter einem König. Um 1250 besteht es aus vielen Herrschaften der Fürsten: Böhmen, Brandenburg, Sachsen, Pfalz, Mainz, Köln, Trier, Bayern, Österreich, Schwäbische Herrschaften, Hessen und Thüringen, Norddeutsche Herzogtümer und Braunschweig-Lüneburg.
 
 ### Wie die Fürsten stark wurden
 
-Es gab drei Gründe. Erstens vererbten Fürsten ihr Land an ihre Söhne. Aus dem Lehen wurde Familienbesitz. Zweitens nutzten sie den Streit des Königs mit dem Papst. 1077 wählten sie Rudolf von Rheinfelden zum Gegenkönig. Nach späteren Berichten musste er versprechen, dass der König auch künftig gewählt wird. Drittens brauchte der König ihre Hilfe. Kaiser Friedrich II. lebte meist in Italien, und sein Sohn König Heinrich (VII.) brauchte die Fürsten. Dafür gaben sie den Fürsten Rechte ab.
+Drei Dinge machten die Fürsten stark.
 
-> Der König verzichtet im Land der Fürsten darauf, Münzen zu prägen, Zölle zu verlangen und Burgen oder Städte zu bauen.
+**Das Land blieb in der Familie.** Die Fürsten wollten, dass ihre Söhne ihr Lehen bekommen. Mit der Zeit vererbten sie es einfach weiter. So wurde aus geliehenem Land fast ihr Familienbesitz, und der König konnte es kaum noch neu vergeben.
+
+**Der Streit mit dem Papst half ihnen.** 1077 waren viele Fürsten gegen König Heinrich IV. Sie wählten Rudolf von Rheinfelden zum Gegenkönig. Sie wollten selbst bestimmen, wer König ist. Nach späteren Berichten musste Rudolf deshalb versprechen, dass der König auch künftig gewählt wird.
+
+**Friedrich und sein Sohn brauchten ihre Hilfe.** Kaiser Friedrich II. lebte meist in Italien. Deshalb regierte nördlich der Alpen sein Sohn Heinrich (VII.) als König. Friedrich wollte, dass die Fürsten den Sohn wählen. Und Heinrich brauchte beim Regieren ihre Hilfe. Die Fürsten wollten dafür mehr Rechte in ihrem Land. Deshalb gaben Vater und Sohn ihnen Rechte ab.
+
+Schon 1220 hatte Friedrich den Bischöfen und Äbten versprochen, in ihrem Land keine neuen Zollstellen und Münzstätten gegen ihren Willen einzurichten. Münzen **prägen** heißt Geldstücke herstellen. **Zölle** sind Geld, das Händler unterwegs zahlen müssen.
+
+Was 1231 dazukam, zeigt diese Quelle.
+
+> Der König verspricht, keine neuen Burgen oder Städte zum Schaden der Fürsten zu bauen. Er will im Land eines Fürsten auch keine Münzen prägen lassen, die dessen Münzen schaden.
 >
 > – König Heinrich (VII.), bestätigt von Kaiser Friedrich II., Statut zugunsten der Fürsten, eigene Nacherzählung, 1231
+
+Wer gab den Fürsten diese Rechte, wann und warum? Das steht im Quellenkärtchen. **Geistliche Fürsten** sind Bischöfe und Äbte mit eigenem Land.
 
 Quellenkärtchen: Zugeständnisse an die Fürsten:
 - Was? | Eine Urkunde mit Rechten für die Fürsten.
 - Wer? | Heinrich (VII.) und Friedrich II.
-- Wann? | 1220 für geistliche Fürsten, 1231 und 1232 für alle Fürsten. Das Zitat stammt aus dem Statut von 1231.
+- Wann? | 1220 für die geistlichen Fürsten, 1231 und 1232 für alle Fürsten. Das Zitat stammt aus der Urkunde von 1231.
 - Für wen? | Für die Fürsten im Reich.
-- Warum? | Er brauchte ihre Zustimmung, zum Beispiel für die Wahl seines Sohnes zum König.
+- Warum? | Der König brauchte die Zustimmung der Fürsten, zum Beispiel für die Wahl seines Sohnes zum König.
 - Überrest oder Tradition? | Überrest: Die Urkunden sind erhalten.
 
-Interaktiv: Machtdreieck mit König, Papst und Fürsten. Die Fürsten wählen den König und begrenzen seine Macht. Der Papst krönt den König.
+Wer hatte jetzt wem gegenüber Macht? Das zeigt das **Machtdreieck** mit König, Papst und Fürsten.
 
-- **Landesfürst**: Ein mächtiger Adliger, der in seinem Land fast wie ein König herrscht.
+Interaktiv: Machtdreieck mit König, Papst und Fürsten. Die Fürsten wählen den König und beschränken seine Macht. Der Papst krönt den König zum Kaiser.
+
+So wurden viele Fürsten zu **Landesfürsten**: In ihrem Land bestimmten sie fast alles selbst.
+
+- **Landesfürst**: Ein mächtiger Fürst, der in seinem Land fast wie ein König herrscht.
 
 ### Übung
 
@@ -81,47 +101,48 @@ Interaktiv: Machtdreieck mit König, Papst und Fürsten. Die Fürsten wählen de
 
 ### Aufgabe karte-lesen
 
-- Aufgabe: Die Urkunden gaben den Fürsten Rechte über Münzen, Zölle und Burgen. Welche Folge hatte das für das Reich?
+- Aufgabe: Die Fürsten bekamen Rechte über Münzen, Zölle und Burgen. Was folgte daraus für das Reich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es entstanden viele Herrschaften, und der König konnte weniger im ganzen Reich durchsetzen. – Richtig. Wer Geld, Zölle und Burgen hat, regiert sein Land fast selbst.
-  - ✗ Der König wurde stärker, weil die Fürsten ihm Geld und Land zurückgaben. – Die Rechte gingen vom König an die Fürsten, nicht zurück.
-  - ✗ Die Bischöfe verloren ihre Macht, weil die weltlichen Fürsten alles bekamen. – Schon 1220 hatten gerade die geistlichen Fürsten diese Rechte erhalten.
-  - ✗ Der Papst regierte nun das Reich, weil der König schwächer war. – Der Papst gewann dadurch keine Herrschaft im Reich.
-- Lösung: Es entstanden viele Herrschaften, und der König konnte weniger im ganzen Reich durchsetzen.
-- Erklärung: Ein einziges Königreich wurde zu einem Reich mit vielen starken Herrschaften.
+  - ✗ Der König wurde stärker, weil die Fürsten ihm dafür Geld und Land zurückgaben. – Es war umgekehrt: Die Rechte gingen vom König an die Fürsten.
+  - ✗ Die Bischöfe verloren ihre Macht, weil nur die weltlichen Fürsten Rechte bekamen. – Schon 1220 bekamen gerade die geistlichen Fürsten, zum Beispiel Bischöfe, solche Rechte.
+  - ✓ Viele starke Herrschaften entstanden, und der König konnte weniger durchsetzen. – Richtig. Wer eigenes Geld, Zölle und Burgen hat, regiert sein Land fast selbst.
+  - ✗ Der Papst regierte nun das Reich, weil der König dafür zu schwach geworden war. – Die Rechte gingen an die Fürsten, nicht an den Papst.
+- Lösung: Viele starke Herrschaften entstanden, und der König konnte weniger durchsetzen.
+- Erklärung: Aus einem Königreich wurde nach und nach ein Reich mit vielen starken Herrschaften.
 - Link: [../?via=tutor#karte-lesen](../?via=tutor#karte-lesen)
 
 ### Aufgabe rechte
 
-- Aufgabe: Die Fürsten durften Münzen prägen, Zölle verlangen und Burgen bauen. Was brachte ihnen das jeweils? Ordne zu.
+- Aufgabe: Wer tat was? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eigene Münzen prägen – Geld und Einnahmen im eigenen Land; Zölle verlangen – Einnahmen von Händlern auf ihren Straßen; Burgen bauen – Schutz und Macht über das Umland
-- Erklärung: Diese Rechte hatten vorher dem König gehört. Nun gaben sie den Fürsten Geld und Stärke.
+- Lösung: Friedrich II. – lebte fern und wollte die Wahl seines Sohnes; Heinrich (VII.) – regierte nördlich der Alpen und brauchte Helfer; Heinrich IV. – bekam 1077 einen Gegner als zweiten König; Rudolf von Rheinfelden – versprach wohl, dass Könige gewählt werden
+- Erklärung: Jedes Mal half es den Fürsten: Wer um die Krone kämpfte oder Hilfe brauchte, musste ihnen entgegenkommen.
 - Link: [../?via=tutor#rechte](../?via=tutor#rechte)
 
 ### Aufgabe gruende-auswahl
 
-- Aufgabe: Welche Gründe machten die Fürsten stärker? Wähle alle passenden.
+- Aufgabe: Was machte die Fürsten stärker? Wähle alles Passende.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie vererbten ihr Land an ihre Söhne. – Richtig. So blieb das Land in der Familie.
-  - ✓ Der König stritt mit dem Papst und brauchte Hilfe. – Richtig. Das nutzten die Fürsten aus.
-  - ✓ Der König gab ihnen Rechte ab. – Richtig. Das stand in den Urkunden von 1220 und 1232.
-  - ✗ Der Papst machte sie zu Königen. – Davon wissen wir nichts. Die Fürsten blieben Fürsten.
-- Lösung: Sie vererbten ihr Land an ihre Söhne.; Der König stritt mit dem Papst und brauchte Hilfe.; Der König gab ihnen Rechte ab.
-- Erklärung: Mehrere Dinge kamen zusammen. Kein einzelner Grund erklärt allein, warum die Fürsten so stark wurden.
+  - ✓ Die Fürsten vererbten ihre Lehen in der eigenen Familie weiter. – Richtig. So blieb das Land in der Familie.
+  - ✗ Die Fürsten gaben ihre Lehen beim Tod an den König zurück. – Die Fürsten vererbten ihre Lehen an ihre Söhne.
+  - ✓ Die Fürsten nutzten einen Streit und wählten einen Gegenkönig. – Richtig. So war es 1077 im Streit zwischen König und Papst.
+  - ✗ Die Fürsten erhielten ihre Rechte als Dank vom Papst in Rom. – Die Rechte kamen vom König, nicht vom Papst.
+  - ✓ Die Fürsten ließen sich ihre Unterstützung mit Rechten bezahlen. – Richtig. Das zeigen die Urkunden von 1220 bis 1232.
+- Lösung: Die Fürsten vererbten ihre Lehen in der eigenen Familie weiter.; Die Fürsten nutzten einen Streit und wählten einen Gegenkönig.; Die Fürsten ließen sich ihre Unterstützung mit Rechten bezahlen.
+- Erklärung: Mehrere Dinge kamen zusammen. Kein Grund allein erklärt, warum die Fürsten so stark wurden.
 - Link: [../?via=tutor#gruende-auswahl](../?via=tutor#gruende-auswahl)
 
 ### Aufgabe quelle-friedrich
 
-- Aufgabe: Was zeigt die Urkunde über die Machtverhältnisse?
+- Aufgabe: Was verrät die Urkunde von 1231 darüber, wer Macht hatte?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der König gab Rechte ab, weil er die Zustimmung der Fürsten brauchte. – Richtig. Er bezahlte mit Rechten für ihre Unterstützung.
-  - ✗ Der König zwang die Fürsten, ihm ihre Rechte zu überlassen. – Die Urkunde gibt Rechte an die Fürsten, sie nimmt keine.
-  - ✗ Die Fürsten nahmen sich die Rechte, ohne dass der König zustimmte. – Der König stellte die Urkunde selbst aus.
-  - ✗ Die Kirche verlangte, dass der König Rechte abgibt. – In der Urkunde steht davon nichts. Es ging um Fürsten und König.
-- Lösung: Der König gab Rechte ab, weil er die Zustimmung der Fürsten brauchte.
-- Erklärung: Eine Urkunde zeigt, was der Aussteller bereit war zu geben. Daran erkennst du, wer stark war.
+  - ✗ Der König zwang die Fürsten, ihm ihre Rechte im Land zu überlassen. – Es ist umgekehrt: In der Urkunde verzichtet der König auf Rechte.
+  - ✓ Der König gab Rechte ab, weil er die Hilfe der Fürsten brauchte. – Richtig. Er bezahlte ihre Unterstützung mit Rechten.
+  - ✗ Die Fürsten nahmen sich die Rechte, ohne dass der König zustimmte. – Der König stellte die Urkunde selbst aus. Er stimmte also zu.
+  - ✗ Die Kirche verlangte vom König, den Fürsten Rechte zu geben. – Davon sagt die Quelle nichts. Es geht um den König und die Fürsten.
+- Lösung: Der König gab Rechte ab, weil er die Hilfe der Fürsten brauchte.
+- Erklärung: Eine Urkunde zeigt, was ihr Aussteller zu geben bereit war. Wer viel geben musste, war auf andere angewiesen.
 - Link: [../?via=tutor#quelle-friedrich](../?via=tutor#quelle-friedrich)

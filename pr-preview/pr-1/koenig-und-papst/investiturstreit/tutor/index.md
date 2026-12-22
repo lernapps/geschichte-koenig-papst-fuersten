@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „König, Papst 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,15 +47,25 @@ Der Streit um die Einsetzung der Bischöfe, der Investiturstreit: Du erklärst, 
 
 **Das kannst du nach dieser Seite:** Du erklärst, worum König und Papst im Investiturstreit stritten und warum Heinrich IV. am Ende nach Canossa ging.
 
-Auf der Seite davor hast du gelernt, wie ein König König wurde. Jetzt kommt der Streit mit dem Papst. Es ging um die Bischöfe. Ein **Bischof** war ein Geistlicher und zugleich ein Herr über Land und Burgen. Wer ihn einsetzte, hatte viel Macht. Diese Einsetzung heißt **Investitur**.
+Jetzt kommt der Streit zwischen König und Papst. Es ging um die Bischöfe.
+
+Ein **Bischof** leitete die Kirche in seinem Gebiet. Zugleich herrschte er über Land und Burgen. Wer ihn in sein Amt einsetzte, hatte deshalb viel Macht. Diese Einsetzung heißt **Investitur**.
+
+Bischöfe waren **Geistliche**, also Männer im Dienst der Kirche. Wer wollte sie einsetzen? Das Machtdreieck zeigt es.
 
 Interaktiv: Machtdreieck mit König (oben), Papst (unten links) und Bischöfen (unten rechts). Der König setzt die Bischöfe ein. Der Papst will sie selbst einsetzen. Der Papst schließt den König aus der Kirche aus.
 
 ### Wer darf Bischöfe einsetzen?
 
-Die deutschen Könige setzten Bischöfe seit langem selbst ein, mit **Ring und Stab**. Denn Bischöfe regierten für den König ein großes Stück des Reiches. Reformer in der Kirche sagten: Das ist falsch. Ein weltlicher Herrscher darf keine geistlichen Zeichen vergeben. Auch den Verkauf von Kirchenämtern für Geld wollten sie stoppen.
+**Der König:** Die deutschen Könige setzten die Bischöfe seit langem selbst ein. Dabei gaben sie ihnen **Ring und Stab**. Bischöfe regierten für den König einen großen Teil des Reiches. Deshalb wollte er treue Männer in diesen Ämtern.
 
-Papst Gregor VII. ging 1075 noch weiter. In einer Schrift hielt er fest, was der Papst darf. Ein Satz davon steht unten. Bald danach, 1076, erklärte Heinrich IV. den Papst für abgesetzt, und Gregor schloss ihn aus der Kirche aus.
+**Die Reformer:** Manche in der Kirche wollten sie erneuern. Ein **weltlicher** Herrscher, also einer außerhalb der Kirchenämter, sagten sie, darf keine **geistlichen** Zeichen vergeben, also keine Zeichen eines Kirchenamts. Auch den Verkauf von Kirchenämtern für Geld wollten sie stoppen.
+
+**Der Papst:** Gregor VII. ging 1075 noch weiter. Er wollte, dass der Papst über allen steht, auch über Königen und Kaisern. In einer Schrift hielt er fest, was der Papst darf.
+
+**Der Bruch:** Heinrich IV. war damals König, noch nicht Kaiser. Ende 1075 tadelte Gregor ihn, weil er weiter Bischöfe einsetzte, und drohte ihm. Heinrich wollte nicht nachgeben, weil er die Bischöfe brauchte. 1076 erklärte er den Papst für abgesetzt. Gregor antwortete mit dem Kirchenbann: Er schloss Heinrich aus der Kirche aus.
+
+Was forderte Gregor? Lies zwei Sätze. **Untertanen** sind Menschen, die einem Herrscher gehorchen müssen. Mit dem **Treueid** schwören sie ihm Treue.
 
 > Dem Papst ist es erlaubt, Kaiser abzusetzen. Er kann Untertanen von ihrem Treueid gegenüber Ungerechten lösen.
 >
@@ -61,12 +73,14 @@ Papst Gregor VII. ging 1075 noch weiter. In einer Schrift hielt er fest, was der
 
 Bild: Foto einer Pergamentseite mit lateinischer Liste von nummerierten Sätzen unter einer Überschrift. Bildunterschrift: Die Seite des Dictatus papae im päpstlichen Register von 1075.
 
+Wer schrieb das, wann und wozu?
+
 Quellenkärtchen: Dictatus papae:
 - Was? | Eine kurze Liste von Grundsätzen des Papstes.
 - Wer? | Papst Gregor VII.
 - Wann? | 1075
 - Für wen? | Wohl für den Papst und seine Berater. Es war eine Art Denkschrift.
-- Warum? | Der Papst hielt fest, wie er seine Rolle sah.
+- Warum? | Der Papst hielt fest, welche Rechte er als Papst zu haben glaubte.
 - Überrest oder Tradition? | Überrest: Der Text ist aus dieser Zeit überliefert.
 
 - **Investitur**: Die Einsetzung eines Bischofs oder Abtes in sein Amt, mit Ring und Stab.
@@ -75,7 +89,11 @@ Quellenkärtchen: Dictatus papae:
 
 ### Wie der Streit endete
 
-Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Worms im **Wormser Konkordat**. Der Kaiser gab die Investitur mit Ring und Stab auf. Er behielt ein Mitspracherecht, und er verlieh weiter die weltlichen Güter der Bischöfe. Keiner hatte ganz gewonnen.
+Der Streit dauerte fast 50 Jahre. Keine Seite konnte die andere ganz besiegen.
+
+1122 regierten ein neuer Kaiser und ein neuer Papst. Sie einigten sich in Worms. Diese Einigung heißt **Wormser Konkordat**.
+
+Die Lösung trennte zwei Dinge. Der Kaiser gab die Investitur mit Ring und Stab auf, denn das geistliche Amt sollte Sache der Kirche sein. Den Bischof wählten nun Geistliche seiner Kirche. Der Kaiser durfte bei dieser Wahl mitreden. Außerdem gab er dem Bischof Land und Rechte, denn er brauchte ihn weiterhin zum Regieren.
 
 ### Übung
 
@@ -94,12 +112,12 @@ Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Wo
 - Aufgabe: Worum stritten König und Papst im Investiturstreit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer die Bischöfe in ihr Amt einsetzen darf. – Richtig. Bischöfe hatten Land und Macht, darum wollten beide über sie bestimmen.
   - ✗ Ob der König von der Kirche Steuern verlangen darf. – Steuern waren nicht der Streitpunkt. Es ging um Ämter.
   - ✗ Wer den König zum Kaiser krönen darf. – Die Kaiserkrönung durch den Papst war nicht umstritten. Der Streit ging um die Bischöfe.
+  - ✓ Wer die Bischöfe in ihr Amt einsetzen darf. – Richtig. Bischöfe hatten Land und Macht. Darum wollten beide über sie bestimmen.
   - ✗ Ob die Fürsten den König wählen dürfen. – Die Wahl war nicht der Auslöser. Sie wurde erst später wichtig.
 - Lösung: Wer die Bischöfe in ihr Amt einsetzen darf.
-- Erklärung: Hinter dem Streit stand die Frage, wer mehr Macht hat: der König oder der Papst.
+- Erklärung: Dahinter stand eine größere Frage: Wer steht höher, der König oder der Papst?
 - Link: [../?via=tutor#streitpunkt](../?via=tutor#streitpunkt)
 
 ### Aufgabe bischof-macht
@@ -107,10 +125,10 @@ Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Wo
 - Aufgabe: Warum wollte der König die Bischöfe selbst einsetzen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bischöfe verwalteten Land und Burgen und regierten für ihn einen Teil des Reiches. – Richtig. Er brauchte treue Männer in diesen Ämtern.
-  - ✗ Bischöfe führten das Heer des Papstes und mussten ihm gehorchen. – Bischöfe waren keine Heerführer des Papstes. Sie dienten oft dem König.
-  - ✗ Bischöfe durften den König wählen und stützten dann seine Krönung. – Die Wahl lag bei den Fürsten. Bischöfe waren aber oft zugleich Fürsten.
-- Lösung: Bischöfe verwalteten Land und Burgen und regierten für ihn einen Teil des Reiches.
+  - ✓ Sie regierten für ihn Teile des Reiches, deshalb brauchte er treue Männer. – Richtig. Ein treuer Bischof half dem König, sein Reich zu regieren.
+  - ✗ Sie führten das Heer des Papstes, deshalb wollte er es unter Kontrolle haben. – Bischöfe waren keine Heerführer des Papstes. Sie dienten oft dem König.
+  - ✗ Sie durften allein den Papst wählen, deshalb wollte er sie auf seiner Seite. – Den Papst zu wählen war nicht der Grund. Der König brauchte die Bischöfe zum Regieren.
+- Lösung: Sie regierten für ihn Teile des Reiches, deshalb brauchte er treue Männer.
 - Erklärung: Wer einen Bischof einsetzte, gewann einen Verwalter, einen Berater und Land.
 - Link: [../?via=tutor#bischof-macht](../?via=tutor#bischof-macht)
 
@@ -118,8 +136,8 @@ Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Wo
 
 - Aufgabe: Ordne jedem Begriff die Erklärung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Investitur – Einsetzung eines Bischofs in sein Amt; Kirchenbann – Ausschluss aus der Kirche; Ring und Stab – Zeichen eines Bischofs bei der Einsetzung; Wormser Konkordat – Einigung von Kaiser und Papst
-- Erklärung: Die Begriffe gehören zusammen: Die Investitur geschah mit Ring und Stab, der Bann war die Waffe des Papstes, das Konkordat beendete den Streit.
+- Lösung: Investitur – Einsetzung eines Bischofs in sein Amt; Kirchenbann – Ausschluss aus der Kirche; Ring und Stab – Zeichen eines Bischofs bei der Einsetzung; Wormser Konkordat – Einigung zwischen Kaiser und Papst im Jahr 1122
+- Erklärung: So hängt alles zusammen: Die Investitur geschah mit Ring und Stab. Mit dem Kirchenbann setzte der Papst den König unter Druck. Das Konkordat beendete den Streit.
 - Link: [../?via=tutor#begriffe](../?via=tutor#begriffe)
 
 ### Aufgabe ablauf-streit
@@ -127,7 +145,7 @@ Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Wo
 - Aufgabe: Bring die Ereignisse des Streits in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Der Papst hält fest, dass er Kaiser absetzen darf., 2. Der König erklärt den Papst für abgesetzt., 3. Der Papst schließt den König aus der Kirche aus., 4. Der König bittet in Canossa um Vergebung., 5. Kaiser und Papst einigen sich in Worms.
-- Erklärung: Gregor schrieb 1075, Heinrich setzte ihn 1076 ab und wurde gebannt, 1077 folgte Canossa, 1122 der Kompromiss.
+- Erklärung: Gregor schrieb 1075 seine Forderungen auf. 1076 erklärte Heinrich ihn für abgesetzt und wurde gebannt. Deshalb ging er 1077 nach Canossa. Erst 1122 einigten sich Kaiser und Papst.
 - Link: [../?via=tutor#ablauf-streit](../?via=tutor#ablauf-streit)
 
 ### Aufgabe dictatus-quelle
@@ -135,9 +153,9 @@ Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Wo
 - Aufgabe: Der Papst schrieb 1075: Er darf Kaiser absetzen und Untertanen vom Eid lösen. Was zeigt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Gregor beanspruchte, über dem König zu stehen und ihn bei Ungehorsam zu bestrafen. – Richtig. Wer Eide lösen kann, kann Gehorsam entziehen.
-  - ✗ Gregor beschrieb nur den alten Brauch, den alle Päpste vor ihm gelebt hatten. – Das war eine neue, scharfe Forderung. Darum kam es zum Streit.
-  - ✗ Gregor wollte dem König helfen, seine Bischöfe gegen die Fürsten zu behalten. – Der Papst stellte sich gegen den König, nicht neben ihn.
-- Lösung: Gregor beanspruchte, über dem König zu stehen und ihn bei Ungehorsam zu bestrafen.
-- Erklärung: Eine Quelle zeigt, was ihr Verfasser wollte. Hier ist es Gregors Sicht, nicht die ganze Wahrheit.
+  - ✗ Gregor beschrieb nur, was alle Könige den Päpsten längst erlaubt hatten. – Das war eine neue, scharfe Forderung. Darum kam es zum Streit.
+  - ✓ Gregor wollte über Kaisern und Königen stehen und sie bestrafen können. – Richtig. Wer Eide lösen kann, kann Gehorsam entziehen.
+  - ✗ Gregor wollte dem König helfen, seine Macht über die Fürsten zu behalten. – Der Papst stellte sich gegen den König, nicht neben ihn.
+- Lösung: Gregor wollte über Kaisern und Königen stehen und sie bestrafen können.
+- Erklärung: Eine Quelle zeigt, was ihr Verfasser wollte. Hier liest du Gregors Sicht. Andere sahen das anders.
 - Link: [../?via=tutor#dictatus-quelle](../?via=tutor#dictatus-quelle)

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „König, Papst 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -47,11 +49,13 @@ Der Gang nach Canossa aus der Sicht beider Seiten: Du liest Quellen und urteilst
 
 **Das kannst du nach dieser Seite:** Du erklärst, warum Heinrich IV. nach Canossa ging, und du begründest dein Urteil mit Quellen.
 
-Ende Januar 1077 stand der König drei Tage vor der Burg Canossa in Norditalien. Dort wohnte Papst Gregor VII. Der Papst hatte Heinrich aus der Kirche ausgeschlossen. Warum ging ein König zu Fuß zum Papst?
+Ende Januar 1077 stand der König drei Tage vor der Burg Canossa in Norditalien. Dort hielt sich Papst Gregor VII. auf. Der Papst hatte Heinrich mit dem Kirchenbann aus der Kirche ausgeschlossen. Warum ging ein König zu Fuß zum Papst?
 
 ### Zwei Sichten auf den Streit
 
-**Heinrich** (echter Mensch, nach seinem Brief von 1076, eigene Übersetzung, sinngemäß): Er sei König durch Gottes Ordnung. Der Papst habe kein Recht, ihn abzusetzen. Gregor sei für ihn kein richtiger Papst mehr.
+**Heinrichs Sicht** (sinngemäß nach seinem Brief von 1076, eigene Übersetzung): Er sei König durch Gottes Ordnung. Der Papst habe kein Recht, ihn abzusetzen. Gregor sei für ihn kein richtiger Papst mehr.
+
+Wann und wozu? Siehe Quellenkärtchen.
 
 Quellenkärtchen: Brief Heinrichs IV.:
 - Was? | Ein Brief an Gregor VII. aus Worms.
@@ -61,7 +65,9 @@ Quellenkärtchen: Brief Heinrichs IV.:
 - Warum? | Heinrich wollte Gregor absetzen und seine eigene Herrschaft verteidigen.
 - Überrest oder Tradition? | Überrest: Der Brief ist überliefert. Der Inhalt ist aber seine Sicht.
 
-**Gregor** (echter Mensch, nach seinem Brief an die deutschen Fürsten, 1077, eigene Nacherzählung): Der König habe drei Tage vor dem Tor gestanden, barfuß und in einem Büßergewand, ohne königlichen Prunk. Er habe unter Tränen um Erbarmen gebeten, bis alle Anwesenden Mitleid hatten.
+**Gregors Sicht** (nach seinem Brief an die deutschen Fürsten von 1077, eigene Nacherzählung): Der König habe drei Tage barfuß und in einem Büßergewand vor dem Tor gestanden, ohne königlichen Prunk. Er habe unter Tränen um Erbarmen gebeten, bis alle Anwesenden Mitleid hatten.
+
+Warum schrieb er das? Siehe Quellenkärtchen.
 
 Quellenkärtchen: Brief Gregors VII.:
 - Was? | Ein Brief über den Besuch in Canossa.
@@ -71,15 +77,25 @@ Quellenkärtchen: Brief Gregors VII.:
 - Warum? | Der Papst rechtfertigte sich und zeigte seine Sicht.
 - Überrest oder Tradition? | Überrest: Der Brief ist überliefert. Er zeigt Gregors Sicht.
 
-**Die Fürsten** hatten Heinrich ein Ultimatum gestellt. Sie trafen sich im Oktober 1076 in Tribur. Wenn der Papst ihn nicht bis Februar 1077 vom Bann löste, würden sie einen neuen König wählen. Das war der Grund für Canossa: Heinrich musste den Bann loswerden, sonst verlor er die Krone. Danach ging der Streit weiter: 1080 bannte Gregor ihn erneut.
+**Die Lage der Fürsten:** Viele Fürsten hatten schon länger Streit mit Heinrich. Ein starker König konnte ihre eigene Macht einschränken. Der Bann gab ihnen die Gelegenheit, ihn loszuwerden.
 
-**Darstellung (19. Jahrhundert, eine spätere Sicht):** Im Jahr 1872 sagte der Kanzler Bismarck im Reichstag, man gehe nicht nach Canossa. Seitdem steht der Satz für ein Nachgeben vor einer Macht. Dieser Satz sagt mehr über 1872 als über 1077.
+**Ihre Drohung:** Im Oktober 1076 trafen sie sich in Tribur. Sie stellten ein Ultimatum, also eine letzte Forderung mit Frist: Ist Heinrich im Februar 1077 noch im Bann, wählen sie einen neuen König.
+
+**Heinrichs Ausweg:** Er musste den Bann loswerden, sonst verlor er die Krone. Deshalb ging er nach Canossa. Als Büßer konnte der Papst ihn kaum abweisen, denn ein Priester sollte Reuigen vergeben.
+
+Trotzdem wählten einige Fürsten im März 1077 Rudolf von Rheinfelden zum Gegenkönig. Auch der Streit um die Bischöfe ging weiter. 1080 bannte Gregor Heinrich noch einmal.
+
+**Eine spätere Sicht:** 1872 stritt der deutsche Staat mit der katholischen Kirche. Reichskanzler Bismarck sagte im Parlament, man gehe nicht nach Canossa. Das hieß: Wir geben nicht nach. Der Satz sagt mehr über 1872 als über 1077.
+
+Wer setzte 1077 wen unter Druck?
 
 Interaktiv: Machtdreieck 1077: Der Papst schließt den König aus der Kirche aus. Die Fürsten drohen dem König mit einer Neuwahl. Der König bittet den Papst um Lösung vom Bann.
 
-**Darstellung (um 1115):** Die Miniatur zeigt, wie ein Mönch den Besuch sah, der Mathilde nahestand. Sie entstand lange nach 1077.
+**Darstellung (um 1115):** Die Miniatur, ein gemaltes Bild in einem Buch, zeigt nicht den Papst. Sie zeigt den König, der Abt Hugo und Mathilde von Tuszien um Hilfe bittet. Mathilde gehörte die Burg Canossa. Sie hielt zum Papst. Hugo leitete das Kloster Cluny.
 
 Bild: Buchmalerei aus dem Mittelalter: Ein Herrscher kniet vor einem Abt. Rechts sitzt Mathilde unter einem Rundbogen. Bildunterschrift: Heinrich IV. kniet vor Abt Hugo von Cluny. Rechts sitzt Mathilde von Tuszien. Miniatur in der Vita Mathildis des Donizo, um 1115.
+
+Wie viel kann das Bild über 1077 sagen?
 
 Quellenkärtchen: die Miniatur:
 - Was? | Eine Buchmalerei zu Canossa.
@@ -107,37 +123,39 @@ Quellenkärtchen: die Miniatur:
 
 - Aufgabe `urteil-canossa` (unten)
 
+- Aufgabe `lage-und-gruende` (unten)
+
 ### Aufgabe warum-canossa
 
 - Aufgabe: Warum ging Heinrich IV. nach Canossa?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er musste vom Bann loskommen, sonst hätten ihn die Fürsten ersetzt. – Richtig. Das Ultimatum von Tribur setzte ihm eine Frist.
-  - ✗ Er sah ein, dass der Papst ihn zu Recht absetzen darf, und wollte büßen. – Heinrich selbst bestritt dieses Recht des Papstes. Er büßte aus Berechnung.
-  - ✗ Er wollte dem Papst die Einsetzung der Bischöfe für immer überlassen. – Davon war in Canossa keine Rede. Der Streit ging weiter.
-- Lösung: Er musste vom Bann loskommen, sonst hätten ihn die Fürsten ersetzt.
-- Erklärung: Heinrich stand unter Druck von zwei Seiten: Der Papst hatte ihn gebannt, und die Fürsten wollten ihn ersetzen.
+  - ✗ Er sah ein, dass der Papst ihn absetzen darf, und wollte nun gehorchen. – Er bestritt dieses Recht. Er büßte, um seine Krone zu retten.
+  - ✓ Er musste den Bann loswerden, sonst hätten ihn die Fürsten ersetzt. – Richtig. Das Ultimatum von Tribur setzte ihm eine Frist.
+  - ✗ Er wollte dem Papst die Einsetzung aller Bischöfe für immer überlassen. – Davon war in Canossa keine Rede. Der Streit ging weiter.
+- Lösung: Er musste den Bann loswerden, sonst hätten ihn die Fürsten ersetzt.
+- Erklärung: Der Papst und die Fürsten setzten ihn unter Druck.
 - Link: [../?via=tutor#warum-canossa](../?via=tutor#warum-canossa)
 
 ### Aufgabe miniatur-deuten
 
-- Aufgabe: Die Miniatur entstand um 1115. Was lässt sich daraus über das Bild schließen?
+- Aufgabe: Die Miniatur entstand um 1115. Was bedeutet das für das Bild?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es zeigt, wie jemand aus Mathildes Umfeld Canossa später sah, und nicht, wie es wirklich war. – Richtig. Eine spätere Darstellung zeigt eine Sicht, sie ist kein Foto des Ereignisses.
-  - ✗ Es ist ein Augenzeugenbericht, denn der Maler stand vor dem Tor von Canossa. – Zwischen 1077 und 1115 liegen fast 40 Jahre.
+  - ✗ Es ist ein Augenzeugenbericht, denn der Maler stand mit vor dem Tor. – Zwischen 1077 und 1115 liegen fast 40 Jahre.
   - ✗ Es gibt Heinrichs Sicht wieder, denn er hat das Bild in Auftrag gegeben. – Heinrich war schon tot. Das Buch ehrt Mathilde.
-  - ✗ Es ist eine Fälschung, weil es nach 1077 gemalt wurde. – Spätere Quellen sind keine Fälschungen.
-- Lösung: Es zeigt, wie jemand aus Mathildes Umfeld Canossa später sah, und nicht, wie es wirklich war.
-- Erklärung: Wer wann für wen malt, bestimmt die Sicht. Darum steht es im Quellenkärtchen.
+  - ✗ Es ist eine Fälschung, weil man es erst lange nach 1077 gemalt hat. – Spätere Quellen sind keine Fälschungen.
+  - ✓ Es zeigt, wie jemand aus Mathildes Umfeld Canossa viel später sah. – Richtig. Eine spätere Darstellung zeigt eine Sicht, sie ist kein Foto des Ereignisses.
+- Lösung: Es zeigt, wie jemand aus Mathildes Umfeld Canossa viel später sah.
+- Erklärung: Wer wann für wen malt, bestimmt die Sicht.
 - Link: [../?via=tutor#miniatur-deuten](../?via=tutor#miniatur-deuten)
 
 ### Aufgabe stimmen
 
-- Aufgabe: Wer sagte oder tat was? Ordne zu.
+- Aufgabe: Wozu dienten diese Zeugnisse? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Heinrich (echter Mensch) – Heinrich: Ich bin von Gott eingesetzt (sinngemäß).; Gregor (echter Mensch) – Gregor berichtet: Der König stand drei Tage büßend vor dem Tor.; Die Fürsten – Die Fürsten drohten: Bleibt der Bann, wählen sie einen neuen König.
-- Erklärung: Jede Seite hatte ihr eigenes Ziel. Das erkennst du an dem, was sie sagt oder tut.
+- Lösung: Brief von 1076 – den Empfänger aus seinem Amt drängen; Brief von 1077 – das eigene Handeln vor Dritten rechtfertigen; Miniatur von etwa 1115 – eine Vermittlerin im guten Licht zeigen; Bismarcks Satz von 1872 – in einem neuen Streit Härte ankündigen
+- Erklärung: Jedes Zeugnis hatte ein Ziel. Wer es kennt, liest die Quelle genauer.
 - Link: [../?via=tutor#stimmen](../?via=tutor#stimmen)
 
 ### Aufgabe belege
@@ -145,24 +163,24 @@ Quellenkärtchen: die Miniatur:
 - Aufgabe: Welche Aussagen zeigen, dass Canossa auch für Heinrich ein Erfolg war? Wähle alle passenden.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Papst löste den Bann. – Richtig. Damit war er wieder Mitglied der Kirche.
-  - ✓ Die Fürsten konnten sich nicht mehr auf den Bann berufen. – Richtig. Ihr Ultimatum galt dem Bann. Trotzdem wählten sie im März 1077 mit Rudolf von Rheinfelden einen Gegenkönig.
   - ✗ Der Papst erkannte an, dass er einen König nicht absetzen darf. – Das tat Gregor nicht. Er löste nur den Bann.
+  - ✓ Der Papst löste den Bann. – Richtig. Damit war Heinrich wieder Mitglied der Kirche.
   - ✗ Gregor verzichtete darauf, Bischöfe selbst einzusetzen. – Der Streit um die Bischöfe ging weiter, bis 1122.
+  - ✓ Die Fürsten konnten sich nicht mehr auf den Bann berufen. – Richtig. Ihr Ultimatum galt nur dem Bann.
 - Lösung: Der Papst löste den Bann.; Die Fürsten konnten sich nicht mehr auf den Bann berufen.
-- Erklärung: Der Gang war für Heinrich eine Rettung.
+- Erklärung: Der Gang rettete Heinrich die Krone, auch wenn der Streit weiterging.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Aufgabe canossa-ende
 
-- Aufgabe: Welche Aussage über die Folgen von Canossa ist richtig?
+- Aufgabe: Was geschah nach Canossa?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Heinrichs Problem mit dem Bann war gelöst, der Streit um die Bischöfe nicht. – Richtig. Der Streit endete erst 1122 im Wormser Konkordat.
-  - ✗ Der Papst hatte nun für alle Zeit über den König gesiegt. – Heinrich blieb König und zog später gegen Rom.
-  - ✗ Der König hatte gezeigt, dass er über dem Papst steht. – Er hatte gebüßt und um Gnade gebeten. Das zeigte das Gegenteil.
-  - ✗ Der Bann war gelöst, und die Fürsten gaben ihren Plan auf. – Die Fürsten wählten im März 1077 Rudolf von Rheinfelden zum Gegenkönig.
-- Lösung: Heinrichs Problem mit dem Bann war gelöst, der Streit um die Bischöfe nicht.
+  - ✗ Die Fürsten ließen ihren Plan fallen, doch Gregor bannte Heinrich erneut. – Einige Fürsten wählten im März 1077 Rudolf von Rheinfelden zum Gegenkönig.
+  - ✓ Fürsten wählten einen Gegenkönig, und Gregor bannte Heinrich erneut. – Richtig. Der Streit um die Bischöfe endete erst 1122 im Wormser Konkordat.
+  - ✗ Heinrich gab die Bischöfe auf, und die Fürsten hielten wieder zu ihm. – Der Streit um die Bischöfe ging weiter.
+  - ✗ Gregor erkannte Heinrichs Bischöfe an, und der Streit war beendet. – 1080 bannte Gregor den König noch einmal.
+- Lösung: Fürsten wählten einen Gegenkönig, und Gregor bannte Heinrich erneut.
 - Erklärung: Canossa löste ein Problem, nicht den ganzen Streit.
 - Link: [../?via=tutor#canossa-ende](../?via=tutor#canossa-ende)
 
@@ -171,9 +189,23 @@ Quellenkärtchen: die Miniatur:
 - Aufgabe: Welches Urteil lässt sich mit den Quellen am besten begründen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beide Seiten hatten Gründe, je nachdem, ob man Kirchenrecht oder Königsrecht zum Maßstab nimmt. – Richtig. Gregor sah sich als Richter über den König, Heinrich sich als von Gott eingesetzt. Beide Quellen zeigen nur ihre eigene Sicht.
-  - ✗ Der Papst hatte recht, denn der König kam zu ihm und bat um Gnade. – Heinrich kam wegen des Ultimatums der Fürsten. Das beweist kein Recht des Papstes.
-  - ✗ Der König hatte recht, denn er war von Gott eingesetzt und gesalbt. – Das schrieb Heinrich selbst. Es ist seine Sicht, keine unabhängige Aussage.
-- Lösung: Beide Seiten hatten Gründe, je nachdem, ob man Kirchenrecht oder Königsrecht zum Maßstab nimmt.
-- Erklärung: Gute Urteile nennen Gründe aus Quellen und sagen, wessen Sicht sie zeigen. Eine Frage nach Recht hängt vom Maßstab ab.
+  - ✗ Beide gaben in der Sache nach, denn Heinrich und Gregor verzichteten auf Rechte. – In Canossa wurde der Bann gelöst. Über die Bischöfe stritten beide weiter.
+  - ✓ Beide behielten ihren Anspruch, denn Canossa klärte den Bann, nicht den Streit. – Richtig. Gregor sah sich als Richter, Heinrich als König durch Gott. Die Briefe zeigen jeweils eine Sicht.
+  - ✗ Beide erreichten ihr Ziel, denn die Fürsten gaben danach ihren Widerstand auf. – Einige Fürsten wählten trotzdem einen Gegenkönig.
+- Lösung: Beide behielten ihren Anspruch, denn Canossa klärte den Bann, nicht den Streit.
+- Erklärung: Ein gutes Urteil nennt Gründe und sagt, wessen Sicht die Quellen zeigen.
 - Link: [../?via=tutor#urteil-canossa](../?via=tutor#urteil-canossa)
+
+### Aufgabe lage-und-gruende
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage Anfang 1077 war. Was brachte Heinrich dazu, nach Canossa zu gehen, und was wollten der Papst und die Fürsten?
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Der Papst hatte Heinrich gebannt, weil Heinrich ihn für abgesetzt erklärt hatte. Quelle: [/koenig-und-papst/investiturstreit/#streit](../../../koenig-und-papst/investiturstreit/#streit)
+  - P2 (Inhalt) Die Fürsten wollten einen neuen König wählen, falls der Bann bliebe. Quelle: [/koenig-und-papst/canossa/#sichten](../../../koenig-und-papst/canossa/#sichten)
+  - P3 (Inhalt) Heinrich wollte seine Krone retten und musste dafür den Bann loswerden. Quelle: [/koenig-und-papst/canossa/#sichten](../../../koenig-und-papst/canossa/#sichten)
+  - P4 (Inhalt) Der Papst wollte über dem König stehen. Quelle: [/koenig-und-papst/investiturstreit/#streit](../../../koenig-und-papst/investiturstreit/#streit)
+  - P5 (Form) Ganze Sätze mit Begründungen (weil …, deshalb …).
+- Musterantwort: Heinrich hatte den Papst für abgesetzt erklärt. Deshalb schloss Gregor ihn aus der Kirche aus. Gregor wollte, dass der Papst über dem König steht. Viele Fürsten hatten schon länger Streit mit Heinrich. Der Bann war ihre Gelegenheit: Sie wollten einen neuen König wählen, wenn er im Februar 1077 noch gebannt wäre. Heinrich wollte seine Krone behalten. Weil er dafür den Bann loswerden musste, ging er als Büßer nach Canossa.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-und-gruende](../?via=tutor#lage-und-gruende)
