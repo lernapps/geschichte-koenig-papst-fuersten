@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/mittelalter
+title:
+  de: König, Papst und Fürsten
+  en: King, pope and princes
+intro:
+  de: |
+    Im Heiligen Römischen Reich stritten der König, der Papst und die Fürsten um die Macht. Am Ende waren die Fürsten stark, und sie wählten den König. Du liest alte Quellen, deutest Herrschaftszeichen und urteilst selbst: Wer hatte in Canossa recht? Außerdem fragst du: Wie wurden die Fürsten so stark, und warum wählten am Ende nur noch sieben von ihnen den König?
+  en: |
+    In the Holy Roman Empire the king, the pope and the princes fought over power. In the end the princes were strong, and they chose the king. You read old sources, interpret signs of power and give your own verdict: who was right at Canossa? You also ask: how did the princes become so strong, and why did only seven of them elect the king in the end?
+scope:
+  text:
+    de: |
+      Die App erklärt, wie im Heiligen Römischen Reich König, Papst und Fürsten um die Macht stritten: Königserhebung und Herrschaftszeichen, Investiturstreit und Canossa, dann wie die Fürsten mächtig wurden und wie die Kurfürsten den König wählten.
+    en: |
+      The app explains how king, pope and princes fought for power in the Holy Roman Empire: the making of a king and the signs of power, the Investiture Controversy and Canossa, then how the princes grew strong and how the prince-electors chose the king.
+  out:
+    - { de: Das Lehnswesen im Einzelnen (nur kurz wiederholt), en: The feudal system in detail (only briefly recapped) }
+    - { de: Kreuzzüge, en: The Crusades }
+    - {
+        de: Städte und Alltag im Mittelalter als eigenes Thema,
+        en: Towns and everyday life in the Middle Ages as a topic of their own,
+      }
+    - { de: Die Reformation, en: The Reformation }
+languages: [de, en]
+chapters: [koenig-und-papst, fuersten-werden-maechtig]

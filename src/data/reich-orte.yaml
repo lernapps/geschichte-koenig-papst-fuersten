@@ -1,0 +1,17 @@
+# Orte der Karte des Reiches (eigene Angaben nach Längen- und Breitengraden, Plattkarte der Grundkarte Europa)
+- id: "aachen"
+  name: { "de": "Aachen", "en": "Aachen" }
+  x: 334.8
+  y: 267.4
+- id: "worms"
+  name: { "de": "Worms", "en": "Worms" }
+  x: 379.5
+  y: 300.7
+- id: "frankfurt"
+  name: { "de": "Frankfurt", "en": "Frankfurt" }
+  x: 385.7
+  y: 286.8
+- id: "canossa"
+  name: { "de": "Canossa", "en": "Canossa" }
+  x: 420.4
+  y: 446.6

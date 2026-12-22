@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: König und Papst, en: King and pope }
+summary:
+  de: Wie ein König erhoben wurde und warum der Streit um die Einsetzung der Bischöfe bis nach Canossa führte.
+  en: How a king was raised to the throne and why the quarrel over appointing bishops led to Canossa.
+pages: [ueberblick, koenigserhebung, investiturstreit, canossa]
