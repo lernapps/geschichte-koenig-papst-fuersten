@@ -28,7 +28,7 @@ blocks:
 
             Ein **Bischof** leitete die Kirche in seinem Gebiet. Zugleich herrschte er über Land und Burgen. Wer ihn in sein Amt einsetzte, hatte deshalb viel Macht. Diese Einsetzung heißt **Investitur**.
 
-            Bischöfe waren **Geistliche**, also Männer im Dienst der Kirche. Wer wollte sie einsetzen? Das Machtdreieck zeigt es.
+            Bischöfe waren **Geistliche**, also Männer im Dienst der Kirche. Wer wollte sie einsetzen, also ernennen? Das Machtdreieck zeigt es. Darin steht auch „bannen“: Das heißt, jemanden aus der Kirche auszuschließen.
           en: |
             **What you can do after this page:** You explain what king and pope quarrelled about in the Investiture Controversy and why Henry IV finally went to Canossa.
 
@@ -36,7 +36,7 @@ blocks:
 
             A **bishop** led the church in his region. At the same time he ruled over land and castles. So whoever appointed him to his office had a lot of power. This appointing is called **investiture**.
 
-            Bishops were **clergy**, that is, men in the service of the church. Who wanted to appoint them? The triangle of power shows it.
+            Bishops were **clergy**, that is, men in the service of the church. Who wanted to appoint them? The triangle of power shows it. It also says “excommunicate”: that means shutting someone out of the church.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -72,7 +72,7 @@ blocks:
                 de: den Papst
                 en: the pope
             - id: bischoefe
-              art: versammlung
+              art: amt
               platz: unten-rechts
               name:
                 de: Bischöfe
@@ -142,8 +142,8 @@ blocks:
               de: Kirche
               en: Church
             versammlung:
-              de: Bischöfe
-              en: Bishops
+              de: Fürsten
+              en: Princes
             herrscher:
               de: König
               en: King
@@ -210,9 +210,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wer schrieb das, wann und wozu?
+            Wer schrieb das, wann und wozu? Das steht im Quellenkärtchen.
           en: |
-            Who wrote this, when and why?
+            Who wrote this, when and why? The source card tells you.
       - type: table
         caption:
           de: "Quellenkärtchen: Dictatus papae"
@@ -255,8 +255,8 @@ blocks:
           de: Kirchenbann
           en: Excommunication
         explanation:
-          de: Der Ausschluss aus der Kirche. Wer im Bann war, durfte nicht mehr an den Sakramenten teilnehmen.
-          en: Being shut out of the church. Whoever was banned could no longer take part in the sacraments.
+          de: Der Ausschluss aus der Kirche. Wer im Bann war, durfte an den heiligen Handlungen der Kirche, etwa der Kommunion, nicht mehr teilnehmen.
+          en: Being shut out of the church. Whoever was banned could no longer take part in the holy rites of the church, such as communion.
   - type: section
     id: ende
     title:
@@ -266,13 +266,13 @@ blocks:
       - type: text
         text:
           de: |
-            Der Streit dauerte fast 50 Jahre. Keine Seite konnte die andere ganz besiegen.
+            Der Streit dauerte fast 50 Jahre. 1077 bat Heinrich in Canossa den Papst um Vergebung (nächste Seite). Doch keine Seite konnte die andere ganz besiegen.
 
             1122 regierten ein neuer Kaiser und ein neuer Papst. Sie einigten sich in Worms. Diese Einigung heißt **Wormser Konkordat**.
 
             Die Lösung trennte zwei Dinge. Der Kaiser gab die Investitur mit Ring und Stab auf, denn das geistliche Amt sollte Sache der Kirche sein. Den Bischof wählten nun Geistliche seiner Kirche. Der Kaiser durfte bei dieser Wahl mitreden. Außerdem gab er dem Bischof Land und Rechte, denn er brauchte ihn weiterhin zum Regieren.
           en: |
-            The quarrel lasted almost 50 years. Neither side could defeat the other completely.
+            The quarrel lasted almost 50 years. In 1077 Henry asked the pope for forgiveness at Canossa (next page). But neither side could defeat the other completely.
 
             In 1122 there was a new emperor and a new pope. They came to an agreement in Worms. It is called the **Concordat of Worms**.
 

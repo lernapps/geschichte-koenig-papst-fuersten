@@ -65,7 +65,6 @@ blocks:
                 - boehmen
               orte:
                 - frankfurt
-                - aachen
               satz:
                 de: "1356: Die sieben Kurfürstentümer: Mainz, Köln, Trier, die Pfalz, Sachsen, Brandenburg und Böhmen. Gewählt wird in Frankfurt."
                 en: "1356: The seven electorates: Mainz, Cologne, Trier, the Palatinate, Saxony, Brandenburg and Bohemia. The election is held in Frankfurt."
@@ -97,8 +96,8 @@ blocks:
               de: Schematische Karte der Kurfürstentümer.
               en: Sketch map of the electorates.
         nojs:
-          de: "Schematische Karte der sieben Kurfürstentümer von 1356: Mainz, Köln, Trier, Pfalz, Sachsen, Brandenburg und Böhmen. Orte: Frankfurt (Wahl) und Aachen."
-          en: "Sketch map of the seven electorates of 1356: Mainz, Cologne, Trier, Palatinate, Saxony, Brandenburg and Bohemia. Places: Frankfurt (election) and Aachen."
+          de: "Schematische Karte der sieben Kurfürstentümer von 1356: Mainz, Köln, Trier, Pfalz, Sachsen, Brandenburg und Böhmen. Ort: Frankfurt (Wahl)."
+          en: "Sketch map of the seven electorates of 1356: Mainz, Cologne, Trier, Palatinate, Saxony, Brandenburg and Bohemia. Place: Frankfurt (election)."
   - type: section
     id: regeln
     title:
@@ -189,9 +188,9 @@ blocks:
       - type: text
         text:
           de: |
-            Was bedeutete das für König, Papst und Fürsten? Das zeigt das **Machtdreieck**.
+            Was bedeutete das für König, Papst und Fürsten? Das zeigt das **Machtdreieck**. Durchgestrichen ist, was nicht mehr gilt.
           en: |
-            What did this mean for king, pope and princes? The **triangle of power** shows it.
+            What did this mean for king, pope and princes? The **triangle of power** shows it. What no longer holds is crossed out.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -255,7 +254,7 @@ blocks:
           verben:
             - id: waehlt
               text:
-                de: wählt
+                de: wählen
                 en: elect
               mehr:
                 de: wählen
@@ -290,8 +289,8 @@ blocks:
               de: Kirche
               en: Church
             versammlung:
-              de: Kurfürsten
-              en: Prince-electors
+              de: Fürsten
+              en: Princes
             herrscher:
               de: König
               en: King
@@ -535,9 +534,9 @@ blocks:
       - type: text
         text:
           de: |
-            Dass die Fürsten ihre Länder selbst regierten, prägte Deutschland lange. Noch heute ist es **föderal**: Die Bundesländer haben eigene Rechte, und der Bund teilt sich die Macht mit ihnen.
+            Dass die Fürsten ihre Länder selbst regierten, prägte Deutschland lange. Noch heute ist es **föderal**: Die Bundesländer haben eigene Rechte, Parlamente und Regierungen und entscheiden manches selbst, zum Beispiel über Schulen. Der Bund teilt sich die Macht mit ihnen.
           en: |
-            That the princes governed their lands themselves shaped Germany for a long time. It is still **federal** today: the states have rights of their own, and the federation shares power with them.
+            That the princes governed their lands themselves shaped Germany for a long time. It is still **federal** today: the states have rights, parliaments and governments of their own and decide some things themselves, for example about schools. The federation shares power with them.
       - type: definition
         term:
           de: Föderalismus

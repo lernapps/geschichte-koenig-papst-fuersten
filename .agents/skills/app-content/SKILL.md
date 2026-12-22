@@ -83,6 +83,12 @@ the epic's `vorgaben` branch with origin in the file header: `ZeitstrahlAnzeige`
 Europa in `src/data/europa-grundkarte.yaml`), `SchaubildAnzeige` (G-03, Machtdreieck). Each has a `nojs` text. Every
 image has `alt`, caption, author, licence.
 
+## Components (one line each: name, introduced on, operation, terms, labels)
+
+- G-01 Zeitstrahl: introduced `koenig-und-papst/ueberblick`; display only; terms Zeitstrahl, Epoche, Ausschnitt; labels "Maßstab: Epochen", "Ausschnitt", "Eingetragen:", "Davor schon eingetragen:", epoch names Urgeschichte, Antike, Mittelalter, Neuzeit.
+- G-02 Karte: introduced `fuersten-werden-maechtig/fuerstenmacht`; display only, one stage per map (no switcher: it marks all areas as "neu"); terms Karte, Schema, Gebiete; labels "Gebiete:", "Orte:", stage name "um 1100" / "um 1250" / "1356"; show only places the page names.
+- G-03 Machtdreieck: introduced `koenig-und-papst/koenigserhebung`; display only; terms Machtdreieck, König, Papst, Fürsten; titles "Machtdreieck: <Stand>", "Die Pfeile als Sätze:"; colours by `art`: herrscher = König, amt = Kirche (also bishops), versammlung = Fürsten (also Kurfürsten); legend words König, Kirche, Fürsten; with a plural box the verb `text` is plural.
+
 ## Sources
 
 Read: de.wikipedia.org (Goldene Bulle, Investiturstreit, Reichskleinodien, Dictatus papae, 2026-12-18). Not opened
@@ -100,5 +106,6 @@ Primary texts (Brief Gregors VII., Dictatus papae, Goldene Bulle) only as own pa
 ## Rules learned from mistakes
 
 - `ordering`: no digit in any option, not even in brackets; numbers go to feedback and solution.
+- Introduce a component with a short scene at its first use only; later pages name just the task. Explain every verb, mark and trap on the page before it is used.
 - A glossary term is defined once per app; a `text` with ": " or ", " in a flow map gets double quotes.
 - No class level in any text, title, description or README.

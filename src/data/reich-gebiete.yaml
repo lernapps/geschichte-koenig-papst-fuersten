@@ -40,8 +40,8 @@
   kuerzel: "M"
   muster: 6
   pfad: "M370.4 287.1L390.0 284.2L401.8 295.8L394.0 298.7L382.2 291.4L372.4 291.4Z"
-  x: 385.1
-  y: 291.4
+  x: 370.0
+  y: 283.0
 - id: "koeln"
   name: { "de": "Köln", "en": "Cologne" }
   kuerzel: "K"

@@ -23,7 +23,7 @@ blocks:
 
         - *Ich kann das Lehnswesen erklären: wer wem Land gab und wer dafür Treue und Dienste schuldete.* Der König konnte sein großes Reich nicht allein regieren. Deshalb gab er Adligen Land als **Lehen**, also als geliehenes Gut. Dafür schworen sie ihm Treue und halfen ihm, zum Beispiel im Krieg.
 
-        Wann geschah, worum es hier geht? Das zeigt der Zeitstrahl.
+        Wann geschah, worum es hier geht? Das zeigt der Zeitstrahl. Was die Goldene Bulle ist, erfährst du später in diesem Kapitel.
       en: |
         **Key question: How did the princes become so strong, and why did only seven of them elect the king in the end?**
 
@@ -33,7 +33,7 @@ blocks:
 
         - *I can explain feudalism: who gave land to whom and who owed loyalty and service for it.* The king could not rule his large empire alone. So he gave nobles land as a **fief**, that is, as land on loan. In return they swore loyalty to him and helped him, for example in war.
 
-        When did the things in this chapter happen? The timeline shows it.
+        When did the things in this chapter happen? The timeline shows it. You will learn what the Golden Bull is later in this chapter.
   - type: vue-component
     component: ZeitstrahlAnzeige
     props:

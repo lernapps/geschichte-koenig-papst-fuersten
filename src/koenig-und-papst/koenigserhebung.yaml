@@ -27,12 +27,16 @@ blocks:
             Im Reich gab es drei Kräfte. Der **König** herrschte. Die **Fürsten** waren mächtige Adlige mit eigenem Land. Der König gab ihnen auch Land als **Lehen**, also nur geliehen. Dafür schworen sie ihm Treue. Der **Papst** war das Oberhaupt der Kirche in Rom.
 
             Zusammen bilden die drei das **Machtdreieck**. Es zeigt: Wer gibt wem etwas? Es verändert sich von Seite zu Seite. Zuerst geht es darum: Wer stützt den König?
+
+            Jeder hat im Schaubild einen Kasten in eigener Farbe. Jeder Pfeil steht darunter als Satz, auf breiten Bildschirmen auch im Bild. Anklicken musst du nichts.
           en: |
             **What you can do after this page:** You explain how someone became king in the Middle Ages. You also explain how anointing, crown and other signs were meant to show: this king is allowed to rule.
 
             There were three forces in the empire. The **king** ruled. The **princes** were powerful nobles with land of their own. The king also gave them land as a **fief**, that is, only on loan. In return they swore loyalty to him. The **pope** was the head of the church in Rome.
 
             Together the three form the **triangle of power**. It shows: who gives what to whom? It changes from page to page. First the question is: who supports the king?
+
+            In the diagram each has a box in its own colour. Each arrow is written below as a sentence, on wide screens also in the picture. There is nothing to click.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -96,7 +100,7 @@ blocks:
           verben:
             - id: waehlt
               text:
-                de: wählt
+                de: wählen
                 en: elect
               mehr:
                 de: wählen

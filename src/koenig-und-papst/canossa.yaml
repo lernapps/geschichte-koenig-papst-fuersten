@@ -126,7 +126,7 @@ blocks:
 
             **Ihre Drohung:** Im Oktober 1076 trafen sie sich in Tribur. Sie stellten ein Ultimatum, also eine letzte Forderung mit Frist: Ist Heinrich im Februar 1077 noch im Bann, wählen sie einen neuen König.
 
-            **Heinrichs Ausweg:** Er musste den Bann loswerden, sonst verlor er die Krone. Deshalb ging er nach Canossa. Als Büßer konnte der Papst ihn kaum abweisen, denn ein Priester sollte Reuigen vergeben.
+            **Heinrichs Ausweg:** Er musste den Bann loswerden, sonst verlor er die Krone. Deshalb ging er nach Canossa. Als Büßer konnte der Papst ihn kaum abweisen, denn ein Priester sollte Reuigen vergeben. Gregor löste den Bann.
 
             Trotzdem wählten einige Fürsten im März 1077 Rudolf von Rheinfelden zum Gegenkönig. Auch der Streit um die Bischöfe ging weiter. 1080 bannte Gregor Heinrich noch einmal.
           en: |
@@ -134,7 +134,7 @@ blocks:
 
             **Their threat:** In October 1076 they met in Tribur. They set an ultimatum, a last demand with a deadline: if Henry was still excommunicated in February 1077, they would elect a new king.
 
-            **Henry's way out:** He had to get rid of the ban, or he would lose the crown. That is why he went to Canossa. The pope could hardly turn away a penitent, because a priest was supposed to forgive those who repent.
+            **Henry's way out:** He had to get rid of the ban, or he would lose the crown. That is why he went to Canossa. The pope could hardly turn away a penitent, because a priest was supposed to forgive those who repent. Gregory lifted the ban.
 
             Still, in March 1077 some princes elected Rudolf of Rheinfelden as rival king. The quarrel over the bishops also went on. In 1080 Gregory excommunicated Henry again.
       - type: text
@@ -142,11 +142,11 @@ blocks:
           de: |
             **Eine spätere Sicht:** 1872 stritt der deutsche Staat mit der katholischen Kirche. Reichskanzler Bismarck sagte im Parlament, man gehe nicht nach Canossa. Das hieß: Wir geben nicht nach. Der Satz sagt mehr über 1872 als über 1077.
 
-            Wer setzte 1077 wen unter Druck?
+            Wer setzte 1077 wen unter Druck? Das zeigt das Machtdreieck.
           en: |
             **A later view:** In 1872 the German state quarrelled with the Catholic church. Chancellor Bismarck said in parliament that they would not go to Canossa. This meant: we will not give in. The phrase says more about 1872 than about 1077.
 
-            Who put pressure on whom in 1077?
+            Who put pressure on whom in 1077? The triangle of power shows it.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -217,8 +217,8 @@ blocks:
                 en: excommunicate
             - id: droht
               text:
-                de: bedroht
-                en: threatens
+                de: bedrohen
+                en: threaten
               mehr:
                 de: bedrohen
                 en: threaten
@@ -263,9 +263,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Darstellung (um 1115):** Die Miniatur, ein gemaltes Bild in einem Buch, zeigt nicht den Papst. Sie zeigt den König, der Abt Hugo und Mathilde von Tuszien um Hilfe bittet. Mathilde gehörte die Burg Canossa. Sie hielt zum Papst. Hugo leitete das Kloster Cluny.
+            **Darstellung (um 1115):** Die Miniatur, ein gemaltes Bild in einem Buch, zeigt nicht den Papst. Sie zeigt den König, der Abt Hugo und Mathilde von Tuszien um Hilfe bittet. Gefälscht ist ein späteres Bild deshalb nicht: Es zeigt, wie man damals auf Canossa blickte. Mathilde gehörte die Burg Canossa. Sie hielt zum Papst. Hugo leitete das Kloster Cluny.
           en: |
-            **Representation (about 1115):** The miniature, a painted picture in a book, does not show the pope. It shows the king asking Abbot Hugh and Matilda of Tuscany for help. The castle of Canossa belonged to Matilda. She sided with the pope. Hugh was head of the monastery of Cluny.
+            **Representation (about 1115):** The miniature, a painted picture in a book, does not show the pope. It shows the king asking Abbot Hugh and Matilda of Tuscany for help. A later picture is not a forgery for that reason: it shows how people then looked back on Canossa. The castle of Canossa belonged to Matilda. She sided with the pope. Hugh was head of the monastery of Cluny.
       - type: figure
         image: images/vita-mathildis-canossa.jpg
         alt:
