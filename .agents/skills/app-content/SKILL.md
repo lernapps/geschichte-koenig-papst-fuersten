@@ -39,7 +39,8 @@ repetition. A content page uses the section ids `einstieg`, then topic sections,
 `kurfuersten` also with `heute` (Gegenwartsbezug: Föderalismus). Each page has at least four exercises of mixed kinds,
 a source has its card (table), a figure per page. Max 350 words of reading text per page.
 
-Leitfrage of the explainer: "Wer bestimmt im Reich: der König, der Papst oder die Fürsten?" Chapter 1 asks: "Wer hatte
+Chapter 2 asks: "Wie wurden die Fürsten so stark, und warum wählten am Ende nur noch sieben von ihnen den König?"
+Leitfrage of the explainer: "Wer bestimmte im Reich: der König, der Papst oder die Fürsten?" Chapter 1 asks: "Wer hatte
 in Canossa recht?"
 
 Built pages: `src/koenig-und-papst/` (`ueberblick` recap with G-01, `koenigserhebung`, `investiturstreit`, `canossa`),
@@ -48,6 +49,15 @@ G-03 Machtdreieck with its own stand: Anfang, Streit um die Bischöfe, Canossa 1
 Bulle. Data: `src/data/europa-grundkarte.yaml`, `reich-gebiete.yaml` (schematic polygons from lon/lat, x = (lon + 11) * 19.6,
 y = (60 - lat) * 29), `reich-orte.yaml`. G-03 verbs beyond the fixed list are given only as `verben` texts in each block
 (belehnt, kroent, bannt, will-einsetzen, droht, bittet, begrenzt, bestaetigt). Every table of a source is a Quellenkärtchen.
+
+## Language and order (Nachtrag 6)
+
+Good plain German after Wolf Schneider, English the same: one thought per paragraph, say how statements connect, show
+the motives of king, pope, princes and towns. Before every table, map and diagram one sentence says which question it
+answers. "Darstellung" only next to a source. Each chapter's last page (`canossa`, `kurfuersten`) ends with an open
+task with model answer (situation and motives). `src/app.yaml` and every page have a `scope` in own words; the tutor
+judges open answers by it. The app does not shuffle single or multiple choice: put the right option at changing places.
+G-03 builds `{von} {verb} {nach}.`, so a verb text must stand directly before its object. G-01 has `texte.ausschnitt`.
 
 ## Terminology
 

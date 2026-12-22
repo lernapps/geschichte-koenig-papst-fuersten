@@ -3,24 +3,37 @@ title:
   de: Das brauchst du hier
   en: What you need here
 description:
-  de: Eine kurze Wiederholung zum Lehnswesen, dazu der Zeitstrahl und die Leitfrage des Kapitels.
-  en: A short reminder about feudalism, plus the timeline and the key question of the chapter.
+  de: "Hier liest du die Leitfrage des Kapitels, wiederholst das Lehnswesen und siehst am Zeitstrahl, wann alles geschah."
+  en: "Here you read the key question of the chapter, go over feudalism again and see on the timeline when it all happened."
 recap: [geschichte/lehnswesen]
+scope:
+  de: |
+    Die Seite stellt die Leitfrage des Kapitels, wiederholt das Lehnswesen (der König gibt Adligen Land als Lehen, sie schulden Treue und Hilfe) und ordnet das Kapitel auf dem Zeitstrahl ein.
+  en: |
+    The page asks the key question of the chapter, goes over feudalism (the king gives nobles land as a fief, they owe loyalty and help) and places the chapter on the timeline.
 blocks:
   - type: text
     text:
       de: |
-        **Leitfrage: Warum wurden am Ende die Fürsten so stark, dass sie den König wählten?**
+        **Leitfrage: Wie wurden die Fürsten so stark, und warum wählten am Ende nur noch sieben von ihnen den König?**
 
-        Kannst du das schon? Wenn nicht, lies hier kurz nach.
+        In diesem Kapitel geht es um die großen Adligen im Reich, die **Fürsten**. Du siehst, warum sie immer mehr Macht bekamen und wie einige von ihnen den König wählten.
 
-        - *Ich kann das Lehnswesen erklären: wer wem Land gab und wer dafür Treue und Dienste schuldete.* Der König gab Land als **Lehen** an Adlige. Sie schworen ihm Treue und dienten ihm, zum Beispiel im Krieg. Die großen Adligen nennt man **Fürsten**.
+        Dafür musst du das Lehnswesen kennen. Kannst du das schon? Wenn nicht, lies hier kurz nach.
+
+        - *Ich kann das Lehnswesen erklären: wer wem Land gab und wer dafür Treue und Dienste schuldete.* Der König konnte sein großes Reich nicht allein regieren. Deshalb gab er Adligen Land als **Lehen**, also als geliehenes Gut. Dafür schworen sie ihm Treue und halfen ihm, zum Beispiel im Krieg.
+
+        Wann geschah, worum es hier geht? Das zeigt der Zeitstrahl.
       en: |
-        **Key question: Why did the princes become so strong in the end that they elected the king?**
+        **Key question: How did the princes become so strong, and why did only seven of them elect the king in the end?**
 
-        Can you do this already? If not, read it here.
+        This chapter is about the great nobles in the empire, the **princes**. You see why they gained more and more power and how some of them elected the king.
 
-        - *I can explain feudalism: who gave land to whom and who owed loyalty and service for it.* The king gave land as a **fief** to nobles. They swore loyalty to him and served him, for example in war. The great nobles are called **princes**.
+        For this you need to know feudalism. Do you know it already? If not, read it here.
+
+        - *I can explain feudalism: who gave land to whom and who owed loyalty and service for it.* The king could not rule his large empire alone. So he gave nobles land as a **fief**, that is, as land on loan. In return they swore loyalty to him and helped him, for example in war.
+
+        When did the things in this chapter happen? The timeline shows it.
   - type: vue-component
     component: ZeitstrahlAnzeige
     props:
@@ -29,14 +42,14 @@ blocks:
       frueher:
         - { name: { de: Canossa, en: Canossa }, jahr: 1077 }
       ereignisse:
-        - { name: { de: Privilegien für die Fürsten, en: "Privileges for the princes" }, jahr: 1220 }
+        - { name: { de: Rechte für die Fürsten, en: "Rights for the princes" }, jahr: 1220 }
         - { name: { de: Goldene Bulle, en: Golden Bull }, jahr: 1356 }
       texte:
         massstab: { de: "Maßstab: Epochen", en: "Scale: periods" }
         kaestchen: { de: "", en: "" }
         satz:
-          de: "Zeitstrahl: Dieses Kapitel liegt im Mittelalter von 1122 bis 1356. Eingetragen sind die Privilegien für die Fürsten um 1220 und die Goldene Bulle 1356. Davor liegt Canossa im Jahr 1077."
-          en: "Timeline: This chapter lies in the Middle Ages from 1122 to 1356. Marked are the privileges for the princes about 1220 and the Golden Bull in 1356. Before them comes Canossa in 1077."
+          de: "Zeitstrahl: Dieses Kapitel liegt im Mittelalter von 1122 bis 1356. Eingetragen sind die Rechte für die Fürsten um 1220 und die Goldene Bulle 1356. Davor liegt Canossa im Jahr 1077."
+          en: "Timeline: This chapter lies in the Middle Ages from 1122 to 1356. Marked are the rights for the princes about 1220 and the Golden Bull in 1356. Before them comes Canossa in 1077."
         ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
         antike: { de: "Antike", en: "Ancient times" }
         mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -47,6 +60,7 @@ blocks:
         vChr: { de: "v. Chr.", en: "BC" }
         ereignisse: { de: "Eingetragen:", en: "Marked:" }
         davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        ausschnitt: { de: Ausschnitt, en: Close-up }
     nojs:
-      de: "Zeitstrahl mit vier Epochen. Das Kapitel liegt im Mittelalter von 1122 bis 1356. Eingetragen: um 1220 Privilegien für die Fürsten, 1356 Goldene Bulle. Davor: 1077 Canossa."
-      en: "Timeline with four periods. The chapter lies in the Middle Ages from 1122 to 1356. Marked: about 1220 privileges for the princes, 1356 Golden Bull. Before: 1077 Canossa."
+      de: "Zeitstrahl mit vier Epochen. Das Kapitel liegt im Mittelalter von 1122 bis 1356. Eingetragen: um 1220 Rechte für die Fürsten, 1356 Goldene Bulle. Davor: 1077 Canossa."
+      en: "Timeline with four periods. The chapter lies in the Middle Ages from 1122 to 1356. Marked: about 1220 rights for the princes, 1356 Golden Bull. Before: 1077 Canossa."

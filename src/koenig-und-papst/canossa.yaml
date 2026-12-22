@@ -7,6 +7,11 @@ description:
   en: "The walk to Canossa from both sides: you read sources and give a reasoned verdict."
 competencies:
   - investiturstreit
+scope:
+  de: |
+    Die Seite fragt, wer in Canossa recht hatte. Heinrich IV. schrieb 1076, er sei König durch Gottes Ordnung, der Papst dürfe ihn nicht absetzen. Gregor VII. berichtete 1077 den Fürsten, der König habe drei Tage barfuß im Büßergewand vor dem Tor gestanden. Viele Fürsten hatten schon länger Streit mit Heinrich und drohten 1076 in Tribur, einen neuen König zu wählen, wenn er im Februar 1077 noch gebannt sei. Heinrich büßte, um die Krone zu retten. Der Papst löste den Bann. Trotzdem wählten Fürsten im März 1077 Rudolf von Rheinfelden zum Gegenkönig, und 1080 bannte Gregor den König erneut. Die Miniatur der Vita Mathildis (um 1115) zeigt eine spätere Sicht. Bismarcks Satz von 1872 sagt mehr über 1872.
+  en: |
+    The page asks who was right at Canossa. In 1076 Henry IV wrote that he was king by God's order and the pope could not depose him. In 1077 Gregory VII told the princes that the king had stood three days barefoot in a penitent's robe at the gate. Many princes had long quarrelled with Henry and threatened in Tribur in 1076 to elect a new king if he was still excommunicated in February 1077. Henry did penance to save his crown. The pope lifted the ban. Still, in March 1077 princes elected Rudolf of Rheinfelden as rival king, and in 1080 Gregory excommunicated the king again. The miniature of the Vita Mathildis (about 1115) shows a later view. Bismarck's phrase of 1872 says more about 1872.
 blocks:
   - type: section
     id: einstieg
@@ -16,24 +21,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Leitfrage: Wer hatte in Canossa recht?**
-
+          de: |
+            **Leitfrage: Wer hatte in Canossa recht?**
 
             **Das kannst du nach dieser Seite:** Du erklärst, warum Heinrich IV. nach Canossa ging, und du begründest dein Urteil mit Quellen.
 
-
-            Ende Januar 1077 stand der König drei Tage vor der Burg Canossa in Norditalien. Dort wohnte Papst Gregor VII. Der Papst hatte Heinrich aus der Kirche ausgeschlossen. Warum ging ein König zu Fuß zum Papst?
-
-            "
-          en: "**Key question: Who was right at Canossa?**
-
+            Ende Januar 1077 stand der König drei Tage vor der Burg Canossa in Norditalien. Dort hielt sich Papst Gregor VII. auf. Der Papst hatte Heinrich mit dem Kirchenbann aus der Kirche ausgeschlossen. Warum ging ein König zu Fuß zum Papst?
+          en: |
+            **Key question: Who was right at Canossa?**
 
             **What you can do after this page:** You explain why Henry IV went to Canossa, and you back up your verdict with sources.
 
-
-            At the end of January 1077 the king stood for three days in front of the castle of Canossa in northern Italy. Pope Gregory VII was staying there. The pope had shut Henry out of the church. Why did a king go to the pope on foot?
-
-            "
+            At the end of January 1077 the king stood for three days in front of the castle of Canossa in northern Italy. Pope Gregory VII was staying there. The pope had shut Henry out of the church by excommunication. Why did a king go to the pope on foot?
   - type: section
     id: sichten
     title:
@@ -42,14 +41,14 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "**Heinrich** (echter Mensch, nach seinem Brief von 1076, eigene Übersetzung, sinngemäß): Er sei König durch Gottes Ordnung. Der Papst habe kein Recht, ihn abzusetzen. Gregor sei für ihn kein richtiger Papst mehr.
+          de: |
+            **Heinrichs Sicht** (sinngemäß nach seinem Brief von 1076, eigene Übersetzung): Er sei König durch Gottes Ordnung. Der Papst habe kein Recht, ihn abzusetzen. Gregor sei für ihn kein richtiger Papst mehr.
 
-            "
-          en:
-            "**Henry** (real person, after his letter of 1076, own translation in my own words): He was king by God's order. The pope had no right to depose him. For him Gregory was no true pope any more.
+            Wann und wozu? Siehe Quellenkärtchen.
+          en: |
+            **Henry's view** (the sense of his letter of 1076, own translation): He was king by God's order. The pope had no right to depose him. For him Gregory was no true pope any more.
 
-            "
+            When and why? See the source card.
       - type: table
         caption:
           de: "Quellenkärtchen: Brief Heinrichs IV."
@@ -82,14 +81,14 @@ blocks:
               en: "Remains: the letter has survived. But its content is his view."
       - type: text
         text:
-          de:
-            "**Gregor** (echter Mensch, nach seinem Brief an die deutschen Fürsten, 1077, eigene Nacherzählung): Der König habe drei Tage vor dem Tor gestanden, barfuß und in einem Büßergewand, ohne königlichen Prunk. Er habe unter Tränen um Erbarmen gebeten, bis alle Anwesenden Mitleid hatten.
+          de: |
+            **Gregors Sicht** (nach seinem Brief an die deutschen Fürsten von 1077, eigene Nacherzählung): Der König habe drei Tage barfuß und in einem Büßergewand vor dem Tor gestanden, ohne königlichen Prunk. Er habe unter Tränen um Erbarmen gebeten, bis alle Anwesenden Mitleid hatten.
 
-            "
-          en:
-            "**Gregory** (real person, after his letter to the German princes, 1077, own retelling): The king had stood three days in front of the gate, barefoot and in a penitent's robe, without royal splendour. He had begged for mercy in tears until all who were there felt pity.
+            Warum schrieb er das? Siehe Quellenkärtchen.
+          en: |
+            **Gregory's view** (after his letter to the German princes of 1077, own retelling): The king had stood three days in front of the gate, barefoot and in a penitent's robe, without royal splendour. He had begged for mercy in tears until all who were there felt pity.
 
-            "
+            Why did he write this? See the source card.
       - type: table
         caption:
           de: "Quellenkärtchen: Brief Gregors VII."
@@ -122,24 +121,32 @@ blocks:
               en: "Remains: the letter has survived. It shows Gregory's view."
       - type: text
         text:
-          de:
-            "**Die Fürsten** hatten Heinrich ein Ultimatum gestellt. Sie trafen sich im Oktober 1076 in Tribur. Wenn der Papst ihn nicht bis Februar 1077 vom Bann löste, würden sie einen neuen König wählen. Das war der Grund für Canossa: Heinrich musste den Bann loswerden, sonst verlor er die Krone. Danach ging der Streit weiter: 1080 bannte Gregor ihn erneut.
+          de: |
+            **Die Lage der Fürsten:** Viele Fürsten hatten schon länger Streit mit Heinrich. Ein starker König konnte ihre eigene Macht einschränken. Der Bann gab ihnen die Gelegenheit, ihn loszuwerden.
 
-            "
-          en:
-            "**The princes** had given Henry an ultimatum. They met in Tribur in October 1076. If the pope did not free him from the ban by February 1077, they would elect a new king. That was the reason for Canossa: Henry had to get rid of the ban, or he would lose the crown. The quarrel went on: in 1080 Gregory banned him again.
+            **Ihre Drohung:** Im Oktober 1076 trafen sie sich in Tribur. Sie stellten ein Ultimatum, also eine letzte Forderung mit Frist: Ist Heinrich im Februar 1077 noch im Bann, wählen sie einen neuen König.
 
-            "
+            **Heinrichs Ausweg:** Er musste den Bann loswerden, sonst verlor er die Krone. Deshalb ging er nach Canossa. Als Büßer konnte der Papst ihn kaum abweisen, denn ein Priester sollte Reuigen vergeben.
+
+            Trotzdem wählten einige Fürsten im März 1077 Rudolf von Rheinfelden zum Gegenkönig. Auch der Streit um die Bischöfe ging weiter. 1080 bannte Gregor Heinrich noch einmal.
+          en: |
+            **The situation of the princes:** Many princes had been quarrelling with Henry for some time. A strong king could limit their own power. The excommunication gave them the chance to get rid of him.
+
+            **Their threat:** In October 1076 they met in Tribur. They set an ultimatum, a last demand with a deadline: if Henry was still excommunicated in February 1077, they would elect a new king.
+
+            **Henry's way out:** He had to get rid of the ban, or he would lose the crown. That is why he went to Canossa. The pope could hardly turn away a penitent, because a priest was supposed to forgive those who repent.
+
+            Still, in March 1077 some princes elected Rudolf of Rheinfelden as rival king. The quarrel over the bishops also went on. In 1080 Gregory excommunicated Henry again.
       - type: text
         text:
-          de:
-            "**Darstellung (19. Jahrhundert, eine spätere Sicht):** Im Jahr 1872 sagte der Kanzler Bismarck im Reichstag, man gehe nicht nach Canossa. Seitdem steht der Satz für ein Nachgeben vor einer Macht. Dieser Satz sagt mehr über 1872 als über 1077.
+          de: |
+            **Eine spätere Sicht:** 1872 stritt der deutsche Staat mit der katholischen Kirche. Reichskanzler Bismarck sagte im Parlament, man gehe nicht nach Canossa. Das hieß: Wir geben nicht nach. Der Satz sagt mehr über 1872 als über 1077.
 
-            "
-          en:
-            "**Later view (19th century):** In 1872 the chancellor Bismarck said in the Reichstag that Germany would not go to Canossa. Ever since, the phrase stands for giving in to a power. This phrase says more about 1872 than about 1077.
+            Wer setzte 1077 wen unter Druck?
+          en: |
+            **A later view:** In 1872 the German state quarrelled with the Catholic church. Chancellor Bismarck said in parliament that they would not go to Canossa. This meant: we will not give in. The phrase says more about 1872 than about 1077.
 
-            "
+            Who put pressure on whom in 1077?
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -203,25 +210,25 @@ blocks:
           verben:
             - id: bannt
               text:
-                de: schließt aus der Kirche aus
-                en: excludes from the church
+                de: bannt
+                en: excommunicates
               mehr:
-                de: schließen aus der Kirche aus
-                en: exclude from the church
+                de: bannen
+                en: excommunicate
             - id: droht
               text:
-                de: droht mit einer Neuwahl
-                en: threatens a new election
+                de: bedroht
+                en: threatens
               mehr:
-                de: drohen mit einer Neuwahl
-                en: threaten a new election
+                de: bedrohen
+                en: threaten
             - id: bittet
               text:
-                de: bittet um Lösung vom Bann
-                en: begs to be freed from the ban
+                de: bittet
+                en: begs
               mehr:
-                de: bitten um Lösung vom Bann
-                en: beg to be freed from the ban
+                de: bitten
+                en: beg
           texte:
             satz:
               de: "{von} {verb} {nach}."
@@ -255,8 +262,10 @@ blocks:
           en: "Triangle of power 1077: The pope excludes the king from the church. The princes threaten the king with a new election. The king begs the pope to free him from the ban."
       - type: text
         text:
-          de: "**Darstellung (um 1115):** Die Miniatur zeigt, wie ein Mönch den Besuch sah, der Mathilde nahestand. Sie entstand lange nach 1077."
-          en: "**Representation (about 1115):** The miniature shows how a monk close to Matilda saw the visit. It was made long after 1077."
+          de: |
+            **Darstellung (um 1115):** Die Miniatur, ein gemaltes Bild in einem Buch, zeigt nicht den Papst. Sie zeigt den König, der Abt Hugo und Mathilde von Tuszien um Hilfe bittet. Mathilde gehörte die Burg Canossa. Sie hielt zum Papst. Hugo leitete das Kloster Cluny.
+          en: |
+            **Representation (about 1115):** The miniature, a painted picture in a book, does not show the pope. It shows the king asking Abbot Hugh and Matilda of Tuscany for help. The castle of Canossa belonged to Matilda. She sided with the pope. Hugh was head of the monastery of Cluny.
       - type: figure
         image: images/vita-mathildis-canossa.jpg
         alt:
@@ -270,6 +279,12 @@ blocks:
           en: Donizo of Canossa, Vita Mathildis, about 1115, Vatican Library, Vat. lat. 4922, fol. 49v (Wikimedia Commons, public domain)
         author: Donizo von Canossa
         licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Wie viel kann das Bild über 1077 sagen?
+          en: |
+            How much can the picture tell us about 1077?
       - type: table
         caption:
           de: "Quellenkärtchen: die Miniatur"
@@ -313,45 +328,38 @@ blocks:
           en: Why did Henry IV go to Canossa?
         options:
           - text:
-              de: Er musste vom Bann loskommen, sonst hätten ihn die Fürsten ersetzt.
+              de: Er sah ein, dass der Papst ihn absetzen darf, und wollte nun gehorchen.
+              en: He saw that the pope may depose him and now wanted to obey.
+            correct: false
+            info:
+              de: Er bestritt dieses Recht. Er büßte, um seine Krone zu retten.
+              en: He denied this right. He did penance to save his crown.
+          - text:
+              de: Er musste den Bann loswerden, sonst hätten ihn die Fürsten ersetzt.
               en: He had to get free of the ban, or the princes would have replaced him.
             correct: true
             info:
               de: Richtig. Das Ultimatum von Tribur setzte ihm eine Frist.
               en: Right. The ultimatum of Tribur gave him a deadline.
           - text:
-              de: Er sah ein, dass der Papst ihn zu Recht absetzen darf, und wollte büßen.
-              en: He saw that the pope may rightly depose him and wanted to do penance.
-            correct: false
-            info:
-              de: Heinrich selbst bestritt dieses Recht des Papstes. Er büßte aus Berechnung.
-              en: Henry himself denied this right of the pope. He did penance out of calculation.
-          - text:
-              de: Er wollte dem Papst die Einsetzung der Bischöfe für immer überlassen.
+              de: Er wollte dem Papst die Einsetzung aller Bischöfe für immer überlassen.
               en: He wanted to leave the appointing of bishops to the pope for ever.
             correct: false
             info:
               de: Davon war in Canossa keine Rede. Der Streit ging weiter.
               en: This was not discussed at Canossa. The quarrel went on.
         explanation:
-          de: "Heinrich stand unter Druck von zwei Seiten: Der Papst hatte ihn gebannt, und die Fürsten wollten ihn ersetzen."
-          en: "Henry was under pressure from two sides: the pope had banned him, and the princes wanted to replace him."
+          de: "Der Papst und die Fürsten setzten ihn unter Druck."
+          en: "Both the pope and the princes put him under pressure."
       - type: single-choice
         id: miniatur-deuten
         text:
-          de: Die Miniatur entstand um 1115. Was lässt sich daraus über das Bild schließen?
-          en: The miniature was made about 1115. What can you conclude about the picture?
+          de: Die Miniatur entstand um 1115. Was bedeutet das für das Bild?
+          en: The miniature was made about 1115. What does that mean for the picture?
         options:
           - text:
-              de: Es zeigt, wie jemand aus Mathildes Umfeld Canossa später sah, und nicht, wie es wirklich war.
-              en: It shows how someone from Matilda's circle saw Canossa later, not how it really was.
-            correct: true
-            info:
-              de: Richtig. Eine spätere Darstellung zeigt eine Sicht, sie ist kein Foto des Ereignisses.
-              en: Right. A later representation shows a view, it is not a photo of the event.
-          - text:
-              de: Es ist ein Augenzeugenbericht, denn der Maler stand vor dem Tor von Canossa.
-              en: It is an eyewitness account, since the painter stood in front of the gate of Canossa.
+              de: Es ist ein Augenzeugenbericht, denn der Maler stand mit vor dem Tor.
+              en: It is an eyewitness account, since the painter stood at the gate too.
             correct: false
             info:
               de: Zwischen 1077 und 1115 liegen fast 40 Jahre.
@@ -364,15 +372,22 @@ blocks:
               de: Heinrich war schon tot. Das Buch ehrt Mathilde.
               en: Henry was already dead. The book honours Matilda.
           - text:
-              de: Es ist eine Fälschung, weil es nach 1077 gemalt wurde.
-              en: It is a forgery, because it was painted after 1077.
+              de: Es ist eine Fälschung, weil man es erst lange nach 1077 gemalt hat.
+              en: It is a forgery, because it was only painted long after 1077.
             correct: false
             info:
               de: Spätere Quellen sind keine Fälschungen.
               en: Later sources are not forgeries.
+          - text:
+              de: Es zeigt, wie jemand aus Mathildes Umfeld Canossa viel später sah.
+              en: It shows how someone from Matilda's circle saw Canossa much later.
+            correct: true
+            info:
+              de: Richtig. Eine spätere Darstellung zeigt eine Sicht, sie ist kein Foto des Ereignisses.
+              en: Right. A later representation shows a view, it is not a photo of the event.
         explanation:
-          de: Wer wann für wen malt, bestimmt die Sicht. Darum steht es im Quellenkärtchen.
-          en: Who paints when and for whom shapes the view. That is why it is on the source card.
+          de: Wer wann für wen malt, bestimmt die Sicht.
+          en: Who paints when and for whom shapes the view.
         material:
           - type: figure
             image: images/vita-mathildis-canossa.jpg
@@ -390,50 +405,42 @@ blocks:
       - type: matching
         id: stimmen
         text:
-          de: Wer sagte oder tat was? Ordne zu.
-          en: Who said or did what? Match them.
+          de: Wozu dienten diese Zeugnisse? Ordne zu.
+          en: What were these sources for? Match them.
         pairs:
           - left:
-              de: Heinrich (echter Mensch)
-              en: Henry (real person)
+              de: Brief von 1076
+              en: Letter of 1076
             right:
-              de: "Heinrich: Ich bin von Gott eingesetzt (sinngemäß)."
-              en: "Henry: I am set up by God (in sense)."
+              de: den Empfänger aus seinem Amt drängen
+              en: to push the recipient out of office
           - left:
-              de: Gregor (echter Mensch)
-              en: Gregory (real person)
+              de: Brief von 1077
+              en: Letter of 1077
             right:
-              de: "Gregor berichtet: Der König stand drei Tage büßend vor dem Tor."
-              en: "Gregory reports: The king stood three days doing penance at the gate."
+              de: das eigene Handeln vor Dritten rechtfertigen
+              en: to justify one's own action to others
           - left:
-              de: Die Fürsten
-              en: The princes
+              de: Miniatur von etwa 1115
+              en: Miniature of about 1115
             right:
-              de: "Die Fürsten drohten: Bleibt der Bann, wählen sie einen neuen König."
-              en: "The princes threatened: if the ban stays, they will elect a new king."
+              de: eine Vermittlerin im guten Licht zeigen
+              en: to show a peacemaker in a good light
+          - left:
+              de: Bismarcks Satz von 1872
+              en: Bismarck's phrase of 1872
+            right:
+              de: in einem neuen Streit Härte ankündigen
+              en: to announce firmness in a new quarrel
         explanation:
-          de: Jede Seite hatte ihr eigenes Ziel. Das erkennst du an dem, was sie sagt oder tut.
-          en: Each side had its own aim. You can tell from what it says or does.
+          de: Jedes Zeugnis hatte ein Ziel. Wer es kennt, liest die Quelle genauer.
+          en: Each source had an aim. If you know it, you read the source more closely.
       - type: multiple-choice
         id: belege
         text:
           de: Welche Aussagen zeigen, dass Canossa auch für Heinrich ein Erfolg war? Wähle alle passenden.
           en: Which statements show that Canossa was also a success for Henry? Choose all that fit.
         options:
-          - text:
-              de: Der Papst löste den Bann.
-              en: The pope lifted the ban.
-            correct: true
-            info:
-              de: Richtig. Damit war er wieder Mitglied der Kirche.
-              en: Right. With this he was a member of the church again.
-          - text:
-              de: Die Fürsten konnten sich nicht mehr auf den Bann berufen.
-              en: The princes could no longer point to the ban.
-            correct: true
-            info:
-              de: Richtig. Ihr Ultimatum galt dem Bann. Trotzdem wählten sie im März 1077 mit Rudolf von Rheinfelden einen Gegenkönig.
-              en: Right. Their ultimatum was about the ban. Still, in March 1077 they elected a rival king, Rudolf of Rheinfelden.
           - text:
               de: Der Papst erkannte an, dass er einen König nicht absetzen darf.
               en: The pope accepted that he may not depose a king.
@@ -442,49 +449,63 @@ blocks:
               de: Das tat Gregor nicht. Er löste nur den Bann.
               en: Gregory did not. He only lifted the ban.
           - text:
+              de: Der Papst löste den Bann.
+              en: The pope lifted the ban.
+            correct: true
+            info:
+              de: Richtig. Damit war Heinrich wieder Mitglied der Kirche.
+              en: Right. With this Henry was a member of the church again.
+          - text:
               de: Gregor verzichtete darauf, Bischöfe selbst einzusetzen.
               en: Gregory gave up appointing bishops himself.
             correct: false
             info:
               de: Der Streit um die Bischöfe ging weiter, bis 1122.
               en: The quarrel over the bishops went on until 1122.
+          - text:
+              de: Die Fürsten konnten sich nicht mehr auf den Bann berufen.
+              en: The princes could no longer point to the ban.
+            correct: true
+            info:
+              de: Richtig. Ihr Ultimatum galt nur dem Bann.
+              en: Right. Their ultimatum was only about the ban.
         explanation:
-          de: Der Gang war für Heinrich eine Rettung.
-          en: The walk was a rescue for Henry.
+          de: Der Gang rettete Heinrich die Krone, auch wenn der Streit weiterging.
+          en: The walk saved Henry's crown, even though the quarrel went on.
       - type: single-choice
         id: canossa-ende
         text:
-          de: Welche Aussage über die Folgen von Canossa ist richtig?
-          en: Which statement about the consequences of Canossa is right?
+          de: Was geschah nach Canossa?
+          en: What happened after Canossa?
         options:
           - text:
-              de: Heinrichs Problem mit dem Bann war gelöst, der Streit um die Bischöfe nicht.
-              en: Henry's problem with the ban was solved, the quarrel over the bishops was not.
+              de: Die Fürsten ließen ihren Plan fallen, doch Gregor bannte Heinrich erneut.
+              en: The princes dropped their plan, but Gregory excommunicated Henry again.
+            correct: false
+            info:
+              de: Einige Fürsten wählten im März 1077 Rudolf von Rheinfelden zum Gegenkönig.
+              en: In March 1077 some princes elected Rudolf of Rheinfelden as rival king.
+          - text:
+              de: Fürsten wählten einen Gegenkönig, und Gregor bannte Heinrich erneut.
+              en: Princes elected a rival king, and Gregory excommunicated Henry again.
             correct: true
             info:
-              de: Richtig. Der Streit endete erst 1122 im Wormser Konkordat.
-              en: Right. The quarrel only ended in 1122 in the Concordat of Worms.
+              de: Richtig. Der Streit um die Bischöfe endete erst 1122 im Wormser Konkordat.
+              en: Right. The quarrel over the bishops only ended in 1122 in the Concordat of Worms.
           - text:
-              de: Der Papst hatte nun für alle Zeit über den König gesiegt.
-              en: The pope had now won over the king for all time.
+              de: Heinrich gab die Bischöfe auf, und die Fürsten hielten wieder zu ihm.
+              en: Henry gave up the bishops, and the princes sided with him again.
             correct: false
             info:
-              de: Heinrich blieb König und zog später gegen Rom.
-              en: Henry stayed king and later marched on Rome.
+              de: Der Streit um die Bischöfe ging weiter.
+              en: The quarrel over the bishops went on.
           - text:
-              de: Der König hatte gezeigt, dass er über dem Papst steht.
-              en: The king had shown that he stands above the pope.
+              de: Gregor erkannte Heinrichs Bischöfe an, und der Streit war beendet.
+              en: Gregory accepted Henry's bishops, and the quarrel was over.
             correct: false
             info:
-              de: Er hatte gebüßt und um Gnade gebeten. Das zeigte das Gegenteil.
-              en: He had done penance and begged for mercy. That showed the opposite.
-          - text:
-              de: Der Bann war gelöst, und die Fürsten gaben ihren Plan auf.
-              en: The ban was lifted and the princes gave up their plan.
-            correct: false
-            info:
-              de: Die Fürsten wählten im März 1077 Rudolf von Rheinfelden zum Gegenkönig.
-              en: In March 1077 the princes elected Rudolf of Rheinfelden as rival king.
+              de: 1080 bannte Gregor den König noch einmal.
+              en: In 1080 Gregory excommunicated the king again.
         explanation:
           de: Canossa löste ein Problem, nicht den ganzen Streit.
           en: Canossa solved one problem, not the whole quarrel.
@@ -505,26 +526,65 @@ blocks:
           en: Which verdict can be backed up best with the sources?
         options:
           - text:
-              de: Beide Seiten hatten Gründe, je nachdem, ob man Kirchenrecht oder Königsrecht zum Maßstab nimmt.
-              en: Both sides had reasons, depending on whether church law or royal law is the standard.
+              de: Beide gaben in der Sache nach, denn Heinrich und Gregor verzichteten auf Rechte.
+              en: Both gave way on the issue, since Henry and Gregory each gave up rights.
+            correct: false
+            info:
+              de: In Canossa wurde der Bann gelöst. Über die Bischöfe stritten beide weiter.
+              en: At Canossa the ban was lifted. Both went on quarrelling about the bishops.
+          - text:
+              de: Beide behielten ihren Anspruch, denn Canossa klärte den Bann, nicht den Streit.
+              en: Both kept their claim, since Canossa settled the ban, not the quarrel.
             correct: true
             info:
-              de: Richtig. Gregor sah sich als Richter über den König, Heinrich sich als von Gott eingesetzt. Beide Quellen zeigen nur ihre eigene Sicht.
-              en: Right. Gregory saw himself as judge over the king, Henry as set up by God. Both sources show only their own view.
+              de: Richtig. Gregor sah sich als Richter, Heinrich als König durch Gott. Die Briefe zeigen jeweils eine Sicht.
+              en: Right. Gregory saw himself as judge, Henry as king through God. Each letter shows one view.
           - text:
-              de: Der Papst hatte recht, denn der König kam zu ihm und bat um Gnade.
-              en: The pope was right, because the king came to him and begged for mercy.
+              de: Beide erreichten ihr Ziel, denn die Fürsten gaben danach ihren Widerstand auf.
+              en: Both reached their aim, since the princes then gave up their resistance.
             correct: false
             info:
-              de: Heinrich kam wegen des Ultimatums der Fürsten. Das beweist kein Recht des Papstes.
-              en: Henry came because of the princes' ultimatum. That proves no right of the pope.
-          - text:
-              de: Der König hatte recht, denn er war von Gott eingesetzt und gesalbt.
-              en: The king was right, because he was set up and anointed by God.
-            correct: false
-            info:
-              de: Das schrieb Heinrich selbst. Es ist seine Sicht, keine unabhängige Aussage.
-              en: Henry wrote that himself. It is his view, not an independent statement.
+              de: Einige Fürsten wählten trotzdem einen Gegenkönig.
+              en: Some princes still elected a rival king.
         explanation:
-          de: Gute Urteile nennen Gründe aus Quellen und sagen, wessen Sicht sie zeigen. Eine Frage nach Recht hängt vom Maßstab ab.
-          en: Good verdicts give reasons from sources and say whose view they show. A question of right depends on the standard used.
+          de: Ein gutes Urteil nennt Gründe und sagt, wessen Sicht die Quellen zeigen.
+          en: A good verdict gives reasons and says whose view the sources show.
+      - type: open-task
+        id: lage-und-gruende
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage Anfang 1077 war. Was brachte Heinrich dazu, nach Canossa zu gehen, und was wollten der Papst und die Fürsten?
+          en: Describe in your own words what the situation was at the beginning of 1077. What made Henry go to Canossa, and what did the pope and the princes want?
+        points:
+          - text:
+              de: Der Papst hatte Heinrich gebannt, weil Heinrich ihn für abgesetzt erklärt hatte.
+              en: The pope had excommunicated Henry because Henry had declared him deposed.
+            source: /koenig-und-papst/investiturstreit/#streit
+          - text:
+              de: Die Fürsten wollten einen neuen König wählen, falls der Bann bliebe.
+              en: The princes wanted to elect a new king if the ban stayed.
+            source: /koenig-und-papst/canossa/#sichten
+          - text:
+              de: Heinrich wollte seine Krone retten und musste dafür den Bann loswerden.
+              en: Henry wanted to save his crown and had to get rid of the ban to do so.
+            source: /koenig-und-papst/canossa/#sichten
+          - text:
+              de: Der Papst wollte über dem König stehen.
+              en: The pope wanted to stand above the king.
+            source: /koenig-und-papst/investiturstreit/#streit
+          - text:
+              de: Ganze Sätze mit Begründungen (weil …, deshalb …).
+              en: Full sentences with reasons (because …, so …).
+            kind: form
+        solution:
+          de: |
+            Heinrich hatte den Papst für abgesetzt erklärt. Deshalb schloss Gregor ihn aus der Kirche aus. Gregor wollte, dass der Papst über dem König steht.
+
+            Viele Fürsten hatten schon länger Streit mit Heinrich. Der Bann war ihre Gelegenheit: Sie wollten einen neuen König wählen, wenn er im Februar 1077 noch gebannt wäre.
+
+            Heinrich wollte seine Krone behalten. Weil er dafür den Bann loswerden musste, ging er als Büßer nach Canossa.
+          en: |
+            Henry had declared the pope deposed. So Gregory shut him out of the church. Gregory wanted the pope to stand above the king.
+
+            Many princes had been quarrelling with Henry for some time. The excommunication was their chance: they would elect a new king if he was still excommunicated in February 1077.
+
+            Henry wanted to keep his crown. Because he had to get rid of the ban for that, he went to Canossa as a penitent.

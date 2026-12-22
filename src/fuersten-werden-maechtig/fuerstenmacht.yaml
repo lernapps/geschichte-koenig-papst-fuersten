@@ -3,10 +3,15 @@ title:
   de: Warum wurden die Fürsten so stark?
   en: Why did the princes become so strong?
 description:
-  de: "Von einem Reich zu vielen Herrschaften: Du erklärst, warum die Fürsten mächtiger wurden und der König schwächer."
-  en: "From one empire to many lordships: you explain why the princes grew more powerful and the king weaker."
+  de: "Das Reich zerfiel in viele Herrschaften. Du erklärst, warum die Fürsten mächtiger wurden und der König schwächer."
+  en: "The empire split into many lordships. You explain why the princes grew more powerful and the king weaker."
 competencies:
   - fuerstenmacht
+scope:
+  de: |
+    Die Seite erklärt, warum die Fürsten im Reich mächtiger wurden und der König schwächer: Fürsten vererbten ihre Lehen, nutzten 1077 den Streit zwischen König und Papst für einen Gegenkönig und bekamen von Friedrich II. und Heinrich (VII.), die ihre Hilfe brauchten, Rechte wie Münzen, Zölle und Burgen (Urkunden 1220, 1231, 1232). Eine Karte vergleicht um 1100 und um 1250.
+  en: |
+    The page explains why the princes in the empire grew more powerful and the king weaker: princes passed on their fiefs, used the quarrel between king and pope in 1077 to elect a rival king, and received rights such as coins, tolls and castles from Frederick II and Henry (VII), who needed their help (charters of 1220, 1231, 1232). A map compares about 1100 and about 1250.
 blocks:
   - type: section
     id: einstieg
@@ -16,20 +21,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "**Das kannst du nach dieser Seite:** Du erklärst, warum im Reich die Fürsten immer mächtiger wurden und die Macht des Königs abnahm.
+          de: |
+            **Das kannst du nach dieser Seite:** Du erklärst, warum im Reich die Fürsten immer mächtiger wurden und die Macht des Königs abnahm.
 
+            Beim Streit um Canossa hast du gesehen: Die Fürsten konnten dem König sogar drohen, einen anderen zu wählen. Hier siehst du, wie ihre Macht weiter wuchs.
 
-            Beim Streit um Canossa hast du gesehen: Die Fürsten konnten dem König drohen. Hier siehst du, was daraus wurde. Schalte zwischen den beiden Ständen um. Die Karte ist ein **Schema**, keine genaue Karte. Sie zeigt eine Auswahl. Die Küsten stammen von Natural Earth (gemeinfrei), die Gebiete sind eigene grobe Zeichnungen.
+            Wer hatte im Reich die Macht, um 1100 und um 1250? Das zeigt die Karte. Schalte zwischen den beiden Jahren um. Die Karte ist ein **Schema**: Sie ist nicht genau und zeigt nur eine Auswahl. Die Küsten stammen von Natural Earth (gemeinfrei), die Gebiete sind grob gezeichnet.
+          en: |
+            **What you can do after this page:** You explain why the princes in the empire grew more and more powerful and the power of the king shrank.
 
-            "
-          en:
-            "**What you can do after this page:** You explain why the princes in the empire grew more and more powerful and the power of the king shrank.
+            In the quarrel about Canossa you saw: the princes could even threaten the king that they would elect another one. Here you see how their power went on growing.
 
-
-            At Canossa you saw: the princes could threaten the king. Here you see what came of it. Switch between the two stages. The map is a **sketch**, not an exact map. It shows a selection. The coasts come from Natural Earth (public domain), the areas are my own rough drawings.
-
-            "
+            Who had the power in the empire, about 1100 and about 1250? The map shows it. Switch between the two years. The map is a **sketch**: it is not exact and shows only a selection. The coasts come from Natural Earth (public domain), the areas are roughly drawn.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -49,8 +52,8 @@ blocks:
               orte:
                 - aachen
               satz:
-                de: "Um 1100: Das Reich ist ein Königreich. Die Macht liegt vor allem beim König und den Herzögen."
-                en: "About 1100: The empire is a kingdom. Power lies mainly with the king and the dukes."
+                de: "Um 1100: Das Reich ist ein Königreich. Die Macht haben vor allem der König und die Herzöge, also die höchsten Fürsten."
+                en: "About 1100: The empire is a kingdom. Power lies mainly with the king and the dukes, the highest princes."
               ausschnitt:
                 west: 3
                 ost: 19
@@ -77,8 +80,8 @@ blocks:
               orte:
                 - aachen
               satz:
-                de: "Um 1250: Das Reich besteht aus vielen Herrschaften der Fürsten. Zwischen ihnen liegen noch viele kleinere."
-                en: "About 1250: The empire consists of many lordships of the princes. Many smaller ones lie between them."
+                de: "Um 1250: Das Reich besteht aus vielen Gebieten, in denen Fürsten herrschen. Dazwischen liegen noch viele kleinere."
+                en: "About 1250: The empire consists of many areas ruled by princes. Many smaller ones lie between them."
               ausschnitt:
                 west: 3
                 ost: 19
@@ -107,8 +110,8 @@ blocks:
               de: Schematische Karte des Reiches.
               en: Sketch map of the empire.
         nojs:
-          de: "Schematische Karte des Reiches. Um 1100 ist es ein Königreich unter einem König. Um 1250 besteht es aus vielen Herrschaften der Fürsten: Böhmen, Brandenburg, Sachsen, Pfalz, Mainz, Köln, Trier, Bayern, Österreich, Schwaben, Hessen, Norddeutsche Herzogtümer und Braunschweig-Lüneburg."
-          en: "Sketch map of the empire. About 1100 it is a kingdom under one king. About 1250 it consists of many lordships of the princes: Bohemia, Brandenburg, Saxony, Palatinate, Mainz, Cologne, Trier, Bavaria, Austria, Swabia, Hesse and Thuringia, North German duchies and Brunswick-Lüneburg."
+          de: "Schematische Karte des Reiches. Um 1100 ist es ein Königreich unter einem König. Um 1250 besteht es aus vielen Herrschaften der Fürsten: Böhmen, Brandenburg, Sachsen, Pfalz, Mainz, Köln, Trier, Bayern, Österreich, Schwäbische Herrschaften, Hessen und Thüringen, Norddeutsche Herzogtümer und Braunschweig-Lüneburg."
+          en: "Sketch map of the empire. About 1100 it is a kingdom under one king. About 1250 it consists of many lordships of the princes: Bohemia, Brandenburg, Saxony, Palatinate, Mainz, Cologne, Trier, Bavaria, Austria, Swabian lordships, Hesse and Thuringia, North German duchies and Brunswick-Lüneburg."
   - type: section
     id: gruende
     title:
@@ -117,18 +120,34 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Es gab drei Gründe. Erstens vererbten Fürsten ihr Land an ihre Söhne. Aus dem Lehen wurde Familienbesitz. Zweitens nutzten sie den Streit des Königs mit dem Papst. 1077 wählten sie Rudolf von Rheinfelden zum Gegenkönig. Nach späteren Berichten musste er versprechen, dass der König auch künftig gewählt wird. Drittens brauchte der König ihre Hilfe. Kaiser Friedrich II. lebte meist in Italien, und sein Sohn König Heinrich (VII.) brauchte die Fürsten. Dafür gaben sie den Fürsten Rechte ab.
+          de: |
+            Drei Dinge machten die Fürsten stark.
 
-            "
-          en:
-            "There were three reasons. First, princes passed their land on to their sons. The fief became family property. Second, they used the quarrel between the king and the pope. In 1077 they elected Rudolf of Rheinfelden as rival king. According to later reports he had to promise that kings would also be elected in future. Third, the king needed their help. Emperor Frederick II lived mostly in Italy, and his son King Henry (VII) needed the princes. In return they gave rights to the princes.
+            **Das Land blieb in der Familie.** Die Fürsten wollten, dass ihre Söhne ihr Lehen bekommen. Mit der Zeit vererbten sie es einfach weiter. So wurde aus geliehenem Land fast ihr Familienbesitz, und der König konnte es kaum noch neu vergeben.
 
-            "
+            **Der Streit mit dem Papst half ihnen.** 1077 waren viele Fürsten gegen König Heinrich IV. Sie wählten Rudolf von Rheinfelden zum Gegenkönig. Sie wollten selbst bestimmen, wer König ist. Nach späteren Berichten musste Rudolf deshalb versprechen, dass der König auch künftig gewählt wird.
+
+            **Friedrich und sein Sohn brauchten ihre Hilfe.** Kaiser Friedrich II. lebte meist in Italien. Deshalb regierte nördlich der Alpen sein Sohn Heinrich (VII.) als König. Friedrich wollte, dass die Fürsten den Sohn wählen. Und Heinrich brauchte beim Regieren ihre Hilfe. Die Fürsten wollten dafür mehr Rechte in ihrem Land. Deshalb gaben Vater und Sohn ihnen Rechte ab.
+
+            Schon 1220 hatte Friedrich den Bischöfen und Äbten versprochen, in ihrem Land keine neuen Zollstellen und Münzstätten gegen ihren Willen einzurichten. Münzen **prägen** heißt Geldstücke herstellen. **Zölle** sind Geld, das Händler unterwegs zahlen müssen.
+
+            Was 1231 dazukam, zeigt diese Quelle.
+          en: |
+            Three things made the princes strong.
+
+            **The land stayed in the family.** The princes wanted their sons to get their fief. In time they simply passed it on. So land on loan became almost their family property, and the king could hardly give it to anyone else.
+
+            **The quarrel with the pope helped them.** In 1077 many princes were against King Henry IV. They elected Rudolf of Rheinfelden as rival king. They wanted to decide themselves who is king. So, according to later reports, Rudolf had to promise that kings would also be elected in future.
+
+            **Frederick and his son needed their help.** Emperor Frederick II lived mostly in Italy. So his son Henry (VII) ruled north of the Alps as king. Frederick wanted the princes to elect the son. And Henry needed their help to govern. In return the princes wanted more rights in their land. So father and son gave rights to them.
+
+            As early as 1220 Frederick had promised the bishops and abbots not to set up new toll stations or mints in their land against their will. To **mint** coins means to make pieces of money. **Tolls** are money that merchants have to pay on their way.
+
+            This source shows what was added in 1231.
       - type: quote
         text:
-          de: Der König verzichtet im Land der Fürsten darauf, Münzen zu prägen, Zölle zu verlangen und Burgen oder Städte zu bauen.
-          en: In the land of the princes the king gives up minting coins, charging tolls and building castles or towns.
+          de: Der König verspricht, keine neuen Burgen oder Städte zum Schaden der Fürsten zu bauen. Er will im Land eines Fürsten auch keine Münzen prägen lassen, die dessen Münzen schaden.
+          en: The king promises not to build new castles or towns to the harm of the princes. He will also not have coins minted in a prince's land that would harm that prince's coins.
         origin:
           author:
             de: König Heinrich (VII.), bestätigt von Kaiser Friedrich II.
@@ -141,6 +160,12 @@ blocks:
           de: eigene Nacherzählung nach der Urkunde von 1231, bestätigt 1232 (gemeinfrei)
           en: own retelling of the charter of 1231, confirmed in 1232 (public domain)
         licence: CC-BY-4.0
+      - type: text
+        text:
+          de: |
+            Wer gab den Fürsten diese Rechte, wann und warum? Das steht im Quellenkärtchen. **Geistliche Fürsten** sind Bischöfe und Äbte mit eigenem Land.
+          en: |
+            Who gave the princes these rights, when and why? The source card tells you. **Church princes** are bishops and abbots with land of their own.
       - type: table
         caption:
           de: "Quellenkärtchen: Zugeständnisse an die Fürsten"
@@ -157,20 +182,26 @@ blocks:
               en: Henry (VII) and Frederick II.
           - - de: Wann?
               en: When?
-            - de: 1220 für geistliche Fürsten, 1231 und 1232 für alle Fürsten. Das Zitat stammt aus dem Statut von 1231.
-              en: 1220 for church princes, 1231 and 1232 for all princes. The quote comes from the statute of 1231.
+            - de: "1220 für die geistlichen Fürsten, 1231 und 1232 für alle Fürsten. Das Zitat stammt aus der Urkunde von 1231."
+              en: "1220 for the church princes, 1231 and 1232 for all princes. The quote comes from the charter of 1231."
           - - de: Für wen?
               en: For whom?
             - de: Für die Fürsten im Reich.
               en: For the princes in the empire.
           - - de: Warum?
               en: Why?
-            - de: Er brauchte ihre Zustimmung, zum Beispiel für die Wahl seines Sohnes zum König.
-              en: He needed their consent, for example to elect his son as king.
+            - de: "Der König brauchte die Zustimmung der Fürsten, zum Beispiel für die Wahl seines Sohnes zum König."
+              en: "The king needed the consent of the princes, for example to have his son elected king."
           - - de: Überrest oder Tradition?
               en: Remains or tradition?
             - de: "Überrest: Die Urkunden sind erhalten."
               en: "Remains: the charters have survived."
+      - type: text
+        text:
+          de: |
+            Wer hatte jetzt wem gegenüber Macht? Das zeigt das **Machtdreieck** mit König, Papst und Fürsten.
+          en: |
+            Who now had power over whom? The **triangle of power** with king, pope and princes shows it.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -241,11 +272,11 @@ blocks:
                 en: elect
             - id: begrenzt
               text:
-                de: begrenzen die Macht von
-                en: limit the power of
+                de: "beschränken"
+                en: "limit the power of"
               mehr:
-                de: begrenzen die Macht von
-                en: limit the power of
+                de: "beschränken"
+                en: "limit the power of"
             - id: kroent
               text:
                 de: krönt
@@ -282,15 +313,21 @@ blocks:
               de: König
               en: King
         nojs:
-          de: Machtdreieck mit König, Papst und Fürsten. Die Fürsten wählen den König und begrenzen seine Macht. Der Papst krönt den König.
-          en: Triangle of power with king, pope and princes. The princes elect the king and limit his power. The pope crowns the king.
+          de: "Machtdreieck mit König, Papst und Fürsten. Die Fürsten wählen den König und beschränken seine Macht. Der Papst krönt den König zum Kaiser."
+          en: "Triangle of power with king, pope and princes. The princes elect the king and limit his power. The pope crowns the king as emperor."
+      - type: text
+        text:
+          de: |
+            So wurden viele Fürsten zu **Landesfürsten**: In ihrem Land bestimmten sie fast alles selbst.
+          en: |
+            So many princes became **territorial princes**: in their own land they decided almost everything themselves.
       - type: definition
         term:
           de: Landesfürst
           en: Territorial prince
         explanation:
-          de: Ein mächtiger Adliger, der in seinem Land fast wie ein König herrscht.
-          en: A powerful noble who rules in his land almost like a king.
+          de: "Ein mächtiger Fürst, der in seinem Land fast wie ein König herrscht."
+          en: "A powerful prince who rules in his land almost like a king."
   - type: section
     id: uebung
     title:
@@ -300,141 +337,154 @@ blocks:
       - type: single-choice
         id: karte-lesen
         text:
-          de: Die Urkunden gaben den Fürsten Rechte über Münzen, Zölle und Burgen. Welche Folge hatte das für das Reich?
-          en: The charters gave the princes rights over coins, tolls and castles. What was the result for the empire?
+          de: "Die Fürsten bekamen Rechte über Münzen, Zölle und Burgen. Was folgte daraus für das Reich?"
+          en: "The princes got rights over coins, tolls and castles. What did this mean for the empire?"
         options:
           - text:
-              de: Es entstanden viele Herrschaften, und der König konnte weniger im ganzen Reich durchsetzen.
-              en: Many lordships arose, and the king could enforce less in the whole empire.
+              de: "Der König wurde stärker, weil die Fürsten ihm dafür Geld und Land zurückgaben."
+              en: "The king grew stronger, because the princes gave him money and land back for it."
+            correct: false
+            info:
+              de: "Es war umgekehrt: Die Rechte gingen vom König an die Fürsten."
+              en: "It was the other way round: the rights went from the king to the princes."
+          - text:
+              de: "Die Bischöfe verloren ihre Macht, weil nur die weltlichen Fürsten Rechte bekamen."
+              en: "The bishops lost their power, because only the secular princes got rights."
+            correct: false
+            info:
+              de: "Schon 1220 bekamen gerade die geistlichen Fürsten, zum Beispiel Bischöfe, solche Rechte."
+              en: "As early as 1220 it was the church princes, for example bishops, who got such rights."
+          - text:
+              de: "Viele starke Herrschaften entstanden, und der König konnte weniger durchsetzen."
+              en: "Many strong lordships arose, and the king could enforce less."
             correct: true
             info:
-              de: Richtig. Wer Geld, Zölle und Burgen hat, regiert sein Land fast selbst.
-              en: Right. Whoever has money, tolls and castles governs his land almost by himself.
+              de: "Richtig. Wer eigenes Geld, Zölle und Burgen hat, regiert sein Land fast selbst."
+              en: "Right. Whoever has his own money, tolls and castles governs his land almost by himself."
           - text:
-              de: Der König wurde stärker, weil die Fürsten ihm Geld und Land zurückgaben.
-              en: The king grew stronger, because the princes gave him money and land back.
+              de: "Der Papst regierte nun das Reich, weil der König dafür zu schwach geworden war."
+              en: "The pope now governed the empire, because the king had become too weak for it."
             correct: false
             info:
-              de: Die Rechte gingen vom König an die Fürsten, nicht zurück.
-              en: The rights went from the king to the princes, not back.
-          - text:
-              de: Die Bischöfe verloren ihre Macht, weil die weltlichen Fürsten alles bekamen.
-              en: The bishops lost their power, because the secular princes got everything.
-            correct: false
-            info:
-              de: Schon 1220 hatten gerade die geistlichen Fürsten diese Rechte erhalten.
-              en: As early as 1220 it was the church princes who had received these rights.
-          - text:
-              de: Der Papst regierte nun das Reich, weil der König schwächer war.
-              en: The pope now governed the empire, because the king was weaker.
-            correct: false
-            info:
-              de: Der Papst gewann dadurch keine Herrschaft im Reich.
-              en: The pope gained no rule in the empire by this.
+              de: "Die Rechte gingen an die Fürsten, nicht an den Papst."
+              en: "The rights went to the princes, not to the pope."
         explanation:
-          de: Ein einziges Königreich wurde zu einem Reich mit vielen starken Herrschaften.
-          en: A single kingdom became an empire with many strong lordships.
+          de: "Aus einem Königreich wurde nach und nach ein Reich mit vielen starken Herrschaften."
+          en: "Little by little a kingdom became an empire with many strong lordships."
       - type: matching
         id: rechte
         text:
-          de: Die Fürsten durften Münzen prägen, Zölle verlangen und Burgen bauen. Was brachte ihnen das jeweils? Ordne zu.
-          en: The princes could mint coins, charge tolls and build castles. What did each bring them? Match them.
+          de: "Wer tat was? Ordne zu."
+          en: "Who did what? Match them."
         pairs:
           - left:
-              de: Eigene Münzen prägen
-              en: Mint their own coins
+              de: Friedrich II.
+              en: Frederick II
             right:
-              de: Geld und Einnahmen im eigenen Land
-              en: Money and income in their own land
+              de: lebte fern und wollte die Wahl seines Sohnes
+              en: lived far away and wanted his son elected
           - left:
-              de: Zölle verlangen
-              en: Charge tolls
+              de: Heinrich (VII.)
+              en: Henry (VII)
             right:
-              de: Einnahmen von Händlern auf ihren Straßen
-              en: Income from merchants on their roads
+              de: regierte nördlich der Alpen und brauchte Helfer
+              en: ruled north of the Alps and needed helpers
           - left:
-              de: Burgen bauen
-              en: Build castles
+              de: Heinrich IV.
+              en: Henry IV
             right:
-              de: Schutz und Macht über das Umland
-              en: Protection and power over the surrounding land
+              de: bekam 1077 einen Gegner als zweiten König
+              en: got an opponent as second king in 1077
+          - left:
+              de: Rudolf von Rheinfelden
+              en: Rudolf of Rheinfelden
+            right:
+              de: versprach wohl, dass Könige gewählt werden
+              en: probably promised that kings would be elected
         distractors:
-          - de: Stimme bei der Papstwahl
-            en: A vote in the papal election
+          - de: verbot den Fürsten, ihr Land zu vererben
+            en: forbade the princes to pass on their land
         explanation:
-          de: Diese Rechte hatten vorher dem König gehört. Nun gaben sie den Fürsten Geld und Stärke.
-          en: These rights had belonged to the king before. Now they gave the princes money and strength.
+          de: "Jedes Mal half es den Fürsten: Wer um die Krone kämpfte oder Hilfe brauchte, musste ihnen entgegenkommen."
+          en: "Each time it helped the princes: whoever fought for the crown or needed help had to meet them halfway."
       - type: multiple-choice
         id: gruende-auswahl
         text:
-          de: Welche Gründe machten die Fürsten stärker? Wähle alle passenden.
-          en: Which reasons made the princes stronger? Choose all that fit.
+          de: "Was machte die Fürsten stärker? Wähle alles Passende."
+          en: "What made the princes stronger? Choose all that fit."
         options:
           - text:
-              de: Sie vererbten ihr Land an ihre Söhne.
-              en: They passed their land on to their sons.
+              de: "Die Fürsten vererbten ihre Lehen in der eigenen Familie weiter."
+              en: "The princes passed on their fiefs within their own family."
             correct: true
             info:
-              de: Richtig. So blieb das Land in der Familie.
-              en: Right. So the land stayed in the family.
+              de: "Richtig. So blieb das Land in der Familie."
+              en: "Right. So the land stayed in the family."
           - text:
-              de: Der König stritt mit dem Papst und brauchte Hilfe.
-              en: The king quarrelled with the pope and needed help.
-            correct: true
-            info:
-              de: Richtig. Das nutzten die Fürsten aus.
-              en: Right. The princes took advantage of it.
-          - text:
-              de: Der König gab ihnen Rechte ab.
-              en: The king gave rights to them.
-            correct: true
-            info:
-              de: Richtig. Das stand in den Urkunden von 1220 und 1232.
-              en: Right. This was in the charters of 1220 and 1232.
-          - text:
-              de: Der Papst machte sie zu Königen.
-              en: The pope made them kings.
+              de: "Die Fürsten gaben ihre Lehen beim Tod an den König zurück."
+              en: "The princes returned their fiefs to the king when they died."
             correct: false
             info:
-              de: Davon wissen wir nichts. Die Fürsten blieben Fürsten.
-              en: We know nothing of this. The princes stayed princes.
+              de: "Die Fürsten vererbten ihre Lehen an ihre Söhne."
+              en: "The princes passed their fiefs on to their sons."
+          - text:
+              de: "Die Fürsten nutzten einen Streit und wählten einen Gegenkönig."
+              en: "The princes used a quarrel and elected a rival king."
+            correct: true
+            info:
+              de: "Richtig. So war es 1077 im Streit zwischen König und Papst."
+              en: "Right. This happened in 1077 in the quarrel between king and pope."
+          - text:
+              de: "Die Fürsten erhielten ihre Rechte als Dank vom Papst in Rom."
+              en: "The princes received their rights as thanks from the pope in Rome."
+            correct: false
+            info:
+              de: "Die Rechte kamen vom König, nicht vom Papst."
+              en: "The rights came from the king, not from the pope."
+          - text:
+              de: "Die Fürsten ließen sich ihre Unterstützung mit Rechten bezahlen."
+              en: "The princes had their support paid for with rights."
+            correct: true
+            info:
+              de: "Richtig. Das zeigen die Urkunden von 1220 bis 1232."
+              en: "Right. The charters from 1220 to 1232 show this."
         explanation:
-          de: Mehrere Dinge kamen zusammen. Kein einzelner Grund erklärt allein, warum die Fürsten so stark wurden.
-          en: Several things came together. No single reason explains alone why the princes became so strong.
+          de: "Mehrere Dinge kamen zusammen. Kein Grund allein erklärt, warum die Fürsten so stark wurden."
+          en: "Several things came together. No single reason explains why the princes became so strong."
       - type: single-choice
         id: quelle-friedrich
         text:
-          de: Was zeigt die Urkunde über die Machtverhältnisse?
-          en: What does the charter show about the balance of power?
+          de: "Was verrät die Urkunde von 1231 darüber, wer Macht hatte?"
+          en: "What does the charter of 1231 tell you about who had power?"
         options:
           - text:
-              de: Der König gab Rechte ab, weil er die Zustimmung der Fürsten brauchte.
-              en: The king gave up rights because he needed the princes' consent.
+              de: "Der König zwang die Fürsten, ihm ihre Rechte im Land zu überlassen."
+              en: "The king forced the princes to hand him their rights in the land."
+            correct: false
+            info:
+              de: "Es ist umgekehrt: In der Urkunde verzichtet der König auf Rechte."
+              en: "It is the other way round: in the charter the king gives up rights."
+          - text:
+              de: "Der König gab Rechte ab, weil er die Hilfe der Fürsten brauchte."
+              en: "The king gave up rights because he needed the princes' help."
             correct: true
             info:
-              de: Richtig. Er bezahlte mit Rechten für ihre Unterstützung.
-              en: Right. He paid with rights for their support.
+              de: "Richtig. Er bezahlte ihre Unterstützung mit Rechten."
+              en: "Right. He paid for their support with rights."
           - text:
-              de: Der König zwang die Fürsten, ihm ihre Rechte zu überlassen.
-              en: The king forced the princes to hand their rights over to him.
+              de: "Die Fürsten nahmen sich die Rechte, ohne dass der König zustimmte."
+              en: "The princes took the rights without the king agreeing."
             correct: false
             info:
-              de: Die Urkunde gibt Rechte an die Fürsten, sie nimmt keine.
-              en: The charter gives rights to the princes, it takes none.
+              de: "Der König stellte die Urkunde selbst aus. Er stimmte also zu."
+              en: "The king issued the charter himself. So he did agree."
           - text:
-              de: Die Fürsten nahmen sich die Rechte, ohne dass der König zustimmte.
-              en: The princes took the rights without the king's consent.
+              de: "Die Kirche verlangte vom König, den Fürsten Rechte zu geben."
+              en: "The church demanded that the king give the princes rights."
             correct: false
             info:
-              de: Der König stellte die Urkunde selbst aus.
-              en: The king issued the charter himself.
-          - text:
-              de: Die Kirche verlangte, dass der König Rechte abgibt.
-              en: The church demanded that the king give up rights.
-            correct: false
-            info:
-              de: In der Urkunde steht davon nichts. Es ging um Fürsten und König.
-              en: The charter says nothing of this. It was about princes and king.
+              de: "Davon sagt die Quelle nichts. Es geht um den König und die Fürsten."
+              en: "The source says nothing of this. It is about the king and the princes."
         explanation:
-          de: Eine Urkunde zeigt, was der Aussteller bereit war zu geben. Daran erkennst du, wer stark war.
-          en: A charter shows what the issuer was ready to give. From that you see who was strong.
+          de: "Eine Urkunde zeigt, was ihr Aussteller zu geben bereit war. Wer viel geben musste, war auf andere angewiesen."
+          en: "A charter shows what its issuer was ready to give. Whoever had to give a lot depended on others."

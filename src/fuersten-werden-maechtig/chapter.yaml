@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Die Fürsten werden mächtig, en: The princes become powerful }
 summary:
-  de: Warum die Landesfürsten stärker wurden und wie die Kurfürsten den König wählten.
-  en: Why the territorial princes grew stronger and how the prince-electors chose the king.
+  de: "Warum die Fürsten in ihren Ländern immer stärker wurden und wie die Kurfürsten den König wählten."
+  en: "Why the princes grew stronger and stronger in their lands and how the prince-electors chose the king."
 pages: [ueberblick, fuerstenmacht, kurfuersten]

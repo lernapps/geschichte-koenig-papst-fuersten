@@ -7,6 +7,11 @@ description:
   en: "Election, anointing, crowning and the signs of power: you explain how a king justified his rule."
 competencies:
   - koenigserhebung
+scope:
+  de: |
+    Die Seite erklärt, wie jemand König wurde. Zuerst wählten ihn die Fürsten, denn ohne sie konnte er nicht regieren. Dann salbte ihn ein Erzbischof mit heiligem Öl, das sollte zeigen, dass Gott ihn ausgewählt hat. Dann wurde er gekrönt, von 936 bis 1531 meist in Aachen, und bekam die Herrschaftszeichen (Reichskleinodien): Krone, Reichsapfel, Zepter, Schwert, Heilige Lanze. Kaiser wurde er erst durch die Krönung des Papstes in Rom. Die Zeichen stützten die Herrschaft, ersetzten aber nicht die Wahl. Die Reichskrone in Wien ist ein Überrest, wohl aus der zweiten Hälfte des 10. Jahrhunderts.
+  en: |
+    The page explains how someone became king. First the princes elected him, because he could not rule without them. Then an archbishop anointed him with holy oil, meant to show that God had chosen him. Then he was crowned, from 936 to 1531 mostly in Aachen, and received the signs of power (imperial regalia): crown, orb, sceptre, sword, Holy Lance. He only became emperor when the pope crowned him in Rome. The signs supported rule but did not replace the election. The imperial crown in Vienna is a remain, probably from the second half of the 10th century.
 blocks:
   - type: section
     id: einstieg
@@ -16,20 +21,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "**Das kannst du nach dieser Seite:** Du erklärst, wie jemand im Mittelalter König wurde und wofür die Herrschaftszeichen standen.
+          de: |
+            **Das kannst du nach dieser Seite:** Du erklärst, wie jemand im Mittelalter König wurde. Du erklärst auch, wie Salbung, Krone und andere Zeichen zeigen sollten: Dieser König darf herrschen.
 
+            Im Reich gab es drei Kräfte. Der **König** herrschte. Die **Fürsten** waren mächtige Adlige mit eigenem Land. Der König gab ihnen auch Land als **Lehen**, also nur geliehen. Dafür schworen sie ihm Treue. Der **Papst** war das Oberhaupt der Kirche in Rom.
 
-            Im Reich gab es drei Kräfte. Der **König** herrschte. Die **Fürsten** waren mächtige Adlige mit eigenem Land. Der **Papst** war das Oberhaupt der Kirche in Rom. Zusammen bilden sie das **Machtdreieck**. Es verändert sich von Seite zu Seite. Zuerst: Wer stützt den König?
+            Zusammen bilden die drei das **Machtdreieck**. Es zeigt: Wer gibt wem etwas? Es verändert sich von Seite zu Seite. Zuerst geht es darum: Wer stützt den König?
+          en: |
+            **What you can do after this page:** You explain how someone became king in the Middle Ages. You also explain how anointing, crown and other signs were meant to show: this king is allowed to rule.
 
-            "
-          en:
-            "**What you can do after this page:** You explain how someone became king in the Middle Ages and what the signs of power stood for.
+            There were three forces in the empire. The **king** ruled. The **princes** were powerful nobles with land of their own. The king also gave them land as a **fief**, that is, only on loan. In return they swore loyalty to him. The **pope** was the head of the church in Rome.
 
-
-            There were three forces in the empire. The **king** ruled. The **princes** were powerful nobles with land of their own. The **pope** was the head of the church in Rome. Together they form the **triangle of power**. It changes from page to page. First: who supports the king?
-
-            "
+            Together the three form the **triangle of power**. It shows: who gives what to whom? It changes from page to page. First the question is: who supports the king?
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -107,11 +110,11 @@ blocks:
                 en: grant land to
             - id: kroent
               text:
-                de: krönt zum Kaiser
-                en: crowns as emperor
+                de: krönt
+                en: crowns
               mehr:
-                de: krönen zum Kaiser
-                en: crown as emperor
+                de: krönen
+                en: crown
           texte:
             satz:
               de: "{von} {verb} {nach}."
@@ -151,20 +154,26 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Ein König wurde in drei Schritten König. Erstens **wählten** ihn die Fürsten. Zweitens **salbte** ihn ein Erzbischof (ein hoher Bischof) mit heiligem Öl. Die **Salbung** sollte zeigen: Gott hat diesen König ausgewählt. Drittens wurde er **gekrönt** und bekam die Herrschaftszeichen. Von 936 bis 1531 fand die Krönung meist in Aachen statt.
+          de: |
+            Ein Mann wurde in drei Schritten König.
 
+            Erstens **wählten** ihn die Fürsten. Ohne sie konnte er nicht regieren, denn sie hatten eigenes Land und viel Macht. Deshalb brauchte er ihre Zustimmung.
 
-            Kaiser wurde ein König erst, wenn der Papst ihn in Rom krönte. Die Krone allein machte also niemanden zum König. Er brauchte die Wahl und die Zustimmung der Fürsten.
+            Zweitens **salbte** ihn ein Erzbischof (ein hoher Bischof) mit heiligem Öl. Die **Salbung** sollte zeigen: Gott hat diesen König ausgewählt. Wer ihm nicht gehorchte, widersprach damit auch Gott.
 
-            "
-          en:
-            "A king became king in three steps. First the princes **elected** him. Second an archbishop **anointed** him with holy oil. The **anointing** was meant to show: God has chosen this king. Third he was **crowned** and received the signs of power. From 936 to 1531 the crowning mostly took place in Aachen.
+            Drittens wurde er **gekrönt** und bekam die Herrschaftszeichen. Von 936 bis 1531 fand die Krönung meist in Aachen statt. So sahen alle: Er ist jetzt König.
 
+            Kaiser war er damit noch nicht. Das wurde ein König erst, wenn der Papst ihn in Rom krönte.
+          en: |
+            A man became king in three steps.
 
-            A king only became emperor when the pope crowned him in Rome. So the crown alone did not make anyone king. He needed the election and the consent of the princes.
+            First the princes **elected** him. He could not rule without them, because they had their own land and much power. So he needed their consent.
 
-            "
+            Second an archbishop (a high bishop) **anointed** him with holy oil. The **anointing** was meant to show: God has chosen this king. Whoever disobeyed him also went against God.
+
+            Third he was **crowned** and received the signs of power. From 936 to 1531 the crowning mostly took place in Aachen. So everyone could see: he is king now.
+
+            That did not yet make him emperor. A king only became emperor when the pope crowned him in Rome.
   - type: section
     id: zeichen
     title:
@@ -173,14 +182,14 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "**Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, galt als rechtmäßiger Herrscher. Die Fotos zeigen Originale in Wien: Krone, Kreuz mit Lanze, Reichsapfel und Szepter. Unten steht ein **Quellenkärtchen**. Es fragt auch: **Überrest** (ein Gegenstand oder Text aus der Zeit selbst) oder **Tradition** (später erzählt)?
+          de: |
+            **Herrschaftszeichen** sind Dinge, die zeigen: Hier herrscht ein König, der herrschen darf. Zusammen heißen sie **Reichskleinodien**. Wer sie besaß, hatte es leichter, als König anerkannt zu werden. Die Wahl durch die Fürsten ersetzten sie aber nicht.
 
-            "
-          en:
-            "**Signs of power** are objects that show: here rules a lawful king. Together they are called the **imperial regalia**. Whoever owned them counted as the lawful ruler. The photos show originals in Vienna: crown, cross with lance, orb and sceptre. Below is a **source card**. It also asks: **remains** (an object or text from the time itself) or **tradition** (told later)?
+            Wie sahen sie aus? Die Fotos zeigen die Originale in Wien: Krone, Kreuz mit Lanze, Reichsapfel und Zepter.
+          en: |
+            **Signs of power** are objects that show: here rules a king who is allowed to rule. Together they are called the **imperial regalia**. Whoever owned them found it easier to be accepted as king. But they did not replace the election by the princes.
 
-            "
+            What did they look like? The photos show the originals in Vienna: crown, cross with lance, orb and sceptre.
       - type: figure
         image: images/reichskrone-wien.jpg
         alt:
@@ -210,16 +219,22 @@ blocks:
       - type: figure
         image: images/reichsapfel-szepter-wien-schatzkammer.jpg
         alt:
-          de: "Braunes altes Foto: ein goldener Reichsapfel mit Edelsteinen und Kreuz. Darunter liegen zwei Szepter über Kreuz."
+          de: "Braunes altes Foto: ein goldener Reichsapfel mit Edelsteinen und Kreuz. Darunter liegen zwei Zepter über Kreuz."
           en: "Old brown photo: a golden orb with gems and a cross. Below it two sceptres lie crossed."
         caption:
-          de: Reichsapfel und zwei Szepter in der Schatzkammer in Wien. Das Foto ist eine alte Postkarte.
+          de: Reichsapfel und zwei Zepter in der Schatzkammer in Wien. Das Foto ist eine alte Postkarte.
           en: The orb and two sceptres in the treasury in Vienna. The photo is an old postcard.
         source:
           de: Verlagspostkarte „Wien. Schatzkammer“, zwischen 1884 und 1931, Library of Congress (keine bekannten Nutzungsbeschränkungen)
           en: Publisher's postcard "Wien. Schatzkammer", between 1884 and 1931, Library of Congress (no known restrictions)
         author: unbekannt
         licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Welche Aufgabe des Königs sollte jedes Zeichen zeigen? Das steht in der Tabelle.
+          en: |
+            Which task of the king was each sign meant to show? The table tells you.
       - type: table
         caption:
           de: Was sie zeigen sollten
@@ -250,6 +265,12 @@ blocks:
               en: Holy Lance
             - de: "Reliquie (ein heiliger Gegenstand), die als Lanze Christi galt: göttlicher Schutz im Kampf"
               en: "relic believed to be the lance of Christ: divine protection in battle"
+      - type: text
+        text:
+          de: |
+            Was wissen wir über die Krone selbst? Das fasst das **Quellenkärtchen** zusammen. Es fragt auch, ob die Quelle ein **Überrest** ist (ein Gegenstand oder Text aus der Zeit selbst) oder eine **Tradition** (später erzählt).
+          en: |
+            What do we know about the crown itself? The **source card** sums it up. It also asks whether the source is **remains** (an object or text from the time itself) or **tradition** (told later).
       - type: table
         caption:
           de: "Quellenkärtchen: die Reichskrone"
@@ -274,8 +295,8 @@ blocks:
               en: For the rulers of the empire at their crowning.
           - - de: Warum?
               en: Why?
-            - de: Sie machte die Herrschaft sichtbar und sollte sie rechtfertigen.
-              en: It made rule visible and was meant to justify it.
+            - de: Sie sollte alle sehen lassen, wer herrscht, und zeigen, dass er herrschen darf.
+              en: It was meant to let everyone see who rules, and to show that he is allowed to rule.
           - - de: Überrest oder Tradition?
               en: Remains or tradition?
             - de: "Überrest: Der Gegenstand selbst ist erhalten."
@@ -303,8 +324,8 @@ blocks:
       - type: matching
         id: zeichen-bedeutung
         text:
-          de: Ein Chronist beschreibt, was der König tut. Welches Herrschaftszeichen steht für diese Aufgabe?
-          en: A chronicler describes what the king does. Which sign of power stands for this task?
+          de: Ein Chronist (jemand, der Ereignisse aufschreibt) beschreibt, was der König tut. Welches Herrschaftszeichen steht für diese Aufgabe?
+          en: A chronicler (someone who writes down events) describes what the king does. Which sign of power stands for this task?
         pairs:
           - left:
               de: Er schlichtet einen Streit zwischen zwei Adligen und spricht Recht.
@@ -339,8 +360,8 @@ blocks:
       - type: ordering
         id: koenig-werden
         text:
-          de: Bring die Schritte in die richtige Reihenfolge, in der ein König König wurde.
-          en: Put the steps in the right order in which a king became king.
+          de: "Wie wurde ein Mann König und später Kaiser? Bring die Schritte in die richtige Reihenfolge."
+          en: "How did a man become king and later emperor? Put the steps in the right order."
         items:
           - de: Die Fürsten wählen ihn.
             en: The princes elect him.
@@ -351,8 +372,8 @@ blocks:
           - de: Der Papst krönt ihn in Rom zum Kaiser.
             en: The pope crowns him emperor in Rome.
         explanation:
-          de: Zuerst kam die Wahl, denn ohne die Fürsten war niemand König. Salbung und Krönung machten die Herrschaft sichtbar. Kaiser wurde ein König erst zuletzt.
-          en: The election came first, because without the princes nobody was king. Anointing and crowning made rule visible. A king only became emperor last.
+          de: Zuerst kam die Wahl, denn ohne die Fürsten konnte niemand regieren. Danach zeigten Salbung und Krönung allen, dass er herrschen darf. Kaiser wurde ein König erst zuletzt, durch den Papst.
+          en: The election came first, because nobody could rule without the princes. Then anointing and crowning showed everyone that he is allowed to rule. A king only became emperor last, through the pope.
       - type: single-choice
         id: krone-reicht
         text:
@@ -360,56 +381,56 @@ blocks:
           en: About 1100 a noble takes the crown from the treasury and puts it on. The princes have not elected him. What holds?
         options:
           - text:
-              de: Er ist trotzdem König, denn wer die Zeichen besitzt, herrscht.
-              en: He is king all the same, because whoever owns the signs rules.
+              de: Er ist noch nicht König, denn ihm fehlt die Krönung durch den Papst.
+              en: He is not yet king, because he lacks the crowning by the pope.
             correct: false
             info:
-              de: Die Zeichen halfen, sie ersetzten aber die Wahl nicht.
-              en: The signs helped, but they did not replace the election.
+              de: Der Papst krönte zum Kaiser. König wurde man schon vorher.
+              en: The pope crowned emperors. A man became king before that.
           - text:
-              de: Er ist nicht anerkannt, denn die Wahl durch die Fürsten fehlt.
-              en: He is not accepted, because the election by the princes is missing.
+              de: Er ist noch nicht König, denn ihm fehlt die Wahl durch die Fürsten.
+              en: He is not yet king, because he lacks the election by the princes.
             correct: true
             info:
-              de: Richtig. Die Zeichen stützten die Herrschaft, die Wahl und die Zustimmung der Fürsten kamen zuerst.
-              en: Right. The signs supported rule, but the election and the princes' consent came first.
+              de: Richtig. Die Zeichen stützten die Herrschaft, aber die Wahl kam zuerst.
+              en: Right. The signs supported rule, but the election came first.
           - text:
-              de: Er wird König, sobald ein Bischof ihn später salbt.
-              en: He becomes king as soon as a bishop anoints him later.
+              de: Er ist noch nicht König, denn ihm fehlen Reichsapfel und Zepter.
+              en: He is not yet king, because he lacks the orb and sceptre.
             correct: false
             info:
-              de: Die Salbung folgte auf die Wahl. Sie konnte sie nicht ersetzen.
-              en: The anointing followed the election. It could not replace it.
+              de: Auch alle Zeichen zusammen ersetzten die Wahl nicht.
+              en: Even all the signs together did not replace the election.
         explanation:
-          de: Ohne Wahl und Zustimmung der Fürsten blieb ein Herrscher ein Anspruchsteller, auch mit Krone.
-          en: Without election and consent of the princes a ruler remained a claimant, even with a crown.
+          de: Die Fürsten wollten selbst bestimmen, wem sie gehorchen. Ohne ihre Wahl half auch die Krone nicht.
+          en: The princes wanted to decide for themselves whom to obey. Without their election even the crown did not help.
       - type: single-choice
         id: warum-salbung
         text:
-          de: Was bewirkte die Salbung eines Königs?
-          en: What did the anointing of a king achieve?
+          de: Ein Adliger gehorcht einem gesalbten König nicht. Wie sah man das wegen der Salbung?
+          en: A noble does not obey an anointed king. How was this seen because of the anointing?
         options:
           - text:
-              de: Sie zeigte, dass Gott den König ausgewählt hatte, und gab seiner Herrschaft kirchliche Würde.
-              en: It showed that God had chosen the king and gave his rule churchly dignity.
+              de: Der Adlige stellt sich damit auch gegen Gott.
+              en: The noble is thereby also going against God.
             correct: true
             info:
-              de: Richtig. Das heilige Öl hob den König über andere Adlige.
-              en: Right. The holy oil raised the king above other nobles.
+              de: Richtig. Die Salbung sollte zeigen, dass Gott den König ausgewählt hat.
+              en: Right. The anointing was meant to show that God had chosen the king.
           - text:
-              de: Sie ersetzte die Wahl durch die Fürsten, denn Gott hatte schon entschieden.
-              en: It replaced the election by the princes, since God had already decided.
+              de: Der Adlige stellt sich damit auch gegen den Papst.
+              en: The noble is thereby also going against the pope.
             correct: false
             info:
-              de: Die Wahl blieb nötig. Die Salbung kam danach.
-              en: The election remained necessary. The anointing came afterwards.
+              de: Die Salbung nahm ein Erzbischof vor. Sie sollte Gottes Wahl zeigen.
+              en: An archbishop did the anointing. It was meant to show God's choice.
           - text:
-              de: Sie machte den König zum Kaiser, weil sie vom Papst vorgenommen wurde.
-              en: It made the king emperor, because the pope performed it.
+              de: Der Adlige verliert damit sein Land an den Erzbischof.
+              en: The noble thereby loses his land to the archbishop.
             correct: false
             info:
-              de: Kaiser wurde er erst durch die Krönung des Papstes in Rom. Die Salbung nahm meist ein Erzbischof vor.
-              en: He became emperor only through the pope's crowning in Rome. An archbishop usually did the anointing.
+              de: Der Erzbischof salbte den König. Er bekam dadurch kein Land der Adligen.
+              en: The archbishop anointed the king. This gave him no land of the nobles.
         explanation:
-          de: "Die Salbung stützte die Herrschaft: Der König regierte nicht nur durch Wahl, sondern auch im Namen Gottes."
-          en: "The anointing supported rule: the king ruled not only by election but also in the name of God."
+          de: "Die Salbung stützte die Herrschaft: Der König regierte nicht nur, weil Fürsten ihn gewählt hatten, sondern auch im Namen Gottes."
+          en: "The anointing supported rule: the king ruled not only because princes had elected him, but also in the name of God."

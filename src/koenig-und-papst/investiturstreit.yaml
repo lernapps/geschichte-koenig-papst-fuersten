@@ -7,6 +7,11 @@ description:
   en: "The quarrel over appointing bishops, the Investiture Controversy: you explain what it was about and how it ended."
 competencies:
   - investiturstreit
+scope:
+  de: |
+    Die Seite erklärt den Investiturstreit. Die Investitur ist die Einsetzung eines Bischofs in sein Amt, mit Ring und Stab. Bischöfe leiteten die Kirche und regierten für den König Teile des Reiches, deshalb setzte er sie selbst ein. Reformer wollten, dass weltliche Herrscher keine geistlichen Zeichen vergeben und Kirchenämter nicht verkauft werden. Gregor VII. schrieb 1075 im Dictatus papae, der Papst dürfe Kaiser absetzen. 1076 erklärte Heinrich IV. den Papst für abgesetzt, Gregor schloss ihn aus der Kirche aus (Kirchenbann). Das Wormser Konkordat 1122 beendete den Streit: Der Kaiser gab die Investitur mit Ring und Stab auf, behielt ein Mitspracherecht und verlieh weiter Land und Rechte.
+  en: |
+    The page explains the Investiture Controversy. Investiture means appointing a bishop to his office, with ring and staff. Bishops led the church and governed parts of the empire for the king, so he appointed them himself. Reformers wanted secular rulers not to hand out churchly signs and church offices not to be sold. In 1075 Gregory VII wrote in the Dictatus papae that the pope may depose emperors. In 1076 Henry IV declared the pope deposed, and Gregory shut him out of the church (excommunication). The Concordat of Worms of 1122 ended the quarrel: the emperor gave up investiture with ring and staff, kept a say and went on granting land and rights.
 blocks:
   - type: section
     id: einstieg
@@ -16,20 +21,22 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "**Das kannst du nach dieser Seite:** Du erklärst, worum König und Papst im Investiturstreit stritten und warum Heinrich IV. am Ende nach Canossa ging.
+          de: |
+            **Das kannst du nach dieser Seite:** Du erklärst, worum König und Papst im Investiturstreit stritten und warum Heinrich IV. am Ende nach Canossa ging.
 
+            Jetzt kommt der Streit zwischen König und Papst. Es ging um die Bischöfe.
 
-            Auf der Seite davor hast du gelernt, wie ein König König wurde. Jetzt kommt der Streit mit dem Papst. Es ging um die Bischöfe. Ein **Bischof** war ein Geistlicher und zugleich ein Herr über Land und Burgen. Wer ihn einsetzte, hatte viel Macht. Diese Einsetzung heißt **Investitur**.
+            Ein **Bischof** leitete die Kirche in seinem Gebiet. Zugleich herrschte er über Land und Burgen. Wer ihn in sein Amt einsetzte, hatte deshalb viel Macht. Diese Einsetzung heißt **Investitur**.
 
-            "
-          en:
-            "**What you can do after this page:** You explain what king and pope quarrelled about in the Investiture Controversy and why Henry IV finally went to Canossa.
+            Bischöfe waren **Geistliche**, also Männer im Dienst der Kirche. Wer wollte sie einsetzen? Das Machtdreieck zeigt es.
+          en: |
+            **What you can do after this page:** You explain what king and pope quarrelled about in the Investiture Controversy and why Henry IV finally went to Canossa.
 
+            Now comes the quarrel between king and pope. It was about the bishops.
 
-            On the page before you learned how a king became king. Now comes the quarrel with the pope. It was about the bishops. A **bishop** was a clergyman and also a lord over land and castles. Whoever appointed him had a lot of power. This appointing is called **investiture**.
+            A **bishop** led the church in his region. At the same time he ruled over land and castles. So whoever appointed him to his office had a lot of power. This appointing is called **investiture**.
 
-            "
+            Bishops were **clergy**, that is, men in the service of the church. Who wanted to appoint them? The triangle of power shows it.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -93,25 +100,25 @@ blocks:
           verben:
             - id: setzt-ein
               text:
-                de: setzt ein
+                de: ernennt
                 en: appoints
               mehr:
-                de: setzen ein
+                de: ernennen
                 en: appoint
             - id: will-einsetzen
               text:
-                de: will selbst einsetzen
-                en: wants to appoint
+                de: beansprucht
+                en: claims
               mehr:
-                de: wollen selbst einsetzen
-                en: want to appoint
+                de: beanspruchen
+                en: claim
             - id: bannt
               text:
-                de: schließt aus der Kirche aus
-                en: excludes from the church
+                de: bannt
+                en: excommunicates
               mehr:
-                de: schließen aus der Kirche aus
-                en: exclude from the church
+                de: bannen
+                en: excommunicate
           texte:
             satz:
               de: "{von} {verb} {nach}."
@@ -151,20 +158,26 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Die deutschen Könige setzten Bischöfe seit langem selbst ein, mit **Ring und Stab**. Denn Bischöfe regierten für den König ein großes Stück des Reiches. Reformer in der Kirche sagten: Das ist falsch. Ein weltlicher Herrscher darf keine geistlichen Zeichen vergeben. Auch den Verkauf von Kirchenämtern für Geld wollten sie stoppen.
+          de: |
+            **Der König:** Die deutschen Könige setzten die Bischöfe seit langem selbst ein. Dabei gaben sie ihnen **Ring und Stab**. Bischöfe regierten für den König einen großen Teil des Reiches. Deshalb wollte er treue Männer in diesen Ämtern.
 
+            **Die Reformer:** Manche in der Kirche wollten sie erneuern. Ein **weltlicher** Herrscher, also einer außerhalb der Kirchenämter, sagten sie, darf keine **geistlichen** Zeichen vergeben, also keine Zeichen eines Kirchenamts. Auch den Verkauf von Kirchenämtern für Geld wollten sie stoppen.
 
-            Papst Gregor VII. ging 1075 noch weiter. In einer Schrift hielt er fest, was der Papst darf. Ein Satz davon steht unten. Bald danach, 1076, erklärte Heinrich IV. den Papst für abgesetzt, und Gregor schloss ihn aus der Kirche aus.
+            **Der Papst:** Gregor VII. ging 1075 noch weiter. Er wollte, dass der Papst über allen steht, auch über Königen und Kaisern. In einer Schrift hielt er fest, was der Papst darf.
 
-            "
-          en:
-            "The German kings had appointed bishops themselves for a long time, with **ring and staff**. Bishops ran a large part of the empire for the king. Reformers in the church said: this is wrong. A secular ruler must not hand out churchly signs. They also wanted to stop the sale of church offices for money.
+            **Der Bruch:** Heinrich IV. war damals König, noch nicht Kaiser. Ende 1075 tadelte Gregor ihn, weil er weiter Bischöfe einsetzte, und drohte ihm. Heinrich wollte nicht nachgeben, weil er die Bischöfe brauchte. 1076 erklärte er den Papst für abgesetzt. Gregor antwortete mit dem Kirchenbann: Er schloss Heinrich aus der Kirche aus.
 
+            Was forderte Gregor? Lies zwei Sätze. **Untertanen** sind Menschen, die einem Herrscher gehorchen müssen. Mit dem **Treueid** schwören sie ihm Treue.
+          en: |
+            **The king:** The German kings had appointed the bishops themselves for a long time. In doing so they gave them **ring and staff**. Bishops ran a large part of the empire for the king. So he wanted loyal men in these offices.
 
-            Pope Gregory VII went further in 1075. In a text he wrote down what the pope may do. One sentence of it is below. Soon after, in 1076, Henry IV declared the pope deposed, and Gregory excluded him from the church.
+            **The reformers:** Some people in the church wanted to renew it. A **secular** ruler, that is, one who holds no church office, they said, must not hand out **churchly** signs, that is, signs of a church office. They also wanted to stop the sale of church offices for money.
 
-            "
+            **The pope:** In 1075 Gregory VII went further. He wanted the pope to stand above everyone, even above kings and emperors. In a text he wrote down what the pope may do.
+
+            **The break:** Henry IV was king then, not yet emperor. At the end of 1075 Gregory rebuked him for still appointing bishops, and threatened him. Henry did not want to give in, because he needed the bishops. In 1076 he declared the pope deposed. Gregory answered with excommunication: he shut Henry out of the church.
+
+            What did Gregory demand? Read two sentences. **Subjects** are people who must obey a ruler. With the **oath of loyalty** they swear to be loyal to him.
       - type: quote
         text:
           de: Dem Papst ist es erlaubt, Kaiser abzusetzen. Er kann Untertanen von ihrem Treueid gegenüber Ungerechten lösen.
@@ -194,6 +207,12 @@ blocks:
           en: Dictatus papae, Registrum Vaticanum 2, 1075, Vatican Archives; reproduction (Wikimedia Commons, public domain)
         author: Kanzlei Gregors VII.
         licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Wer schrieb das, wann und wozu?
+          en: |
+            Who wrote this, when and why?
       - type: table
         caption:
           de: "Quellenkärtchen: Dictatus papae"
@@ -218,8 +237,8 @@ blocks:
               en: Probably for the pope and his advisers. It was a kind of memorandum.
           - - de: Warum?
               en: Why?
-            - de: Der Papst hielt fest, wie er seine Rolle sah.
-              en: The pope wrote down how he saw his role.
+            - de: Der Papst hielt fest, welche Rechte er als Papst zu haben glaubte.
+              en: The pope wrote down which rights he believed he had as pope.
           - - de: Überrest oder Tradition?
               en: Remains or tradition?
             - de: "Überrest: Der Text ist aus dieser Zeit überliefert."
@@ -246,14 +265,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Der Streit zog sich fast 50 Jahre hin. 1122 einigten sich Kaiser und Papst in Worms im **Wormser Konkordat**. Der Kaiser gab die Investitur mit Ring und Stab auf. Er behielt ein Mitspracherecht, und er verlieh weiter die weltlichen Güter der Bischöfe. Keiner hatte ganz gewonnen.
+          de: |
+            Der Streit dauerte fast 50 Jahre. Keine Seite konnte die andere ganz besiegen.
 
-            "
-          en:
-            "The quarrel dragged on for almost 50 years. In 1122 emperor and pope agreed in Worms in the **Concordat of Worms**. The emperor gave up investiture with ring and staff. He kept a say in the choice, and he went on granting the secular lands of the bishops. Neither side had won completely.
+            1122 regierten ein neuer Kaiser und ein neuer Papst. Sie einigten sich in Worms. Diese Einigung heißt **Wormser Konkordat**.
 
-            "
+            Die Lösung trennte zwei Dinge. Der Kaiser gab die Investitur mit Ring und Stab auf, denn das geistliche Amt sollte Sache der Kirche sein. Den Bischof wählten nun Geistliche seiner Kirche. Der Kaiser durfte bei dieser Wahl mitreden. Außerdem gab er dem Bischof Land und Rechte, denn er brauchte ihn weiterhin zum Regieren.
+          en: |
+            The quarrel lasted almost 50 years. Neither side could defeat the other completely.
+
+            In 1122 there was a new emperor and a new pope. They came to an agreement in Worms. It is called the **Concordat of Worms**.
+
+            The solution separated two things. The emperor gave up investiture with ring and staff, because the churchly office was to be a matter for the church. Now clergy of the bishop's church elected the bishop. The emperor was allowed to have a say in this election. He also gave the bishop land and rights, because he still needed him to govern.
   - type: section
     id: uebung
     title:
@@ -266,13 +289,6 @@ blocks:
           de: Worum stritten König und Papst im Investiturstreit?
           en: What did king and pope quarrel about in the Investiture Controversy?
         options:
-          - text:
-              de: Wer die Bischöfe in ihr Amt einsetzen darf.
-              en: Who may appoint the bishops to their office.
-            correct: true
-            info:
-              de: Richtig. Bischöfe hatten Land und Macht, darum wollten beide über sie bestimmen.
-              en: Right. Bishops had land and power, so both wanted to decide about them.
           - text:
               de: Ob der König von der Kirche Steuern verlangen darf.
               en: Whether the king may demand taxes from the church.
@@ -288,6 +304,13 @@ blocks:
               de: Die Kaiserkrönung durch den Papst war nicht umstritten. Der Streit ging um die Bischöfe.
               en: The imperial crowning by the pope was not disputed. The quarrel was about the bishops.
           - text:
+              de: Wer die Bischöfe in ihr Amt einsetzen darf.
+              en: Who may appoint the bishops to their office.
+            correct: true
+            info:
+              de: Richtig. Bischöfe hatten Land und Macht. Darum wollten beide über sie bestimmen.
+              en: Right. Bishops had land and power, so both wanted to decide about them.
+          - text:
               de: Ob die Fürsten den König wählen dürfen.
               en: Whether the princes may elect the king.
             correct: false
@@ -295,8 +318,8 @@ blocks:
               de: Die Wahl war nicht der Auslöser. Sie wurde erst später wichtig.
               en: The election was not the trigger. It became important only later.
         explanation:
-          de: "Hinter dem Streit stand die Frage, wer mehr Macht hat: der König oder der Papst."
-          en: "Behind the quarrel stood the question of who has more power: the king or the pope."
+          de: "Dahinter stand eine größere Frage: Wer steht höher, der König oder der Papst?"
+          en: "Behind it stood a bigger question: who stands higher, the king or the pope?"
       - type: single-choice
         id: bischof-macht
         text:
@@ -304,26 +327,26 @@ blocks:
           en: Why did the king want to appoint the bishops himself?
         options:
           - text:
-              de: Bischöfe verwalteten Land und Burgen und regierten für ihn einen Teil des Reiches.
-              en: Bishops managed land and castles and governed part of the empire for him.
+              de: Sie regierten für ihn Teile des Reiches, deshalb brauchte er treue Männer.
+              en: They governed parts of the empire for him, so he needed loyal men.
             correct: true
             info:
-              de: Richtig. Er brauchte treue Männer in diesen Ämtern.
-              en: Right. He needed loyal men in these offices.
+              de: Richtig. Ein treuer Bischof half dem König, sein Reich zu regieren.
+              en: Right. A loyal bishop helped the king to run his empire.
           - text:
-              de: Bischöfe führten das Heer des Papstes und mussten ihm gehorchen.
-              en: Bishops led the pope's army and had to obey him.
+              de: Sie führten das Heer des Papstes, deshalb wollte er es unter Kontrolle haben.
+              en: They led the pope's army, so he wanted to control it.
             correct: false
             info:
               de: Bischöfe waren keine Heerführer des Papstes. Sie dienten oft dem König.
               en: Bishops were not the pope's army leaders. They often served the king.
           - text:
-              de: Bischöfe durften den König wählen und stützten dann seine Krönung.
-              en: Bishops could elect the king and then supported his crowning.
+              de: Sie durften allein den Papst wählen, deshalb wollte er sie auf seiner Seite.
+              en: They alone could elect the pope, so he wanted them on his side.
             correct: false
             info:
-              de: Die Wahl lag bei den Fürsten. Bischöfe waren aber oft zugleich Fürsten.
-              en: The election lay with the princes. Bishops were often princes as well, though.
+              de: Den Papst zu wählen war nicht der Grund. Der König brauchte die Bischöfe zum Regieren.
+              en: Electing the pope was not the reason. The king needed the bishops to govern.
         explanation:
           de: Wer einen Bischof einsetzte, gewann einen Verwalter, einen Berater und Land.
           en: Whoever appointed a bishop gained an administrator, an adviser and land.
@@ -355,11 +378,11 @@ blocks:
               de: Wormser Konkordat
               en: Concordat of Worms
             right:
-              de: Einigung von Kaiser und Papst
-              en: agreement of emperor and pope
+              de: Einigung zwischen Kaiser und Papst im Jahr 1122
+              en: agreement between emperor and pope in 1122
         explanation:
-          de: "Die Begriffe gehören zusammen: Die Investitur geschah mit Ring und Stab, der Bann war die Waffe des Papstes, das Konkordat beendete den Streit."
-          en: "The terms belong together: investiture took place with ring and staff, the ban was the pope's weapon, the concordat ended the quarrel."
+          de: "So hängt alles zusammen: Die Investitur geschah mit Ring und Stab. Mit dem Kirchenbann setzte der Papst den König unter Druck. Das Konkordat beendete den Streit."
+          en: "This is how it all connects: investiture took place with ring and staff. With excommunication the pope put pressure on the king. The concordat ended the quarrel."
       - type: ordering
         id: ablauf-streit
         text:
@@ -377,8 +400,8 @@ blocks:
           - de: Kaiser und Papst einigen sich in Worms.
             en: Emperor and pope agree in Worms.
         explanation:
-          de: Gregor schrieb 1075, Heinrich setzte ihn 1076 ab und wurde gebannt, 1077 folgte Canossa, 1122 der Kompromiss.
-          en: Gregory wrote in 1075, Henry declared him deposed in 1076 and was banned, Canossa followed in 1077, the compromise in 1122.
+          de: Gregor schrieb 1075 seine Forderungen auf. 1076 erklärte Heinrich ihn für abgesetzt und wurde gebannt. Deshalb ging er 1077 nach Canossa. Erst 1122 einigten sich Kaiser und Papst.
+          en: In 1075 Gregory wrote down his demands. In 1076 Henry declared him deposed and was excommunicated. That is why he went to Canossa in 1077. Emperor and pope only agreed in 1122.
       - type: single-choice
         id: dictatus-quelle
         text:
@@ -386,26 +409,26 @@ blocks:
           en: "In 1075 the pope wrote: he may depose emperors and release subjects from their oath. What does that show?"
         options:
           - text:
-              de: Gregor beanspruchte, über dem König zu stehen und ihn bei Ungehorsam zu bestrafen.
-              en: Gregory claimed to stand above the king and to punish him for disobedience.
-            correct: true
-            info:
-              de: Richtig. Wer Eide lösen kann, kann Gehorsam entziehen.
-              en: Right. Whoever can release oaths can withdraw obedience.
-          - text:
-              de: Gregor beschrieb nur den alten Brauch, den alle Päpste vor ihm gelebt hatten.
-              en: Gregory only described the old custom that all popes before him had lived.
+              de: Gregor beschrieb nur, was alle Könige den Päpsten längst erlaubt hatten.
+              en: Gregory only described what all kings had long allowed the popes to do.
             correct: false
             info:
               de: Das war eine neue, scharfe Forderung. Darum kam es zum Streit.
               en: This was a new, sharp demand. That is why the quarrel began.
           - text:
-              de: Gregor wollte dem König helfen, seine Bischöfe gegen die Fürsten zu behalten.
-              en: Gregory wanted to help the king keep his bishops against the princes.
+              de: Gregor wollte über Kaisern und Königen stehen und sie bestrafen können.
+              en: Gregory wanted to stand above emperors and kings and be able to punish them.
+            correct: true
+            info:
+              de: Richtig. Wer Eide lösen kann, kann Gehorsam entziehen.
+              en: Right. Whoever can release oaths can withdraw obedience.
+          - text:
+              de: Gregor wollte dem König helfen, seine Macht über die Fürsten zu behalten.
+              en: Gregory wanted to help the king keep his power over the princes.
             correct: false
             info:
               de: Der Papst stellte sich gegen den König, nicht neben ihn.
               en: The pope set himself against the king, not beside him.
         explanation:
-          de: Eine Quelle zeigt, was ihr Verfasser wollte. Hier ist es Gregors Sicht, nicht die ganze Wahrheit.
-          en: A source shows what its author wanted. Here it is Gregory's view, not the whole truth.
+          de: Eine Quelle zeigt, was ihr Verfasser wollte. Hier liest du Gregors Sicht. Andere sahen das anders.
+          en: A source shows what its author wanted. Here you read Gregory's view. Others saw it differently.
