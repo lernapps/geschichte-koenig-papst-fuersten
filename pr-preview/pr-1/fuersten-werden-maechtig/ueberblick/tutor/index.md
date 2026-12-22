@@ -51,6 +51,6 @@ Dafür musst du das Lehnswesen kennen. Kannst du das schon? Wenn nicht, lies hie
 
 - *Ich kann das Lehnswesen erklären: wer wem Land gab und wer dafür Treue und Dienste schuldete.* Der König konnte sein großes Reich nicht allein regieren. Deshalb gab er Adligen Land als **Lehen**, also als geliehenes Gut. Dafür schworen sie ihm Treue und halfen ihm, zum Beispiel im Krieg.
 
-Wann geschah, worum es hier geht? Das zeigt der Zeitstrahl.
+Wann geschah, worum es hier geht? Das zeigt der Zeitstrahl. Was die Goldene Bulle ist, erfährst du später in diesem Kapitel.
 
 Interaktiv: Zeitstrahl mit vier Epochen. Das Kapitel liegt im Mittelalter von 1122 bis 1356. Eingetragen: um 1220 Rechte für die Fürsten, 1356 Goldene Bulle. Davor: 1077 Canossa.

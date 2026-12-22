@@ -81,17 +81,17 @@ Source card: letter of Gregory VII:
 
 **Their threat:** In October 1076 they met in Tribur. They set an ultimatum, a last demand with a deadline: if Henry was still excommunicated in February 1077, they would elect a new king.
 
-**Henry's way out:** He had to get rid of the ban, or he would lose the crown. That is why he went to Canossa. The pope could hardly turn away a penitent, because a priest was supposed to forgive those who repent.
+**Henry's way out:** He had to get rid of the ban, or he would lose the crown. That is why he went to Canossa. The pope could hardly turn away a penitent, because a priest was supposed to forgive those who repent. Gregory lifted the ban.
 
 Still, in March 1077 some princes elected Rudolf of Rheinfelden as rival king. The quarrel over the bishops also went on. In 1080 Gregory excommunicated Henry again.
 
 **A later view:** In 1872 the German state quarrelled with the Catholic church. Chancellor Bismarck said in parliament that they would not go to Canossa. This meant: we will not give in. The phrase says more about 1872 than about 1077.
 
-Who put pressure on whom in 1077?
+Who put pressure on whom in 1077? The triangle of power shows it.
 
 Interactive: Triangle of power 1077: The pope excludes the king from the church. The princes threaten the king with a new election. The king begs the pope to free him from the ban.
 
-**Representation (about 1115):** The miniature, a painted picture in a book, does not show the pope. It shows the king asking Abbot Hugh and Matilda of Tuscany for help. The castle of Canossa belonged to Matilda. She sided with the pope. Hugh was head of the monastery of Cluny.
+**Representation (about 1115):** The miniature, a painted picture in a book, does not show the pope. It shows the king asking Abbot Hugh and Matilda of Tuscany for help. A later picture is not a forgery for that reason: it shows how people then looked back on Canossa. The castle of Canossa belonged to Matilda. She sided with the pope. Hugh was head of the monastery of Cluny.
 
 Picture: Medieval book painting: a ruler kneels before an abbot. On the right Matilda sits under a round arch. Caption: Henry IV kneels before Abbot Hugh of Cluny. Matilda of Tuscany sits on the right. Miniature in the Vita Mathildis by Donizo, about 1115.
 

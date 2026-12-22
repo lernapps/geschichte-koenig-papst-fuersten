@@ -49,9 +49,11 @@ Das Reich zerfiel in viele Herrschaften. Du erklärst, warum die Fürsten mächt
 
 Beim Streit um Canossa hast du gesehen: Die Fürsten konnten dem König sogar drohen, einen anderen zu wählen. Hier siehst du, wie ihre Macht weiter wuchs.
 
-Wer hatte im Reich die Macht, um 1100 und um 1250? Das zeigt die Karte. Schalte zwischen den beiden Jahren um. Die Karte ist ein **Schema**: Sie ist nicht genau und zeigt nur eine Auswahl. Die Küsten stammen von Natural Earth (gemeinfrei), die Gebiete sind grob gezeichnet.
+Wer hatte im Reich die Macht, um 1100 und um 1250? Das zeigen zwei Karten: zuerst um 1100, darunter um 1250. Jedes Gebiet hat eine Farbe und ein Muster, und unter der Karte stehen die Namen. Auf kleinen Bildschirmen stehen in der Karte nur Buchstaben. Anklicken musst du nichts. Die Karten sind ein **Schema**: Sie sind nicht genau und zeigen nur eine Auswahl. Die Küsten stammen von Natural Earth (gemeinfrei), die Gebiete sind grob gezeichnet.
 
-Interaktiv: Schematische Karte des Reiches. Um 1100 ist es ein Königreich unter einem König. Um 1250 besteht es aus vielen Herrschaften der Fürsten: Böhmen, Brandenburg, Sachsen, Pfalz, Mainz, Köln, Trier, Bayern, Österreich, Schwäbische Herrschaften, Hessen und Thüringen, Norddeutsche Herzogtümer und Braunschweig-Lüneburg.
+Interaktiv: Schematische Karte des Reiches um 1100: ein Königreich unter einem König.
+
+Interaktiv: Schematische Karte des Reiches um 1250 mit vielen Herrschaften der Fürsten: Böhmen, Brandenburg, Sachsen, Pfalz, Mainz, Köln, Trier, Bayern, Österreich, Schwäbische Herrschaften, Hessen und Thüringen, Norddeutsche Herzogtümer und Braunschweig-Lüneburg.
 
 ### Wie die Fürsten stark wurden
 

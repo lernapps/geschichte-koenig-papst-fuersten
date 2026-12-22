@@ -51,6 +51,8 @@ Im Reich gab es drei Kräfte. Der **König** herrschte. Die **Fürsten** waren m
 
 Zusammen bilden die drei das **Machtdreieck**. Es zeigt: Wer gibt wem etwas? Es verändert sich von Seite zu Seite. Zuerst geht es darum: Wer stützt den König?
 
+Jeder hat im Schaubild einen Kasten in eigener Farbe. Jeder Pfeil steht darunter als Satz, auf breiten Bildschirmen auch im Bild. Anklicken musst du nichts.
+
 Interaktiv: Machtdreieck mit drei Kästen: König (oben), Papst (unten links) und Fürsten (unten rechts). Die Fürsten wählen den König. Der König gibt den Fürsten Land als Lehen. Der Papst krönt den König zum Kaiser.
 
 ### Drei Schritte zum König

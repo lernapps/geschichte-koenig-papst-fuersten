@@ -81,17 +81,17 @@ Quellenkärtchen: Brief Gregors VII.:
 
 **Ihre Drohung:** Im Oktober 1076 trafen sie sich in Tribur. Sie stellten ein Ultimatum, also eine letzte Forderung mit Frist: Ist Heinrich im Februar 1077 noch im Bann, wählen sie einen neuen König.
 
-**Heinrichs Ausweg:** Er musste den Bann loswerden, sonst verlor er die Krone. Deshalb ging er nach Canossa. Als Büßer konnte der Papst ihn kaum abweisen, denn ein Priester sollte Reuigen vergeben.
+**Heinrichs Ausweg:** Er musste den Bann loswerden, sonst verlor er die Krone. Deshalb ging er nach Canossa. Als Büßer konnte der Papst ihn kaum abweisen, denn ein Priester sollte Reuigen vergeben. Gregor löste den Bann.
 
 Trotzdem wählten einige Fürsten im März 1077 Rudolf von Rheinfelden zum Gegenkönig. Auch der Streit um die Bischöfe ging weiter. 1080 bannte Gregor Heinrich noch einmal.
 
 **Eine spätere Sicht:** 1872 stritt der deutsche Staat mit der katholischen Kirche. Reichskanzler Bismarck sagte im Parlament, man gehe nicht nach Canossa. Das hieß: Wir geben nicht nach. Der Satz sagt mehr über 1872 als über 1077.
 
-Wer setzte 1077 wen unter Druck?
+Wer setzte 1077 wen unter Druck? Das zeigt das Machtdreieck.
 
 Interaktiv: Machtdreieck 1077: Der Papst schließt den König aus der Kirche aus. Die Fürsten drohen dem König mit einer Neuwahl. Der König bittet den Papst um Lösung vom Bann.
 
-**Darstellung (um 1115):** Die Miniatur, ein gemaltes Bild in einem Buch, zeigt nicht den Papst. Sie zeigt den König, der Abt Hugo und Mathilde von Tuszien um Hilfe bittet. Mathilde gehörte die Burg Canossa. Sie hielt zum Papst. Hugo leitete das Kloster Cluny.
+**Darstellung (um 1115):** Die Miniatur, ein gemaltes Bild in einem Buch, zeigt nicht den Papst. Sie zeigt den König, der Abt Hugo und Mathilde von Tuszien um Hilfe bittet. Gefälscht ist ein späteres Bild deshalb nicht: Es zeigt, wie man damals auf Canossa blickte. Mathilde gehörte die Burg Canossa. Sie hielt zum Papst. Hugo leitete das Kloster Cluny.
 
 Bild: Buchmalerei aus dem Mittelalter: Ein Herrscher kniet vor einem Abt. Rechts sitzt Mathilde unter einem Rundbogen. Bildunterschrift: Heinrich IV. kniet vor Abt Hugo von Cluny. Rechts sitzt Mathilde von Tuszien. Miniatur in der Vita Mathildis des Donizo, um 1115.
 

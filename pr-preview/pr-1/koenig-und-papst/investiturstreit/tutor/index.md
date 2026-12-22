@@ -51,7 +51,7 @@ Jetzt kommt der Streit zwischen König und Papst. Es ging um die Bischöfe.
 
 Ein **Bischof** leitete die Kirche in seinem Gebiet. Zugleich herrschte er über Land und Burgen. Wer ihn in sein Amt einsetzte, hatte deshalb viel Macht. Diese Einsetzung heißt **Investitur**.
 
-Bischöfe waren **Geistliche**, also Männer im Dienst der Kirche. Wer wollte sie einsetzen? Das Machtdreieck zeigt es.
+Bischöfe waren **Geistliche**, also Männer im Dienst der Kirche. Wer wollte sie einsetzen, also ernennen? Das Machtdreieck zeigt es. Darin steht auch „bannen“: Das heißt, jemanden aus der Kirche auszuschließen.
 
 Interaktiv: Machtdreieck mit König (oben), Papst (unten links) und Bischöfen (unten rechts). Der König setzt die Bischöfe ein. Der Papst will sie selbst einsetzen. Der Papst schließt den König aus der Kirche aus.
 
@@ -73,7 +73,7 @@ Was forderte Gregor? Lies zwei Sätze. **Untertanen** sind Menschen, die einem H
 
 Bild: Foto einer Pergamentseite mit lateinischer Liste von nummerierten Sätzen unter einer Überschrift. Bildunterschrift: Die Seite des Dictatus papae im päpstlichen Register von 1075.
 
-Wer schrieb das, wann und wozu?
+Wer schrieb das, wann und wozu? Das steht im Quellenkärtchen.
 
 Quellenkärtchen: Dictatus papae:
 - Was? | Eine kurze Liste von Grundsätzen des Papstes.
@@ -85,11 +85,11 @@ Quellenkärtchen: Dictatus papae:
 
 - **Investitur**: Die Einsetzung eines Bischofs oder Abtes in sein Amt, mit Ring und Stab.
 
-- **Kirchenbann**: Der Ausschluss aus der Kirche. Wer im Bann war, durfte nicht mehr an den Sakramenten teilnehmen.
+- **Kirchenbann**: Der Ausschluss aus der Kirche. Wer im Bann war, durfte an den heiligen Handlungen der Kirche, etwa der Kommunion, nicht mehr teilnehmen.
 
 ### Wie der Streit endete
 
-Der Streit dauerte fast 50 Jahre. Keine Seite konnte die andere ganz besiegen.
+Der Streit dauerte fast 50 Jahre. 1077 bat Heinrich in Canossa den Papst um Vergebung (nächste Seite). Doch keine Seite konnte die andere ganz besiegen.
 
 1122 regierten ein neuer Kaiser und ein neuer Papst. Sie einigten sich in Worms. Diese Einigung heißt **Wormser Konkordat**.
 

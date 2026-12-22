@@ -55,7 +55,7 @@ Sieben Fürsten wählen den König: Du erklärst, wer diese Kurfürsten waren un
 
 Wo lagen die Länder der sieben Kurfürsten? Das zeigt die Karte.
 
-Interaktiv: Schematische Karte der sieben Kurfürstentümer von 1356: Mainz, Köln, Trier, Pfalz, Sachsen, Brandenburg und Böhmen. Orte: Frankfurt (Wahl) und Aachen.
+Interaktiv: Schematische Karte der sieben Kurfürstentümer von 1356: Mainz, Köln, Trier, Pfalz, Sachsen, Brandenburg und Böhmen. Ort: Frankfurt (Wahl).
 
 ### Die Regeln der Goldenen Bulle
 
@@ -81,7 +81,7 @@ Quellenkärtchen: Goldene Bulle:
 - Warum? | Künftig sollte es keinen Streit mehr darum geben, wer König ist.
 - Überrest oder Tradition? | Überrest: Mehrere Ausfertigungen sind erhalten.
 
-Was bedeutete das für König, Papst und Fürsten? Das zeigt das **Machtdreieck**.
+Was bedeutete das für König, Papst und Fürsten? Das zeigt das **Machtdreieck**. Durchgestrichen ist, was nicht mehr gilt.
 
 Interaktiv: Machtdreieck nach der Goldenen Bulle: Die Kurfürsten wählen den König. Dass der Papst den König bestätigt, gilt nicht mehr seit 1338.
 
@@ -109,7 +109,7 @@ Interaktiv: Machtdreieck nach der Goldenen Bulle: Die Kurfürsten wählen den K�
 
 ### Und heute?
 
-Dass die Fürsten ihre Länder selbst regierten, prägte Deutschland lange. Noch heute ist es **föderal**: Die Bundesländer haben eigene Rechte, und der Bund teilt sich die Macht mit ihnen.
+Dass die Fürsten ihre Länder selbst regierten, prägte Deutschland lange. Noch heute ist es **föderal**: Die Bundesländer haben eigene Rechte, Parlamente und Regierungen und entscheiden manches selbst, zum Beispiel über Schulen. Der Bund teilt sich die Macht mit ihnen.
 
 - **Föderalismus**: Die Ordnung eines Staates, in dem sich Bund und Länder die Macht teilen.
 

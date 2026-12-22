@@ -51,7 +51,7 @@ Now comes the quarrel between king and pope. It was about the bishops.
 
 A **bishop** led the church in his region. At the same time he ruled over land and castles. So whoever appointed him to his office had a lot of power. This appointing is called **investiture**.
 
-Bishops were **clergy**, that is, men in the service of the church. Who wanted to appoint them? The triangle of power shows it.
+Bishops were **clergy**, that is, men in the service of the church. Who wanted to appoint them? The triangle of power shows it. It also says “excommunicate”: that means shutting someone out of the church.
 
 Interactive: Triangle of power with king (top), pope (bottom left) and bishops (bottom right). The king appoints the bishops. The pope wants to appoint them himself. The pope excludes the king from the church.
 
@@ -73,7 +73,7 @@ What did Gregory demand? Read two sentences. **Subjects** are people who must ob
 
 Picture: Photo of a parchment page with a Latin list of numbered sentences under a heading. Caption: The page of the Dictatus papae in the papal register of 1075.
 
-Who wrote this, when and why?
+Who wrote this, when and why? The source card tells you.
 
 Source card: Dictatus papae:
 - What? | A short list of principles of the pope.
@@ -85,11 +85,11 @@ Source card: Dictatus papae:
 
 - **Investiture**: The appointing of a bishop or abbot to his office, with ring and staff.
 
-- **Excommunication**: Being shut out of the church. Whoever was banned could no longer take part in the sacraments.
+- **Excommunication**: Being shut out of the church. Whoever was banned could no longer take part in the holy rites of the church, such as communion.
 
 ### How the quarrel ended
 
-The quarrel lasted almost 50 years. Neither side could defeat the other completely.
+The quarrel lasted almost 50 years. In 1077 Henry asked the pope for forgiveness at Canossa (next page). But neither side could defeat the other completely.
 
 In 1122 there was a new emperor and a new pope. They came to an agreement in Worms. It is called the **Concordat of Worms**.
 

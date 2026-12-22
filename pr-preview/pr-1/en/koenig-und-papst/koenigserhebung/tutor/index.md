@@ -51,6 +51,8 @@ There were three forces in the empire. The **king** ruled. The **princes** were 
 
 Together the three form the **triangle of power**. It shows: who gives what to whom? It changes from page to page. First the question is: who supports the king?
 
+In the diagram each has a box in its own colour. Each arrow is written below as a sentence, on wide screens also in the picture. There is nothing to click.
+
 Interactive: Triangle of power with three boxes: king (top), pope (bottom left) and princes (bottom right). The princes elect the king. The king grants the princes land as fiefs. The pope crowns the king as emperor.
 
 ### Three steps to kingship

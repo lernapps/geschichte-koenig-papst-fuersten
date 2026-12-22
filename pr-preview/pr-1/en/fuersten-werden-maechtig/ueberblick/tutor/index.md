@@ -51,6 +51,6 @@ For this you need to know feudalism. Do you know it already? If not, read it her
 
 - *I can explain feudalism: who gave land to whom and who owed loyalty and service for it.* The king could not rule his large empire alone. So he gave nobles land as a **fief**, that is, as land on loan. In return they swore loyalty to him and helped him, for example in war.
 
-When did the things in this chapter happen? The timeline shows it.
+When did the things in this chapter happen? The timeline shows it. You will learn what the Golden Bull is later in this chapter.
 
 Interactive: Timeline with four periods. The chapter lies in the Middle Ages from 1122 to 1356. Marked: about 1220 rights for the princes, 1356 Golden Bull. Before: 1077 Canossa.

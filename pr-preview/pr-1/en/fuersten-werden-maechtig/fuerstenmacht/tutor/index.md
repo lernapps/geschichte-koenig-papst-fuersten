@@ -49,9 +49,11 @@ The empire split into many lordships. You explain why the princes grew more powe
 
 In the quarrel about Canossa you saw: the princes could even threaten the king that they would elect another one. Here you see how their power went on growing.
 
-Who had the power in the empire, about 1100 and about 1250? The map shows it. Switch between the two years. The map is a **sketch**: it is not exact and shows only a selection. The coasts come from Natural Earth (public domain), the areas are roughly drawn.
+Who had the power in the empire, about 1100 and about 1250? Two maps show it: first about 1100, below it about 1250. Each area has a colour and a pattern, and the names are listed below the map. On small screens the map shows only letters. There is nothing to click. The maps are a **sketch**: they are not exact and show only a selection. The coasts come from Natural Earth (public domain), the areas are roughly drawn.
 
-Interactive: Sketch map of the empire. About 1100 it is a kingdom under one king. About 1250 it consists of many lordships of the princes: Bohemia, Brandenburg, Saxony, Palatinate, Mainz, Cologne, Trier, Bavaria, Austria, Swabian lordships, Hesse and Thuringia, North German duchies and Brunswick-Lüneburg.
+Interactive: Sketch map of the empire about 1100: a kingdom under one king.
+
+Interactive: Sketch map of the empire about 1250 with many lordships of the princes: Bohemia, Brandenburg, Saxony, Palatinate, Mainz, Cologne, Trier, Bavaria, Austria, Swabian lordships, Hesse and Thuringia, North German duchies and Brunswick-Lüneburg.
 
 ### How the princes became strong
 

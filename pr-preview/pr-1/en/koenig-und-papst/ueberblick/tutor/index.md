@@ -53,6 +53,6 @@ For this chapter it helps to know what happened before. Can you do these three t
 - *I can explain how the Holy Roman Empire came about under Otto the Great and why it was tied to the emperorship.* Otto was king. In 962 the pope crowned him emperor. From then on the German kings could expect to become emperor too. The empire was later called the **Holy Roman Empire**.
 - *I can explain what role Christian faith and the church played in the lives of people in the Middle Ages.* Almost everybody was a Christian. The church was very important to them. Bishops and abbots (heads of monasteries) owned a lot of land and were powerful.
 
-**When did all this happen?** The timeline shows where this chapter lies in history.
+**When did all this happen?** The **timeline** shows it. At the top you see four periods, that is, long stretches of time. The dark bar marks the time this app is about. The **close-up** below enlarges this time. You find its numbers again in the list below, and at the very bottom is what happened before. There is nothing to click. You will learn what the names mean on the next pages.
 
 Interactive: Timeline with four periods. The app lies in the Middle Ages from 936 to 1356. Marked: 1077 Canossa, 1122 Concordat of Worms, 1356 Golden Bull. Before: 800 Charlemagne's coronation.

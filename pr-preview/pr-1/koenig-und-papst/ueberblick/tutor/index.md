@@ -53,6 +53,6 @@ Für dieses Kapitel hilft dir, was vorher geschah. Kannst du die drei Sätze sch
 - *Ich kann erklären, wie unter Otto dem Großen das Heilige Römische Reich entstand und warum es mit dem Kaisertum verbunden war.* Otto war König. 962 krönte ihn der Papst zum Kaiser. Seitdem waren die deutschen Könige auch die Anwärter auf das Kaisertum. Das Reich hieß später **Heiliges Römisches Reich**.
 - *Ich kann erklären, welche Rolle der christliche Glaube und die Kirche im Leben der Menschen im Mittelalter spielten.* Fast alle Menschen waren Christen. Die Kirche war ihnen sehr wichtig. Bischöfe und Äbte (Leiter von Klöstern) hatten viel Land und waren mächtig.
 
-**Wann spielte das alles?** Der Zeitstrahl zeigt, wo dieses Kapitel in der Geschichte liegt.
+**Wann spielte das alles?** Das zeigt der **Zeitstrahl**. Oben siehst du vier Epochen, also große Zeitabschnitte. Der dunkle Balken markiert die Zeit, um die es in dieser App geht. Der **Ausschnitt** darunter vergrößert diese Zeit. Seine Nummern findest du in der Liste darunter wieder, und ganz unten steht, was davor geschah. Anklicken musst du nichts. Was hinter den Namen steckt, erfährst du auf den nächsten Seiten.
 
 Interaktiv: Zeitstrahl mit vier Epochen. Die App liegt im Mittelalter von 936 bis 1356. Eingetragen: 1077 Canossa, 1122 Wormser Konkordat, 1356 Goldene Bulle. Davor: 800 Kaiserkrönung Karls.

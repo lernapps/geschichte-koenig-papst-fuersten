@@ -55,7 +55,7 @@ Seven princes elect the king: you explain who these prince-electors were and whi
 
 Where were the lands of the seven prince-electors? The map shows it.
 
-Interactive: Sketch map of the seven electorates of 1356: Mainz, Cologne, Trier, Palatinate, Saxony, Brandenburg and Bohemia. Places: Frankfurt (election) and Aachen.
+Interactive: Sketch map of the seven electorates of 1356: Mainz, Cologne, Trier, Palatinate, Saxony, Brandenburg and Bohemia. Place: Frankfurt (election).
 
 ### The rules of the Golden Bull
 
@@ -81,7 +81,7 @@ Source card: Golden Bull:
 - Why? | In future there was to be no more dispute about who is king.
 - Remains or tradition? | Remains: several copies have survived.
 
-What did this mean for king, pope and princes? The **triangle of power** shows it.
+What did this mean for king, pope and princes? The **triangle of power** shows it. What no longer holds is crossed out.
 
 Interactive: Triangle of power after the Golden Bull: The prince-electors elect the king. That the pope confirms the king no longer holds since 1338.
 
@@ -109,7 +109,7 @@ Interactive: Triangle of power after the Golden Bull: The prince-electors elect 
 
 ### And today?
 
-That the princes governed their lands themselves shaped Germany for a long time. It is still **federal** today: the states have rights of their own, and the federation shares power with them.
+That the princes governed their lands themselves shaped Germany for a long time. It is still **federal** today: the states have rights, parliaments and governments of their own and decide some things themselves, for example about schools. The federation shares power with them.
 
 - **Federalism**: The way a state is organised when the federation and the states share power.
 
